@@ -1,0 +1,2699 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHEMQUEST: Acid–Base Mastery (IPST M.5 · TH/EN Exam Decoder)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;600;700&family=Press+Start+2P&family=Sarabun:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+
+    /* === Self-contained Tailwind-equivalent Utility CSS === */
+    button, input, select { font: inherit; color: inherit; }
+    button { background: transparent; border: none; }
+    .hidden { display: none !important; }
+    .block { display: block; }
+    .inline { display: inline; }
+    .flex { display: flex; }
+    .grid { display: grid; }
+    .flex-col { flex-direction: column; }
+    .flex-wrap { flex-wrap: wrap; }
+    .flex-1 { flex: 1 1 0%; }
+    .shrink-0 { flex-shrink: 0; }
+    .items-center { align-items: center; }
+    .justify-between { justify-content: space-between; }
+    .justify-center { justify-content: center; }
+    .justify-end { justify-content: flex-end; }
+    .justify-start { justify-content: flex-start; }
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .gap-1 { gap: 0.25rem; }
+    .gap-1\.5 { gap: 0.375rem; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-2\.5 { gap: 0.625rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .space-y-1\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.375rem; }
+    .space-y-2 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.5rem; }
+    .space-y-2\.5 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.625rem; }
+    .space-y-5 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.25rem; }
+    .order-3 { order: 3; }
+
+    .relative { position: relative; }
+    .absolute { position: absolute; }
+    .fixed { position: fixed; }
+    .sticky { position: sticky; }
+    .inset-0 { inset: 0; }
+    .top-0 { top: 0; }
+    .top-1\/2 { top: 50%; }
+    .bottom-0 { bottom: 0; }
+    .bottom-5 { bottom: 1.25rem; }
+    .right-5 { right: 1.25rem; }
+    .-translate-x-1\/2 { transform: translateX(-50%); }
+    .-translate-y-1\/2 { transform: translateY(-50%); }
+    .z-40 { z-index: 40; }
+    .z-50 { z-index: 50; }
+
+    .w-4 { width: 1rem; }
+    .w-5 { width: 1.25rem; }
+    .w-7 { width: 1.75rem; }
+    .w-10 { width: 2.5rem; }
+    .w-36 { width: 9rem; }
+    .w-full { width: 100%; }
+    .min-w-0 { min-width: 0; }
+    .max-w-xs { max-width: 20rem; }
+    .max-w-sm { max-width: 24rem; }
+    .max-w-md { max-width: 28rem; }
+    .max-w-5xl { max-width: 64rem; }
+    .max-w-6xl { max-width: 72rem; }
+    .h-\[3px\] { height: 3px; }
+    .h-2\.5 { height: 0.625rem; }
+    .h-3 { height: 0.75rem; }
+    .h-4 { height: 1rem; }
+    .h-5 { height: 1.25rem; }
+    .h-6 { height: 1.5rem; }
+    .h-7 { height: 1.75rem; }
+    .h-10 { height: 2.5rem; }
+    .h-auto { height: auto; }
+    .min-h-screen { min-height: 100vh; }
+    .max-h-56 { max-height: 14rem; }
+
+    .mx-auto { margin-left: auto; margin-right: auto; }
+    .ml-1 { margin-left: 0.25rem; }
+    .mt-0\.5 { margin-top: 0.125rem; }
+    .mt-1 { margin-top: 0.25rem; }
+    .mt-2 { margin-top: 0.5rem; }
+    .mt-2\.5 { margin-top: 0.625rem; }
+    .mt-3 { margin-top: 0.75rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-5 { margin-top: 1.25rem; }
+    .mt-6 { margin-top: 1.5rem; }
+    .mb-1 { margin-bottom: 0.25rem; }
+    .mb-2 { margin-bottom: 0.5rem; }
+    .mb-3 { margin-bottom: 0.75rem; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-5 { margin-bottom: 1.25rem; }
+
+    .p-1\.5 { padding: 0.375rem; }
+    .p-2 { padding: 0.5rem; }
+    .p-2\.5 { padding: 0.625rem; }
+    .p-3 { padding: 0.75rem; }
+    .p-3\.5 { padding: 0.875rem; }
+    .p-4 { padding: 1rem; }
+    .p-5 { padding: 1.25rem; }
+    .p-6 { padding: 1.5rem; }
+    .px-1 { padding-left: 0.25rem; padding-right: 0.25rem; }
+    .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+    .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+    .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+    .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+    .px-7 { padding-left: 1.75rem; padding-right: 1.75rem; }
+    .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+    .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+    .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+    .py-2 { padding-top: 0.5rem; padding-bottom: 0.5rem; }
+    .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+    .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+    .pt-1 { padding-top: 0.25rem; }
+    .pt-5 { padding-top: 1.25rem; }
+    .pb-1 { padding-bottom: 0.25rem; }
+    .pb-20 { padding-bottom: 5rem; }
+    .pr-1 { padding-right: 0.25rem; }
+
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .text-right { text-align: right; }
+    .text-\[7px\] { font-size: 7px; }
+    .text-\[8px\] { font-size: 8px; }
+    .text-\[9px\] { font-size: 9px; }
+    .text-\[10px\] { font-size: 10px; }
+    .text-\[11px\] { font-size: 11px; }
+    .text-xs { font-size: 0.75rem; line-height: 1rem; }
+    .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+    .text-base { font-size: 1rem; line-height: 1.5rem; }
+    .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+    .text-5xl { font-size: 3rem; line-height: 1; }
+    .font-semibold { font-weight: 600; }
+    .font-bold { font-weight: 700; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .leading-none { line-height: 1; }
+    .leading-relaxed { line-height: 1.625; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    .text-white { color: #ffffff; }
+    .text-white\/50 { color: rgba(255,255,255,0.5); }
+    .text-white\/55 { color: rgba(255,255,255,0.55); }
+    .text-white\/60 { color: rgba(255,255,255,0.6); }
+    .text-white\/65 { color: rgba(255,255,255,0.65); }
+    .text-white\/70 { color: rgba(255,255,255,0.7); }
+    .text-white\/75 { color: rgba(255,255,255,0.75); }
+    .text-white\/80 { color: rgba(255,255,255,0.8); }
+    .text-white\/85 { color: rgba(255,255,255,0.85); }
+    .text-white\/90 { color: rgba(255,255,255,0.9); }
+    .text-black\/80 { color: rgba(0,0,0,0.8); }
+    .text-\[\#0a0a18\] { color: #0a0a18; }
+    .text-\[\#22d3ee\] { color: #22d3ee; }
+    .text-\[\#38bdf8\] { color: #38bdf8; }
+    .text-\[\#a3e635\] { color: #a3e635; }
+    .text-\[\#a5f3fc\] { color: #a5f3fc; }
+    .text-\[\#a78bfa\] { color: #a78bfa; }
+    .text-\[\#f472b6\] { color: #f472b6; }
+    .text-\[\#fb7185\] { color: #fb7185; }
+    .text-\[\#fbbf24\] { color: #fbbf24; }
+    .text-\[\#fde68a\] { color: #fde68a; }
+    .text-\[\#fecdd3\] { color: #fecdd3; }
+
+    .bg-white { background-color: #ffffff; }
+    .bg-white\/5 { background-color: rgba(255,255,255,0.05); }
+    .bg-white\/10 { background-color: rgba(255,255,255,0.1); }
+    .bg-black\/40 { background-color: rgba(0,0,0,0.4); }
+    .bg-black\/45 { background-color: rgba(0,0,0,0.45); }
+    .bg-black\/70 { background-color: rgba(0,0,0,0.7); }
+    .bg-black\/80 { background-color: rgba(0,0,0,0.8); }
+    .bg-\[\#07061a\] { background-color: #07061a; }
+    .bg-\[\#0b0a22\]\/95 { background-color: rgba(11,10,34,0.95); }
+    .bg-\[\#0b132b\] { background-color: #0b132b; }
+    .bg-\[\#141638\] { background-color: #141638; }
+    .bg-\[\#1e1b4b\] { background-color: #1e1b4b; }
+    .bg-\[\#22d3ee\] { background-color: #22d3ee; }
+    .bg-\[\#22d3ee\]\/10 { background-color: rgba(34,211,238,0.1); }
+    .bg-\[\#a3e635\] { background-color: #a3e635; }
+    .bg-\[\#a3e635\]\/10 { background-color: rgba(163,230,53,0.1); }
+    .bg-\[\#f472b6\] { background-color: #f472b6; }
+    .bg-\[\#f472b6\]\/10 { background-color: rgba(244,114,182,0.1); }
+    .bg-\[\#fb7185\]\/15 { background-color: rgba(251,113,133,0.15); }
+    .bg-\[\#fbbf24\] { background-color: #fbbf24; }
+    .bg-\[\#fbbf24\]\/10 { background-color: rgba(251,191,36,0.1); }
+
+    .border { border-width: 1px; border-style: solid; }
+    .border-2 { border-width: 2px; border-style: solid; }
+    .border-\[3px\] { border-width: 3px; border-style: solid; }
+    .border-b { border-bottom-width: 1px; border-bottom-style: solid; }
+    .border-b-\[3px\] { border-bottom-width: 3px; border-bottom-style: solid; }
+    .border-x-2 { border-left-width: 2px; border-right-width: 2px; border-left-style: solid; border-right-style: solid; }
+    .border-black { border-color: #000000; }
+    .border-black\/40 { border-color: rgba(0,0,0,0.4); }
+    .border-white\/10 { border-color: rgba(255,255,255,0.1); }
+    .border-white\/15 { border-color: rgba(255,255,255,0.15); }
+    .border-white\/20 { border-color: rgba(255,255,255,0.2); }
+    .border-white\/25 { border-color: rgba(255,255,255,0.25); }
+    .border-white\/60 { border-color: rgba(255,255,255,0.6); }
+    .border-\[\#0a0a18\] { border-color: #0a0a18; }
+    .border-\[\#22d3ee\] { border-color: #22d3ee; }
+    .border-\[\#22d3ee\]\/40 { border-color: rgba(34,211,238,0.4); }
+    .border-\[\#a3e635\] { border-color: #a3e635; }
+    .border-\[\#f472b6\] { border-color: #f472b6; }
+    .border-\[\#fb7185\]\/40 { border-color: rgba(251,113,133,0.4); }
+    .border-\[\#fbbf24\] { border-color: #fbbf24; }
+    .border-\[\#fbbf24\]\/40 { border-color: rgba(251,191,36,0.4); }
+    .border-\[\#fbbf24\]\/50 { border-color: rgba(251,191,36,0.5); }
+    .border-\[\#fbbf24\]\/60 { border-color: rgba(251,191,36,0.6); }
+
+    .rounded-md { border-radius: 0.375rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .rounded-full { border-radius: 9999px; }
+
+    .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.3), 0 4px 6px -4px rgba(0,0,0,0.3); }
+    .shadow-xl { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.4), 0 8px 10px -6px rgba(0,0,0,0.4); }
+    .backdrop-blur-sm { backdrop-filter: blur(4px); }
+    .backdrop-blur-md { backdrop-filter: blur(12px); }
+
+    .opacity-80 { opacity: 0.8; }
+    .opacity-85 { opacity: 0.85; }
+    .overflow-hidden { overflow: hidden; }
+    .overflow-x-auto { overflow-x: auto; }
+    .overflow-y-auto { overflow-y: auto; }
+    .cursor-pointer { cursor: pointer; }
+    .pointer-events-none { pointer-events: none; }
+    .select-none { user-select: none; }
+    .transition-all { transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1); }
+    .duration-300 { transition-duration: 300ms; }
+    @keyframes pulse { 50% { opacity: 0.5; } }
+    .animate-pulse { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+    .accent-\[\#22d3ee\] { accent-color: #22d3ee; }
+    .accent-\[\#38bdf8\] { accent-color: #38bdf8; }
+    .accent-\[\#a3e635\] { accent-color: #a3e635; }
+    .accent-\[\#f472b6\] { accent-color: #f472b6; }
+    .accent-\[\#fbbf24\] { accent-color: #fbbf24; }
+
+    @media (min-width: 640px) {
+      .sm\:block { display: block; }
+      .sm\:inline { display: inline; }
+      .sm\:order-none { order: 0; }
+      .sm\:w-auto { width: auto; }
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .sm\:grid-cols-\[1fr_auto\] { grid-template-columns: 1fr auto; }
+      .sm\:p-5 { padding: 1.25rem; }
+      .sm\:p-6 { padding: 1.5rem; }
+      .sm\:p-8 { padding: 2rem; }
+      .sm\:px-4 { padding-left: 1rem; padding-right: 1rem; }
+      .sm\:px-5 { padding-left: 1.25rem; padding-right: 1.25rem; }
+      .sm\:text-xs { font-size: 0.75rem; line-height: 1rem; }
+      .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+      .sm\:text-base { font-size: 1rem; line-height: 1.5rem; }
+      .sm\:text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+      .sm\:text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+      .sm\:text-2xl { font-size: 1.5rem; line-height: 2rem; }
+      .sm\:text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+      .sm\:text-\[12px\] { font-size: 12px; }
+    }
+
+    :root {
+      --ink: #0a0a18;
+      --pink: #f472b6;
+      --cyan: #22d3ee;
+      --lime: #a3e635;
+      --gold: #fbbf24;
+      --violet: #a78bfa;
+    }
+    * { -webkit-tap-highlight-color: transparent; box-sizing: border-box; }
+    html, body { min-height: 100%; margin: 0; }
+    body {
+      font-family: "Sarabun", "Inter", system-ui, sans-serif;
+      color: #f2f5ff;
+      background: #07061a;
+      overflow-x: hidden;
+    }
+    .font-px { font-family: "Press Start 2P", "Chakra Petch", monospace; letter-spacing: 0.02em; }
+    .font-tech { font-family: "Chakra Petch", "Sarabun", sans-serif; }
+    .bg-arcade {
+      isolation: isolate;
+      background:
+        radial-gradient(1100px 700px at 12% -5%, #3b1d78 0%, transparent 60%),
+        radial-gradient(900px 600px at 92% 8%, #0b4a6f 0%, transparent 62%),
+        radial-gradient(1000px 800px at 50% 108%, #6d1f5c 0%, transparent 60%),
+        linear-gradient(180deg, #0d0a2b 0%, #0a0824 45%, #120a2e 100%);
+    }
+    .bg-arcade::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        radial-gradient(1.6px 1.6px at 20px 30px, #ffffff 50%, transparent 50%),
+        radial-gradient(1.4px 1.4px at 130px 90px, #9ee7ff 50%, transparent 50%),
+        radial-gradient(1.4px 1.4px at 210px 44px, #ffe066 50%, transparent 50%),
+        radial-gradient(1.2px 1.2px at 70px 160px, #ffffff 50%, transparent 50%),
+        radial-gradient(1.6px 1.6px at 260px 190px, #ffb3e6 50%, transparent 50%);
+      background-size: 300px 220px;
+      opacity: 0.45;
+      animation: drift 60s linear infinite;
+      z-index: -1;
+    }
+    @keyframes drift { from { background-position: 0 0; } to { background-position: 300px 220px; } }
+    .card {
+      position: relative;
+      background: linear-gradient(180deg, rgba(30, 33, 74, 0.96), rgba(17, 18, 46, 0.97));
+      border: 3px solid #0a0a18;
+      border-radius: 18px;
+      box-shadow: 0 8px 0 rgba(0, 0, 0, 0.45), inset 0 2px 0 rgba(255, 255, 255, 0.09);
+    }
+    .card-soft {
+      background: rgba(255, 255, 255, 0.05);
+      border: 2px solid rgba(255, 255, 255, 0.14);
+      border-radius: 14px;
+      backdrop-filter: blur(6px);
+    }
+    .btn-arcade {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      border: 3px solid #0a0a18;
+      border-radius: 14px;
+      background: linear-gradient(180deg, color-mix(in srgb, var(--c, #22d3ee) 82%, white 18%), var(--c, #22d3ee));
+      color: #0a0a18;
+      font-weight: 700;
+      box-shadow: 0 5px 0 rgba(0, 0, 0, 0.5), inset 0 2px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.07s ease, box-shadow 0.07s ease, filter 0.15s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+    .btn-arcade:hover:not(:disabled) { filter: brightness(1.08); transform: translateY(-1px); }
+    .btn-arcade:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 rgba(0,0,0,0.5); }
+    .btn-arcade:disabled { opacity: 0.4; cursor: not-allowed; filter: grayscale(0.6); }
+    .btn-ghost {
+      border: 2px solid rgba(255, 255, 255, 0.25);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.07);
+      color: #fff;
+      cursor: pointer;
+      transition: background 0.15s, transform 0.07s;
+    }
+    .btn-ghost:hover { background: rgba(255, 255, 255, 0.16); }
+    .btn-ghost:active { transform: translateY(2px); }
+    .bar-track {
+      background: rgba(0, 0, 0, 0.55);
+      border: 2px solid #0a0a18;
+      border-radius: 999px;
+      overflow: hidden;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.28), inset 0 3px 0 rgba(255, 255, 255, 0.4);
+      transition: width 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .bar-stripes {
+      background-image: repeating-linear-gradient(115deg, rgba(255,255,255,0.22) 0 8px, transparent 8px 16px);
+      animation: stripe 0.9s linear infinite;
+    }
+    @keyframes stripe { from { background-position: 0 0; } to { background-position: 32px 0; } }
+    @keyframes popIn {
+      0% { transform: scale(0.92) translateY(8px); opacity: 0; }
+      100% { transform: scale(1) translateY(0); opacity: 1; }
+    }
+    .pop-in { animation: popIn 0.22s ease-out both; }
+    .wave-strip {
+      background: linear-gradient(90deg, #f472b6, #22d3ee, #a3e635, #fbbf24, #f472b6);
+      background-size: 200% 100%;
+      animation: waveColor 6s linear infinite;
+    }
+    @keyframes waveColor { 0% { background-position: 0% 50%; } 100% { background-position: 200% 50%; } }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* 3-Color Keyword Highlight System (EN Mode) */
+    .kw-base {
+      position: relative;
+      display: inline-block;
+      padding: 0 4px;
+      border-radius: 4px;
+      cursor: help;
+      font-weight: 700;
+    }
+    .kw-term { background: rgba(251, 191, 36, 0.22); border-bottom: 2px dashed #fbbf24; color: #fde68a; }
+    .kw-trap { background: rgba(244, 63, 94, 0.25); border-bottom: 2px solid #fb7185; color: #fecdd3; }
+    .kw-clue { background: rgba(34, 211, 238, 0.22); border-bottom: 2px dotted #22d3ee; color: #a5f3fc; }
+    .kw-base:hover .kw-tip, .kw-base:focus .kw-tip {
+      opacity: 1; visibility: visible; transform: translateX(-50%) translateY(-5px);
+    }
+    .kw-tip {
+      position: absolute;
+      bottom: 100%;
+      left: 50%;
+      transform: translateX(-50%) translateY(0);
+      background: #0f172a;
+      border: 2px solid #fbbf24;
+      color: #f8fafc;
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 12px;
+      line-height: 1.4;
+      white-space: normal;
+      min-width: 190px;
+      max-width: 270px;
+      text-align: left;
+      z-index: 70;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.14s ease;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.7);
+      pointer-events: none;
+    }
+
+
+    .mt-1\.5 { margin-top: 0.375rem; }
+    .space-y-1 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.25rem; }
+    .space-y-3 > :not([hidden]) ~ :not([hidden]) { margin-top: 0.75rem; }
+    .space-y-4 > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+    .text-\[\#e2e8f0\] { color: #e2e8f0; }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @keyframes kwPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(251, 191, 36, 0.7); transform: scale(1); }
+      50% { box-shadow: 0 0 14px 3px rgba(251, 191, 36, 0.85); transform: scale(1.04); }
+    }
+    .kw-pulse { animation: kwPulse 1.1s ease-in-out infinite; }
+    .bg-\[\#a78bfa\]\/10 { background-color: rgba(167,139,250,0.1); }
+    .border-\[\#a78bfa\]\/40 { border-color: rgba(167,139,250,0.4); }
+    .border-\[\#a3e635\]\/40 { border-color: rgba(163,230,53,0.4); }
+    .border-\[\#ef4444\] { border-color: #ef4444; }
+    .bg-\[\#ef4444\]\/20 { background-color: rgba(239,68,68,0.2); }
+    .text-\[\#ef4444\] { color: #ef4444; }
+    .sm\:grid-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    @media (max-width: 639px) {
+      .sm\:grid-cols-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+  </style>
+</head>
+<body class="bg-arcade min-h-screen">
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 border-b-[3px] border-[#0a0a18] bg-[#0b0a22]/95 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-3 py-2.5 sm:px-4">
+      <button id="btn-home" type="button" class="flex items-center gap-2 text-left cursor-pointer">
+        <span class="text-xl">🧫</span>
+        <span class="font-px text-[10px] sm:text-[12px]">
+          <span class="text-[#fbbf24]">CHEM</span><span class="text-[#22d3ee]">QUEST</span>
+          <span class="hidden sm:inline text-[#f472b6] ml-1 text-[9px]">ACID-BASE</span>
+        </span>
+      </button>
+
+      <!-- STEPPER -->
+      <nav id="stepper" class="order-3 flex w-full items-center gap-1 overflow-x-auto no-scrollbar sm:order-none sm:w-auto">
+        <button data-zone="learn" class="step-btn flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-[#0a0a18] px-2.5 py-1.5 font-px text-[7px] transition-all">
+          <span>📚</span><span data-i18n="nav_learn">บทเรียน + แล็บ</span>
+        </button>
+        <button data-zone="vocab" class="step-btn flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-[#0a0a18] px-2.5 py-1.5 font-px text-[7px] transition-all">
+          <span>🔤</span><span data-i18n="nav_vocab">ศัพท์ & โจทย์ pH</span>
+        </button>
+        <button data-zone="check" class="step-btn flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-[#0a0a18] px-2.5 py-1.5 font-px text-[7px] transition-all">
+          <span>🧩</span><span data-i18n="nav_check">ฝึกโจทย์</span>
+        </button>
+        <button data-zone="play" class="step-btn flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-[#0a0a18] px-2.5 py-1.5 font-px text-[7px] transition-all">
+          <span>🍄</span><span data-i18n="nav_play">มาริโอ</span>
+        </button>
+        <button data-zone="boss" class="step-btn flex shrink-0 items-center gap-1.5 rounded-lg border-2 border-[#0a0a18] px-2.5 py-1.5 font-px text-[7px] transition-all">
+          <span>⚔️</span><span data-i18n="nav_boss">บอส Wave</span>
+        </button>
+      </nav>
+
+      <!-- RIGHT CONTROLS -->
+      <div class="flex items-center gap-1.5">
+        <button id="btn-lang" type="button" class="btn-arcade px-2.5 py-1.5 font-px text-[8px]" style="--c: #fbbf24;" title="Switch Language">
+          🌐 <span id="lang-label">TH</span>
+        </button>
+        <button id="btn-kw-toggle" type="button" class="btn-ghost hidden px-2.5 py-1.5 font-tech text-xs font-bold border-[#fbbf24]/60 text-[#fde68a]" title="Toggle Keyword Highlight">
+          ✨ <span id="kw-label">KW: ON</span>
+        </button>
+        <button id="btn-calc" type="button" class="btn-ghost px-2.5 py-1.5 font-tech text-xs font-bold" title="Scientific Calculator">🧮</button>
+        <button id="btn-mute" type="button" class="btn-ghost px-2.5 py-1.5 font-tech text-xs" title="Sound">🔊</button>
+      </div>
+    </div>
+    <div class="wave-strip h-[3px] w-full"></div>
+    <div class="bg-black/45 px-3 py-1.5 sm:px-4">
+      <div class="mx-auto flex max-w-6xl items-center gap-3">
+        <span id="xp-level" class="shrink-0 rounded-md border-2 border-[#0a0a18] bg-[#fbbf24] px-1.5 py-0.5 font-px text-[7px] text-[#0a0a18]">LV.1</span>
+        <div class="bar-track h-2.5 min-w-0 flex-1">
+          <div id="xp-bar" class="bar-fill bar-stripes bg-[#22d3ee]" style="width: 15%"></div>
+        </div>
+        <span id="xp-text" class="shrink-0 font-px text-[7px] text-white/70">0 XP</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root" class="mx-auto max-w-5xl px-3 pb-20 pt-5 sm:px-5"></main>
+
+  <!-- SCIENTIFIC CALCULATOR MODAL -->
+  <div id="calc-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 p-4 backdrop-blur-sm">
+    <div class="card w-full max-w-xs p-4 pop-in">
+      <div class="mb-3 flex items-center justify-between">
+        <span class="font-px text-[9px] text-[#22d3ee]">🧮 CHEM CALC</span>
+        <button id="calc-close" type="button" class="btn-ghost px-2 py-1 text-xs">✕</button>
+      </div>
+      <div id="calc-display" class="mb-3 rounded-xl border-2 border-[#0a0a18] bg-[#07061a] p-3 text-right font-mono text-lg text-[#a3e635] overflow-x-auto">0</div>
+      <div class="grid grid-cols-4 gap-1.5 text-xs font-bold">
+        <button class="calc-btn btn-ghost py-2" data-val="C">C</button>
+        <button class="calc-btn btn-ghost py-2" data-val="(">(</button>
+        <button class="calc-btn btn-ghost py-2" data-val=")">)</button>
+        <button class="calc-btn btn-ghost py-2 text-[#f472b6]" data-val="/">÷</button>
+        <button class="calc-btn btn-ghost py-2 text-[#fbbf24]" data-val="log(">log</button>
+        <button class="calc-btn btn-ghost py-2 text-[#fbbf24]" data-val="pow10(">10ˣ</button>
+        <button class="calc-btn btn-ghost py-2 text-[#fbbf24]" data-val="Math.sqrt(">√</button>
+        <button class="calc-btn btn-ghost py-2 text-[#f472b6]" data-val="*">×</button>
+        <button class="calc-btn btn-ghost py-2" data-val="7">7</button>
+        <button class="calc-btn btn-ghost py-2" data-val="8">8</button>
+        <button class="calc-btn btn-ghost py-2" data-val="9">9</button>
+        <button class="calc-btn btn-ghost py-2 text-[#f472b6]" data-val="-">−</button>
+        <button class="calc-btn btn-ghost py-2" data-val="4">4</button>
+        <button class="calc-btn btn-ghost py-2" data-val="5">5</button>
+        <button class="calc-btn btn-ghost py-2" data-val="6">6</button>
+        <button class="calc-btn btn-ghost py-2 text-[#f472b6]" data-val="+">+</button>
+        <button class="calc-btn btn-ghost py-2" data-val="1">1</button>
+        <button class="calc-btn btn-ghost py-2" data-val="2">2</button>
+        <button class="calc-btn btn-ghost py-2" data-val="3">3</button>
+        <button class="calc-btn btn-ghost py-2 text-[#22d3ee]" data-val="e-">×10⁻</button>
+        <button class="calc-btn btn-ghost py-2" data-val="0">0</button>
+        <button class="calc-btn btn-ghost py-2" data-val=".">.</button>
+        <button class="calc-btn btn-ghost py-2" data-val="DEL">⌫</button>
+        <button class="calc-btn btn-arcade py-2" style="--c:#a3e635" data-val="=">=</button>
+      </div>
+      <div class="mt-2.5 flex flex-wrap gap-1 text-[10px] text-white/60">
+        <span>log2=0.30</span> · <span>log3=0.48</span> · <span>log5=0.70</span> · <span>log7=0.85</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast-box" class="pointer-events-none fixed bottom-5 right-5 z-50 hidden">
+    <div class="card border-[#fbbf24] bg-[#141638] px-4 py-3 shadow-xl pop-in">
+      <div id="toast-msg" class="font-tech text-sm font-bold text-[#fbbf24]"></div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    // ==================== STATE ====================
+    const state = {
+      lang: "th",
+      kwHighlight: true,
+      zone: "home", // home | learn | check | play | boss
+      learnTab: "lessons", // lessons | anim_ph | ph_mix | anim_ind | en_decoder
+      vocabSubTab: "walkthrough", // vocab | walkthrough
+      walkIdx: 0,
+      walkStep: 1, // 1=highlight, 2=extract, 3=formula, 4=answer
+      walkShowTH: true,
+      puzShowCompare: false,
+      lessonIdx: 0,
+      xp: 0,
+      muted: false,
+      inv: { hp: 1, shield: 1, fifty: 1, time: 1 },
+      progress: { learn: false, check: false, play: false, boss: false, bestScore: 0 },
+      phAnim: { coeff: 5, exp: 3, mode: "acid" },
+      phMix: {
+        tab: "dilute", // dilute | mix
+        c1: 0.1, v1: 10, vWater: 90, diluteType: "acid",
+        mTypeA: "HCl", mCa: 0.1, mVa: 20,
+        mTypeB: "NaOH", mCb: 0.1, mVb: 30,
+      },
+      indAnim: {
+        ph: 5.2,
+        selected: "methyl_orange",
+        mysteryMode: false,
+        mysteryTarget: 5.2,
+        checkedInds: ["methyl_orange", "bromothymol", "phenolphthalein"],
+      },
+    };
+
+    try {
+      const saved = localStorage.getItem("cq_acidbase_v2");
+      if (saved) {
+        const parsed = JSON.parse(saved);
+        state.xp = parsed.xp || 0;
+        state.progress = { ...state.progress, ...(parsed.progress || {}) };
+      }
+    } catch (_) {}
+
+    function saveProgress() {
+      try {
+        localStorage.setItem("cq_acidbase_v2", JSON.stringify({ xp: state.xp, progress: state.progress }));
+      } catch (_) {}
+    }
+
+    // ==================== SFX ====================
+    let audioCtx = null;
+    function beep(freq, dur = 0.08, type = "square", vol = 0.07) {
+      if (state.muted) return;
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        osc.connect(gain); gain.connect(audioCtx.destination);
+        osc.start(); osc.stop(audioCtx.currentTime + dur);
+      } catch (_) {}
+    }
+    const sfx = {
+      click: () => beep(520, 0.05, "triangle", 0.06),
+      jump: () => { beep(340, 0.07, "square", 0.05); setTimeout(() => beep(540, 0.09, "square", 0.05), 45); },
+      coin: () => { beep(988, 0.06, "square", 0.06); setTimeout(() => beep(1318, 0.14, "square", 0.06), 55); },
+      correct: () => { beep(523, 0.07, "triangle", 0.07); setTimeout(() => beep(659, 0.07, "triangle", 0.07), 65); setTimeout(() => beep(784, 0.14, "triangle", 0.07), 130); },
+      wrong: () => { beep(220, 0.12, "sawtooth", 0.06); setTimeout(() => beep(165, 0.18, "sawtooth", 0.06), 110); },
+      stomp: () => beep(180, 0.09, "square", 0.07),
+      win: () => [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => beep(f, 0.14, "triangle", 0.07), i * 90)),
+    };
+
+    // ==================== 3-COLOR KEYWORD DECODER (EN MODE) ====================
+    // type: "term" (Yellow - Chemistry), "trap" (Red - Exam Trap/Action), "clue" (Cyan - Formula Clue)
+    const KEYWORDS = [
+      // TERMS (Yellow)
+      { en: "conjugate acid-base pair", th: "คู่กรด-เบสคอนจูเกต", hint: "สูตรต่างกันแค่ H⁺ 1 ตัว", type: "term" },
+      { en: "conjugate base", th: "เบสคอนจูเกต (คู่เบส)", hint: "เอาสูตรตั้งต้นลบ H⁺ ออก 1 ตัว", type: "term" },
+      { en: "conjugate acid", th: "กรดคอนจูเกต (คู่กรด)", hint: "เอาสูตรตั้งต้นบวก H⁺ เข้า 1 ตัว", type: "term" },
+      { en: "proton donor", th: "ผู้ให้โปรตอน (H⁺)", hint: "นิยามกรดของ Brønsted–Lowry", type: "term" },
+      { en: "proton acceptor", th: "ผู้รับโปรตอน (H⁺)", hint: "นิยามเบสของ Brønsted–Lowry", type: "term" },
+      { en: "electron-pair acceptor", th: "ผู้รับคู่อิเล็กตรอน", hint: "นิยามกรดของ Lewis (เช่น BF₃, AlCl₃)", type: "term" },
+      { en: "electron-pair donor", th: "ผู้ให้คู่อิเล็กตรอน", hint: "นิยามเบสของ Lewis (เช่น :NH₃)", type: "term" },
+      { en: "amphoteric", th: "สารแอมโฟเทริก", hint: "เป็นได้ทั้งกรดและเบส เช่น H₂O, HCO₃⁻, HSO₄⁻", type: "term" },
+      { en: "amphiprotic", th: "สารแอมฟิโพรติก", hint: "ให้และรับ H⁺ ได้ทั้งคู่", type: "term" },
+      { en: "strong acid", th: "กรดแก่ (แตกตัว 100%)", hint: "HCl, HBr, HI, HNO₃, HClO₄, H₂SO₄ → [H⁺]=C", type: "term" },
+      { en: "weak acid", th: "กรดอ่อน (แตกตัวบางส่วน)", hint: "มีค่า Ka → ใช้ [H₃O⁺] = √(Ka·C)", type: "term" },
+      { en: "strong base", th: "เบสแก่ (แตกตัว 100%)", hint: "หมู่ IA/IIA + OH⁻ (NaOH, KOH, Ba(OH)₂)", type: "term" },
+      { en: "weak base", th: "เบสอ่อน (แตกตัวบางส่วน)", hint: "มีค่า Kb (เช่น NH₃) → [OH⁻] = √(Kb·C)", type: "term" },
+      { en: "percent ionization", th: "ร้อยละการแตกตัว", hint: "([H₃O⁺]/C) × 100% (เจือจางแล้วยิ่งสูงขึ้น)", type: "term" },
+      { en: "equivalence point", th: "จุดสมดุล", hint: "โมล H⁺ = โมล OH⁻ พอดีตามสมการ", type: "term" },
+      { en: "end point", th: "จุดยุติ", hint: "จุดที่อินดิเคเตอร์เปลี่ยนสีจริง", type: "term" },
+      { en: "hydrolysis", th: "ไฮโดรไลซิส", hint: "เกลือทำปฏิกิริยากับน้ำ (ฝ่ายอ่อนกำหนด pH)", type: "term" },
+      { en: "buffer solution", th: "สารละลายบัฟเฟอร์", hint: "กรดอ่อน+เกลือ หรือ เบสอ่อน+เกลือ (ต้าน pH)", type: "term" },
+      { en: "transition range", th: "ช่วงเปลี่ยนสี", hint: "ฝั่งซ้าย (<ต่ำ)=สีกรด, ฝั่งขวา (>สูง)=สีเบส", type: "term" },
+      { en: "indicator", th: "อินดิเคเตอร์", hint: "สารเปลี่ยนสีตามค่า pH", type: "term" },
+      { en: "endothermic", th: "ปฏิกิริยาดูดความร้อน", hint: "เพิ่มอุณหภูมิ → Kw เพิ่ม → pH น้ำ < 7 แต่ยังเป็นกลาง", type: "term" },
+
+      // TRAPS & ACTION WORDS (Red)
+      { en: "diluted to", th: "เจือจางจนมีปริมาตรสุดท้ายเป็น...", hint: "⚠️ ระวัง! V₂ คือปริมาตรนี้เลย ไม่ต้องบวกเพิ่ม", type: "trap" },
+      { en: "added to", th: "เติมน้ำลงไปเพิ่มอีก...", hint: "⚠️ ระวัง! V₂ = V₁ + Vน้ำที่เติม ต้องจับบวกกัน!", type: "trap" },
+      { en: "final volume", th: "ปริมาตรสุดท้าย (V₂)", hint: "ใช้เป็นตัวหาร Vรวม หรือ V₂ ได้เลย", type: "trap" },
+      { en: "excess", th: "ส่วนที่เหลือ / มากเกินพอ", hint: "⚠️ ต้องหา mol เหลือ (|mol H⁺ − mol OH⁻|) แล้วหาร Vรวม", type: "trap" },
+      { en: "neutralized", th: "สะเทินพอดีกัน", hint: "ใช้ aC₁V₁ = bC₂V₂ (โมล H⁺ = โมล OH⁻)", type: "clue" },
+      { en: "respectively", th: "ตามลำดับ", hint: "⚠️ เรียงเลขให้ตรงกับลำดับชื่อที่โจทย์ถาม", type: "trap" },
+      { en: "except", th: "ยกเว้น", hint: "⚠️ ข้อสอบถามหาข้อที่ 'ไม่ใช่'!", type: "trap" },
+      { en: "NOT", th: "ไม่ / ไม่ถูกต้อง", hint: "⚠️ อ่านดีๆ โจทย์ถามหาข้อผิด!", type: "trap" },
+      { en: "at 60 °C", th: "ที่อุณหภูมิ 60 °C (ไม่ใช่ 25 °C)", hint: "⚠️ pH + pOH ≠ 14 และน้ำเป็นกลางที่ pH < 7", type: "trap" },
+
+      // FORMULA CLUES (Cyan)
+      { en: "resulting solution", th: "สารละลายผสมที่ได้", hint: "คำนวณหลังผสมแล้ว: หารด้วย Vรวม เสมอ!", type: "clue" },
+      { en: "mixed with", th: "นำมาผสมกับ...", hint: "หา mol ของแต่ละตัวก่อน แล้วรวมปริมาตร", type: "clue" },
+      { en: "pure water", th: "น้ำบริสุทธิ์", hint: "[H₃O⁺] = [OH⁻] เสมอ (เป็นกลางทุกอุณหภูมิ)", type: "clue" },
+      { en: "100 times", th: "100 เท่า (10²)", hint: "เจือจาง 10ⁿ เท่า → pH กรดแก่เพิ่ม n หน่วย", type: "clue" },
+      { en: "10 times", th: "10 เท่า (10¹)", hint: "เจือจาง 10 เท่า → pH ขยับ 1 หน่วย", type: "clue" },
+      { en: "diprotic", th: "กรดไดโปรติก (ให้ 2 H⁺)", hint: "เช่น H₂SO₄ → อย่าลืมคูณ a = 2!", type: "clue" },
+    ];
+
+    function highlightEN(text) {
+      if (state.lang !== "en" || !state.kwHighlight || !text) return text;
+      let out = text;
+      const sorted = [...KEYWORDS].sort((a, b) => b.en.length - a.en.length);
+      const placeholders = [];
+      for (const kw of sorted) {
+        const re = new RegExp(`\\b(${kw.en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")})\\b`, kw.en === "NOT" ? "g" : "gi");
+        out = out.replace(re, (match) => {
+          const idx = placeholders.length;
+          const cls = kw.type === "trap" ? "kw-trap" : kw.type === "clue" ? "kw-clue" : "kw-term";
+          const badge = kw.type === "trap" ? "⚠️ TRAP" : kw.type === "clue" ? "🧮 CLUE" : "📖 TERM";
+          placeholders.push(
+            `<span class="kw-base ${cls}" tabindex="0">${match}<span class="kw-tip"><span class="text-[10px] opacity-80">${badge}</span><br/><b class="text-[#fbbf24]">${kw.th}</b><br/><span class="text-white/85">${kw.hint}</span></span></span>`
+          );
+          return `@@KW${idx}@@`;
+        });
+      }
+      return out.replace(/@@KW(\d+)@@/g, (_, i) => placeholders[Number(i)]);
+    }
+
+    function t(th, en) {
+      return state.lang === "th" ? th : highlightEN(en);
+    }
+
+    // ==================== FULL IPST CURRICULUM LESSONS (7 COMPREHENSIVE TOPICS) ====================
+    const LESSONS = [
+      {
+        title: { th: "1. ทฤษฎีกรด–เบส (อาร์เรเนียส · เบรินสเตด–ลาวรี · ลิวอิส)", en: "1. Acid–Base Theories (Arrhenius · Brønsted–Lowry · Lewis)" },
+        body: {
+          th: [
+            "<b>1) อาร์เรเนียส (Arrhenius):</b> กรด = สารที่ละลายน้ำแล้วแตกตัวให้ H⁺ (H₃O⁺) · เบส = สารที่ละลายน้ำแล้วแตกตัวให้ OH⁻ <br/><span class='text-white/60 text-xs'>ข้อจำกัด: ต้องมีน้ำเป็นตัวทำละลาย และอธิบาย NH₃ หรือ BF₃ ไม่ได้</span>",
+            "<b>2) เบรินสเตด–ลาวรี (Brønsted–Lowry):</b> กรด = <b>ผู้ให้โปรตอน (H⁺)</b> · เบส = <b>ผู้รับโปรตอน (H⁺)</b> <br/><span class='text-white/60 text-xs'>ใช้ได้แม้ไม่มีน้ำ เช่น NH₃(g) + HCl(g) → NH₄Cl(s) โดย HCl ให้ H⁺ เป็นกรด, NH₃ รับ H⁺ เป็นเบส</span>",
+            "<b>3) ลิวอิส (Lewis):</b> กรด = <b>ผู้รับคู่อิเล็กตรอน</b> · เบส = <b>ผู้ให้คู่อิเล็กตรอน</b> <br/><span class='text-white/60 text-xs'>ครอบคลุมกว้างที่สุด เช่น BF₃ (กรดลิวอิส, ออร์บิทัลว่าง) + :NH₃ (เบสลิวอิส, มีคู่ e⁻ โดดเดี่ยว) → F₃B←NH₃</span>",
+            "<b>คู่กรด–เบสคอนจูเกต (Conjugate Pair):</b> สูตรต่างกันเพียง <b>1 H⁺</b> เท่านั้น! (กรดมี H มากกว่า 1 ตัว, เบสมี H น้อยกว่า 1 ตัว) · กฎเหล็ก: <b>กรดยิ่งแรง → เบสคอนจูเกตยิ่งอ่อน</b>",
+            "<b>สารแอมโฟเทริก / แอมฟิโพรติก (Amphoteric):</b> เป็นได้ทั้งกรดและเบส เช่น H₂O, HCO₃⁻, HSO₄⁻, H₂PO₄⁻, HPO₄²⁻, HS⁻",
+          ],
+          en: [
+            "<b>1) Arrhenius:</b> Acid produces H⁺ (H₃O⁺) in water; base produces OH⁻ in water. Limited to aqueous solutions.",
+            "<b>2) Brønsted–Lowry:</b> Acid = proton donor (H⁺); Base = proton acceptor (H⁺). Works without water, e.g., NH₃(g) + HCl(g) → NH₄Cl(s).",
+            "<b>3) Lewis:</b> Acid = electron-pair acceptor; Base = electron-pair donor. Broadest theory, e.g., BF₃ + :NH₃ → F₃B←NH₃.",
+            "<b>Conjugate acid-base pair:</b> Formulas differ by exactly 1 H⁺. Rule: Stronger acid → weaker conjugate base.",
+            "<b>Amphoteric / Amphiprotic species:</b> Can act as both acid and base, e.g., H₂O, HCO₃⁻, HSO₄⁻, H₂PO₄⁻.",
+          ],
+        },
+        formula: "คู่กรด (เติม H⁺) ⇌ คู่เบส (เอา H⁺ ออก)  |  ตัวอย่าง: H₂CO₃ / HCO₃⁻ / CO₃²⁻",
+        tip: { th: "จุดหลอก สสวท.: H₂CO₃ กับ CO₃²⁻ ไม่ใช่คู่กรด-เบสกัน! เพราะต่างกัน 2 H⁺ ต้องผ่าน HCO₃⁻ ก่อน", en: "IPST Trap: H₂CO₃ and CO₃²⁻ are NOT a conjugate pair because they differ by 2 protons!" },
+      },
+      {
+        title: { th: "2. กรดแก่–เบสแก่ vs กรดอ่อน–เบสอ่อน (Ka, Kb, %แตกตัว)", en: "2. Strong vs Weak Acids/Bases (Ka, Kb, % Ionization)" },
+        body: {
+          th: [
+            "<b>กรดแก่ 7 ตัว (แตกตัว ~100%):</b> HCl, HBr, HI, HNO₃, HClO₄, HClO₃ และ H₂SO₄ (ขั้นที่ 1 แตกตัว 100%) <br/><span class='text-[#fb7185] text-xs'>⚠️ ระวัง! HF เป็นกรดอ่อน (เพราะพันธะ H–F แข็งแรงมาก)</span>",
+            "<b>เบสแก่ (แตกตัว 100%):</b> ไฮดรอกไซด์ของโลหะหมู่ IA (LiOH, NaOH, KOH, RbOH, CsOH) และหมู่ IIA ตัวล่าง (Ca(OH)₂, Sr(OH)₂, Ba(OH)₂) <br/><span class='text-white/60 text-xs'>หมายเหตุ: Mg(OH)₂ ละลายน้ำได้น้อยมาก</span>",
+            "<b>กรดอ่อน (Weak Acid, ค่า Ka):</b> แตกตัวบางส่วน HA + H₂O ⇌ H₃O⁺ + A⁻ → Ka = [H₃O⁺][A⁻]/[HA] <br/><span class='text-xs text-[#22d3ee]'>สูตรลัด: ถ้า C/Ka ≥ 100 (หรือแตกตัว < 5%) ใช้ <b>[H₃O⁺] = √(Ka·C)</b> และ <b>%แตกตัว = ([H₃O⁺]/C)×100 = √(Ka/C)×100</b></span>",
+            "<b>เบสอ่อน (Weak Base, ค่า Kb):</b> B + H₂O ⇌ BH⁺ + OH⁻ → ใช้ <b>[OH⁻] = √(Kb·C)</b> เช่น NH₃ (Kb = 1.8 × 10⁻⁵)",
+            "<b>ความสัมพันธ์คู่กรด–เบส:</b> <b>Ka × Kb = Kw = 1.0 × 10⁻¹⁴</b> (ที่ 25 °C) และ <b>pKa + pKb = 14</b> · กรดพอลิโปรติก (เช่น H₃PO₄): Ka₁ >> Ka₂ >> Ka₃",
+          ],
+          en: [
+            "<b>Strong acid (100% ionized):</b> HCl, HBr, HI, HNO₃, HClO₄, HClO₃, H₂SO₄ (1st step). Caution: HF is a weak acid!",
+            "<b>Strong base (100% ionized):</b> Group IA hydroxides (LiOH, NaOH, KOH) and heavy Group IIA (Ca(OH)₂, Sr(OH)₂, Ba(OH)₂).",
+            "<b>Weak acid (Ka):</b> Partial ionization HA + H₂O ⇌ H₃O⁺ + A⁻. When % ionization < 5%, [H₃O⁺] = √(Ka·C) and percent ionization = ([H₃O⁺]/C)×100.",
+            "<b>Weak base (Kb):</b> B + H₂O ⇌ BH⁺ + OH⁻ → [OH⁻] = √(Kb·C), e.g., NH₃.",
+            "<b>Conjugate relation:</b> Ka × Kb = Kw = 1.0 × 10⁻¹⁴ (at 25 °C) and pKa + pKb = 14.",
+          ],
+        },
+        formula: "[H₃O⁺] = √(Ka·C)  |  %แตกตัว = √(Ka/C) × 100  |  Ka·Kb = Kw",
+        tip: { th: "เจือจางกรดอ่อน (เติมน้ำ): [H₃O⁺] ลดลง (pH สูงขึ้น) แต่ % การแตกตัว 'เพิ่มขึ้น' ตามหลักเลอชาเตอลิเอ!", en: "When a weak acid is diluted, [H₃O⁺] drops (pH rises), while percent ionization increases!" },
+      },
+      {
+        title: { th: "3. การแตกตัวของน้ำ (Kw), อุณหภูมิ และมาตราส่วน pH / pOH", en: "3. Autoionization of Water (Kw), Temperature & pH/pOH Scale" },
+        body: {
+          th: [
+            "<b>สมดุลของน้ำ:</b> 2H₂O(l) ⇌ H₃O⁺(aq) + OH⁻(aq) · เป็นปฏิกิริยา <b>ดูดความร้อน (Endothermic)</b>",
+            "<b>ที่ 25 °C:</b> Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴ → น้ำบริสุทธิ์มี [H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ M → pH = 7.00, pOH = 7.00, <b>pH + pOH = 14</b>",
+            "<b>เมื่ออุณหภูมิสูงขึ้น (เช่น at 60 °C):</b> สมดุลเลื่อนไปทางขวา → Kw เพิ่มขึ้น (เช่น 1.0 × 10⁻¹³) → [H₃O⁺] = [OH⁻] = 10⁻⁶·⁵ → <b>pH ของน้ำบริสุทธิ์ < 7 แต่ยังคงเป็นกลาง!</b> (และ pH + pOH = pKw ≠ 14)",
+            "<b>เทคนิคลัดแปลงเลขชี้กำลัง:</b> ถ้า [H₃O⁺] = x × 10⁻ʸ → <b>pH = y − log x</b> <br/><span class='text-xs text-[#a3e635]'>ตัวอย่าง: [H₃O⁺] = 5 × 10⁻³ → pH = 3 − log 5 = 3 − 0.70 = 2.30 → pOH = 14 − 2.30 = 11.70</span>",
+            "<b>แปลงย้อนกลับ (pH → [H₃O⁺]):</b> เช่น pH = 3.30 → มองเป็น 4 − 0.70 → 0.70 = log 5 → [H₃O⁺] = <b>5.0 × 10⁻⁴ M</b>",
+          ],
+          en: [
+            "<b>Water equilibrium:</b> 2H₂O ⇌ H₃O⁺ + OH⁻ is endothermic.",
+            "<b>At 25 °C:</b> Kw = [H₃O⁺][OH⁻] = 1.0 × 10⁻¹⁴. In pure water, [H₃O⁺] = [OH⁻] = 10⁻⁷ M → pH = 7, pH + pOH = 14.",
+            "<b>Higher temperature (e.g., at 60 °C):</b> Kw increases → [H₃O⁺] = [OH⁻] > 10⁻⁷ → pH < 7, yet pure water is still neutral!",
+            "<b>Exponent shortcut:</b> [H₃O⁺] = x × 10⁻ʸ ⇒ pH = y − log x (e.g., 5 × 10⁻³ ⇒ 3 − 0.70 = 2.30).",
+            "<b>Reverse (pH → [H₃O⁺]):</b> pH = 3.30 = 4 − 0.70 = 4 − log 5 ⇒ [H₃O⁺] = 5.0 × 10⁻⁴ M.",
+          ],
+        },
+        formula: "pH = y − log x  |  pH + pOH = pKw (= 14 at 25°C)  |  [H₃O⁺][OH⁻] = Kw",
+        tip: { th: "จำค่า log 4 ตัวนี้สอบได้แทบทุกข้อ: log 2 = 0.30 · log 3 = 0.48 · log 5 = 0.70 · log 7 = 0.85", en: "Memorize: log 2 = 0.30, log 3 = 0.48, log 5 = 0.70, log 7 = 0.85" },
+      },
+      {
+        title: { th: "4. การคำนวณ pH ครบทุกกรณี: เจือจาง (ผสมน้ำ) & ผสมสารละลาย!", en: "4. All pH Calculation Cases: Dilution & Mixing Solutions!" },
+        body: {
+          th: [
+            "<b>กรณีที่ 1: เจือจางด้วยน้ำ (Dilution):</b> ใช้ <b>C₁V₁ = C₂V₂</b> <br/><span class='text-[#fb7185] text-xs'>⚠️ จุดหลอก: 'เติมน้ำ 90 mL ลงในกรด 10 mL' → V₂ = 10 + 90 = 100 mL (ไม่ใช่ 90!) · แต่ถ้า 'เจือจางให้มีปริมาตรสุดท้ายเป็น 100 mL' → V₂ = 100 mL</span>",
+            "<b>กรณีที่ 2: กฎเจือจาง 10ⁿ เท่า:</b> เติมน้ำให้ปริมาตรเพิ่ม 10 เท่า → pH กรดแก่เพิ่ม +1, เบสแก่ลด −1 (เข้าหา 7)",
+            "<b>กรณีที่ 3: เจือจางมากจนเข้มข้น ≤ 10⁻⁶ M (จุดปราบเซียน!):</b> เช่น HCl 1.0 × 10⁻⁸ M <b>ห้ามตอบ pH = 8!</b> กรดเจือจางแค่ไหนก็เป็นเบสไม่ได้ ต้องรวม H⁺ จากน้ำ (10⁻⁷) ด้วย → [H⁺]รวม ≈ 1.05 × 10⁻⁷ → <b>pH ≈ 6.98</b>",
+            "<b>กรณีที่ 4: ผสมกรดแก่ + กรดแก่ (หรือเบส + เบส):</b> หาโมลรวมแล้วหารปริมาตรรวม! <br/><span class='text-xs text-[#22d3ee]'>[H⁺]ผสม = (a₁C₁V₁ + a₂C₂V₂) / (V₁ + V₂)</span>",
+            "<b>กรณีที่ 5: ผสมกรดแก่ + เบสแก่ (หาตัวเหลือ Excess):</b> <br/><span class='text-xs text-[#a3e635]'>เทียบ mmol H⁺ (= aC₁V₁) กับ mmol OH⁻ (= bC₂V₂) · ตัวไหนมากกว่าเหลือตัวนั้น! → [ตัวที่เหลือ] = |mmol H⁺ − mmol OH⁻| / (V₁ + V₂)</span>",
+          ],
+          en: [
+            "<b>Case 1 — Dilution:</b> Use C₁V₁ = C₂V₂. Trap: '90 mL water added to 10 mL acid' means V₂ = 10 + 90 = 100 mL, whereas 'diluted to 100 mL' means final volume V₂ = 100 mL!",
+            "<b>Case 2 — 10ⁿ Dilution Rule:</b> Diluting a strong acid 10 times increases pH by 1; diluting a strong base 10 times decreases pH by 1.",
+            "<b>Case 3 — Very dilute strong acid (≤ 10⁻⁶ M):</b> 10⁻⁸ M HCl does NOT have pH = 8! Include water's 10⁻⁷ M H⁺ → pH ≈ 6.98.",
+            "<b>Case 4 — Mixing Acid + Acid:</b> [H⁺]mix = (a₁C₁V₁ + a₂C₂V₂) / (V₁ + V₂).",
+            "<b>Case 5 — Mixing Strong Acid + Strong Base (excess):</b> Compare mmol H⁺ vs mmol OH⁻. The excess ion divided by total volume (V₁ + V₂) determines the pH of the resulting solution.",
+          ],
+        },
+        formula: "C₁V₁ = C₂V₂  |  [เหลือ] = |aC₁V₁ − bC₂V₂| / (V₁ + V₂)",
+        tip: { th: "ลองเล่นแท็บ '🧪 แล็บผสมน้ำ/กรด-เบส' ด้านบน เพื่อทดสอบตัวเลขจริงและดูขั้นตอนคำนวณ!", en: "Try the '🧪 Dilution & Mixing Lab' tab above to test real numbers step-by-step!" },
+      },
+      {
+        title: { th: "5. อินดิเคเตอร์หลายชนิด & เทคนิคการหาช่วง pH แบบแม่นยำ", en: "5. Multi-Indicator Analysis & Finding pH Intervals" },
+        body: {
+          th: [
+            "<b>โครงสร้างช่วงเปลี่ยนสี:</b> อินดิเคเตอร์แต่ละตัวมีช่วง <b>pH_ต่ำ – pH_สูง</b> (เรียงจากน้อยไปมาก = ซ้ายไปขวาเสมอ!) <br/><span class='text-xs text-[#a3e635]'>• ฝั่งซ้าย (pH ≤ pH_ต่ำ) = สีรูปกรด · • ตรงกลาง = สีผสม · • ฝั่งขวา (pH ≥ pH_สูง) = สีรูปเบส</span>",
+            "<b>วิธีทำโจทย์อินดิเคเตอร์หลายตัว (ตัดช่วงบนเส้นจำนวน):</b> <br/>1) แปลงสีของอินดิเคเตอร์แต่ละตัวเป็นอสมการช่วง pH (เช่น เมทิลออเรนจ์ 3.1–4.4 แดง→เหลือง ได้สีเหลือง ⇒ <b>pH ≥ 4.4</b>)",
+            "2) นำอสมการของทุกตัวมา <b>หาส่วนที่ซ้อนทับกัน (Intersection)</b> <br/><span class='text-xs text-[#22d3ee]'>เช่น MO ได้เหลือง (≥ 4.4) + บรอมไทมอลบลู 6.0–7.6 ได้เหลือง (≤ 6.0) ⇒ คำตอบคือ <b>4.4 ≤ pH ≤ 6.0</b></span>",
+            "<b>อินดิเคเตอร์ที่ออกสอบ สสวท. บ่อย:</b> เมทิลออเรนจ์ (3.1–4.4 แดง→เหลือง), เมทิลเรด (4.4–6.2 แดง→เหลือง), บรอมไทมอลบลู (6.0–7.6 เหลือง→น้ำเงิน), ฟีนอล์ฟทาลีน (8.3–10.0 ไม่มีสี→ชมพู)",
+          ],
+          en: [
+            "<b>Transition range structure:</b> Always ordered low pH → high pH (Left → Right). Left (≤ low) = acid color; Right (≥ high) = base color.",
+            "<b>Solving multi-indicator problems:</b> 1) Convert each observed color into a pH inequality (e.g., Methyl orange 3.1–4.4 red→yellow showing yellow ⇒ pH ≥ 4.4).",
+            "2) Intersect all inequalities on a number line (e.g., pH ≥ 4.4 AND pH ≤ 6.0 ⇒ 4.4 ≤ pH ≤ 6.0).",
+            "<b>Key IPST indicators:</b> Methyl Orange (3.1–4.4 R→Y), Methyl Red (4.4–6.2 R→Y), Bromothymol Blue (6.0–7.6 Y→B), Phenolphthalein (8.3–10.0 colorless→pink).",
+          ],
+        },
+        formula: "ฝั่งซ้าย (pH ≤ ต่ำ) = สีกรด  |  ฝั่งขวา (pH ≥ สูง) = สีเบส  |  นำช่วงของทุกตัวมา Intersect กัน",
+        tip: { th: "ห้ามสับสน! โจทย์ไม่ได้ใช้แค่ Universal Indicator — ใช้แท็บ '🎨 แล็บอินดิเคเตอร์' ฝึกหาช่วงตัดกันได้เลย!", en: "Practice multi-indicator intersections in the '🎨 Indicator Lab' tab above!" },
+      },
+      {
+        title: { th: "6. เกลือไฮโดรไลซิส & ปฏิกิริยาสะเทิน (Hydrolysis & Neutralization)", en: "6. Salt Hydrolysis & Neutralization" },
+        body: {
+          th: [
+            "<b>กฎทองเกลือไฮโดรไลซิส ('ฝ่ายอ่อนเป็นผู้กำหนด pH'):</b> แยกเกลือเป็นไอออนบวก (จากเบส) และไอออนลบ (จากกรด)",
+            "• <b>กรดแก่ + เบสแก่</b> (NaCl, KNO₃, BaCl₂): ไม่เกิดไฮโดรไลซิส → <b>เป็นกลาง (pH = 7)</b>",
+            "• <b>กรดอ่อน + เบสแก่</b> (CH₃COONa, NaF, KCN, Na₂CO₃): แอนไอออนไฮโดรไลซิสให้ OH⁻ → <b>เป็นเบส (pH > 7)</b>",
+            "• <b>กรดแก่ + เบสอ่อน</b> (NH₄Cl, NH₄NO₃, AlCl₃, FeCl₃): แคตไอออนไฮโดรไลซิสให้ H₃O⁺ → <b>เป็นกรด (pH < 7)</b>",
+            "• <b>กรดอ่อน + เบสอ่อน</b> (CH₃COONH₄): เทียบ Ka กับ Kb (ถ้า Ka > Kb เป็นกรด, Kb > Ka เป็นเบส, Ka ≈ Kb เป็นกลาง)",
+          ],
+          en: [
+            "<b>Salt hydrolysis rule (weak ion decides pH):</b> Split salt into cation (from base) and anion (from acid).",
+            "• Strong acid + Strong base (NaCl, KNO₃): No hydrolysis → Neutral (pH = 7).",
+            "• Weak acid + Strong base (CH₃COONa, Na₂CO₃): Anion hydrolyzes to give OH⁻ → Basic (pH > 7).",
+            "• Strong acid + Weak base (NH₄Cl, AlCl₃): Cation hydrolyzes to give H₃O⁺ → Acidic (pH < 7).",
+            "• Weak acid + Weak base: Compare Ka vs Kb.",
+          ],
+        },
+        formula: "CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻ (เบส)  |  NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺ (กรด)",
+        tip: { th: "ระวัง! NaHSO₄ เป็นเกลือกรด (HSO₄⁻ แตกตัวให้ H⁺ ได้เก่ง, Ka₂ = 1.2×10⁻²) จึงมี pH < 7", en: "Caution: NaHSO₄ is acidic (pH < 7) because HSO₄⁻ ionizes further." },
+      },
+      {
+        title: { th: "7. การไทเทรต (Titration) & สารละลายบัฟเฟอร์ (Buffer)", en: "7. Acid–Base Titration & Buffer Solutions" },
+        body: {
+          th: [
+            "<b>การไทเทรต:</b> สูตรคำนวณที่จุดสมดุล <b>aC₁V₁ = bC₂V₂</b> (a = จำนวน H⁺ ที่กรดให้, b = จำนวน OH⁻ ที่เบสให้)",
+            "<b>จุดสมดุล (Equivalence Point) vs จุดยุติ (End Point):</b> จุดสมดุลคือจุดที่โมล H⁺ = โมล OH⁻ พอดี · จุดยุติคือจุดที่อินดิเคเตอร์เปลี่ยนสี (ต้องเลือกให้ใกล้จุดสมดุล)",
+            "<b>การเลือกอินดิเคเตอร์ในไทเทรต:</b> กรดแก่+เบสแก่ (pH=7, ชัน 3–11) ใช้ได้หลายตัว · <b>กรดอ่อน+เบสแก่ (pH > 7) → ฟีนอล์ฟทาลีน</b> · <b>กรดแก่+เบสอ่อน (pH < 7) → เมทิลออเรนจ์</b>",
+            "<b>สารละลายบัฟเฟอร์ (Buffer):</b> ต้านการเปลี่ยน pH เมื่อเติมกรด/เบสเล็กน้อย · ประกอบด้วย <b>กรดอ่อน + เกลือของกรดอ่อนนั้น</b> (หรือ เบสอ่อน + เกลือของเบสอ่อนนั้น)",
+            "<b>สมการบัฟเฟอร์:</b> <b>pH = pKa + log([เกลือ]/[กรด])</b> (หรือ pOH = pKb + log([เกลือ]/[เบส])) · ประสิทธิภาพดีที่สุดเมื่อ [เกลือ] = [กรด] (ได้ pH = pKa)",
+          ],
+          en: [
+            "<b>Titration:</b> At equivalence point, aC₁V₁ = bC₂V₂ (a = H⁺ count, b = OH⁻ count).",
+            "<b>Equivalence point vs End point:</b> Equivalence = stoichiometric H⁺ = OH⁻; end point = indicator color change.",
+            "<b>Choosing an indicator:</b> Weak acid + strong base (eq. pH > 7) → Phenolphthalein; Strong acid + weak base (eq. pH < 7) → Methyl orange.",
+            "<b>Buffer solution:</b> Resists pH change; made of weak acid + its conjugate salt (or weak base + its conjugate salt).",
+            "<b>Henderson–Hasselbalch:</b> pH = pKa + log([Salt]/[Acid]). Best capacity when [Salt] = [Acid] (pH = pKa).",
+          ],
+        },
+        formula: "aC₁V₁ = bC₂V₂  |  pH = pKa + log([เกลือ]/[กรด])",
+        tip: { th: "วิธีเช็คบัฟเฟอร์เร็ว: เอา 'กรดอ่อน + เบสแก่' ผสมกันโดยให้ 'กรดอ่อนเหลือ' ก็จะได้บัฟเฟอร์เหมือนกัน!", en: "Buffer trick: Mixing excess weak acid with a strong base also creates a buffer solution!" },
+      },
+    ];
+
+    const INDICATORS = {
+      methyl_orange: { name: { th: "เมทิลออเรนจ์ (MO)", en: "Methyl Orange (MO)" }, low: 3.1, high: 4.4, cLow: "#ef4444", cMid: "#f97316", cHigh: "#facc15", lName: { th: "แดง", en: "Red" }, mName: { th: "ส้ม", en: "Orange" }, hName: { th: "เหลือง", en: "Yellow" } },
+      methyl_red: { name: { th: "เมทิลเรด (MR)", en: "Methyl Red (MR)" }, low: 4.4, high: 6.2, cLow: "#ef4444", cMid: "#f97316", cHigh: "#facc15", lName: { th: "แดง", en: "Red" }, mName: { th: "ส้ม", en: "Orange" }, hName: { th: "เหลือง", en: "Yellow" } },
+      bromothymol: { name: { th: "บรอมไทมอลบลู (BTB)", en: "Bromothymol Blue (BTB)" }, low: 6.0, high: 7.6, cLow: "#facc15", cMid: "#22c55e", cHigh: "#3b82f6", lName: { th: "เหลือง", en: "Yellow" }, mName: { th: "เขียว", en: "Green" }, hName: { th: "น้ำเงิน", en: "Blue" } },
+      litmus: { name: { th: "ลิตมัส (Litmus)", en: "Litmus" }, low: 4.5, high: 8.3, cLow: "#ef4444", cMid: "#a855f7", cHigh: "#3b82f6", lName: { th: "แดง", en: "Red" }, mName: { th: "ม่วง", en: "Purple" }, hName: { th: "น้ำเงิน", en: "Blue" } },
+      phenolphthalein: { name: { th: "ฟีนอล์ฟทาลีน (PP)", en: "Phenolphthalein (PP)" }, low: 8.3, high: 10.0, cLow: "#e2e8f0", cMid: "#fbcfe8", cHigh: "#ec4899", lName: { th: "ไม่มีสี", en: "Colorless" }, mName: { th: "ชมพูอ่อน", en: "Pale Pink" }, hName: { th: "ชมพูเข้ม", en: "Pink" } },
+    };
+
+    const PUZZLES = [
+      {
+        tag: { th: "แนว 1: กรดแก่/เบสแก่ + ไดโปรติก", en: "Type 1: Strong Base (Diprotic)" },
+        q: { th: "สารละลาย Ba(OH)₂ เข้มข้น 2.5 × 10⁻³ M ที่ 25 °C มีค่า pH เท่าใด (log 5 = 0.70)", en: "What is the pH of a 2.5 × 10⁻³ M Ba(OH)₂ solution at 25 °C? (log 5 = 0.70)" },
+        opts: ["pH = 2.30", "pH = 2.60", "pH = 11.40", "pH = 11.70"],
+        ans: 3,
+        exp: { th: "Ba(OH)₂ แตกตัวให้ 2 OH⁻ → [OH⁻] = 2 × 2.5×10⁻³ = 5×10⁻³ M → pOH = 3 − log 5 = 2.30 → pH = 14 − 2.30 = 11.70", en: "Ba(OH)₂ releases 2 OH⁻ → [OH⁻] = 5×10⁻³ M → pOH = 3 − 0.70 = 2.30 → pH = 14 − 2.30 = 11.70." },
+      },
+      {
+        tag: { th: "แนว 2: แปลง pH ย้อนกลับเป็น [H₃O⁺]", en: "Type 2: Reverse pH → [H₃O⁺]" },
+        q: { th: "สารละลายกรดชนิดหนึ่งมี pH = 3.52 ที่ 25 °C ความเข้มข้น [H₃O⁺] เท่าใด (log 3 = 0.48)", en: "A solution has a pH of 3.52 at 25 °C. Find its [H₃O⁺] concentration (log 3 = 0.48)." },
+        opts: ["3.0 × 10⁻³ M", "3.0 × 10⁻⁴ M", "5.2 × 10⁻⁴ M", "4.8 × 10⁻³ M"],
+        ans: 1,
+        exp: { th: "pH = 3.52 = 4 − 0.48 = 4 − log 3 → [H₃O⁺] = 3.0 × 10⁻⁴ M (ปัดเลขชี้กำลังขึ้น 1 แล้วลบ!)", en: "Write 3.52 as 4 − 0.48 = 4 − log 3 → [H₃O⁺] = 3.0 × 10⁻⁴ M." },
+      },
+      {
+        tag: { th: "แนว 3: กรดอ่อน (Ka & % แตกตัว)", en: "Type 3: Weak Acid (Ka)" },
+        q: { th: "กรดอ่อน HA เข้มข้น 0.10 M มีค่า Ka = 1.0 × 10⁻⁵ มีค่า pH และร้อยละการแตกตัวเท่าใด", en: "Find the pH and percent ionization of 0.10 M weak acid HA (Ka = 1.0 × 10⁻⁵)." },
+        opts: ["pH = 3, 1.0%", "pH = 2, 10%", "pH = 3, 0.1%", "pH = 4, 1.0%"],
+        ans: 0,
+        exp: { th: "[H₃O⁺] = √(Ka·C) = √(10⁻⁵ × 0.1) = 10⁻³ M → pH = 3 · %แตกตัว = (10⁻³/0.1) × 100 = 1.0%", en: "[H₃O⁺] = √(10⁻⁵ × 0.1) = 10⁻³ M → pH = 3; % ionization = (10⁻³/0.1)×100 = 1.0%." },
+      },
+      {
+        tag: { th: "แนว 4A: ผสมน้ำ (กับดัก added to)", en: "Type 4A: Dilution (added to trap)" },
+        q: { th: "มี HCl เข้มข้น 0.10 M ปริมาตร 10 mL เติมน้ำลงไปอีก 90 mL สารละลายที่ได้มี pH เท่าใด", en: "10 mL of 0.10 M HCl has 90 mL of water added to it. What is the pH of the resulting solution?" },
+        opts: ["pH = 1.0", "pH = 2.0", "pH = 3.0", "pH = 1.95"],
+        ans: 1,
+        exp: { th: "added to = จับบวก! V₂ = 10 + 90 = 100 mL (เจือจาง 10 เท่า) → C₂ = 0.01 M = 10⁻² M → pH = 2.0", en: "'added to' means V₂ = 10 + 90 = 100 mL (10× dilution) → C₂ = 0.01 M → pH = 2.0." },
+      },
+      {
+        tag: { th: "แนว 4B: ผสมน้ำ (กับดัก diluted to)", en: "Type 4B: Dilution (diluted to trap)" },
+        q: { th: "นำ HCl pH = 2.0 ปริมาตร 10 mL มาเจือจางจนมีปริมาตรสุดท้ายเป็น 1,000 mL จะได้ pH เท่าใด", en: "10 mL of HCl (pH = 2.0) is diluted to a final volume of 1,000 mL. Find the new pH." },
+        opts: ["pH = 3.0", "pH = 4.0", "pH = 5.0", "pH = 2.0"],
+        ans: 1,
+        exp: { th: "diluted to = V₂ คือ 1,000 mL เลย (เพิ่ม 100 เท่า = 10²) → pH กรดแก่เพิ่มขึ้น +2 หน่วย = 2 + 2 = 4.0", en: "'diluted to' means V₂ = 1,000 mL (100× = 10² dilution) → pH increases by 2 → pH = 4.0." },
+      },
+      {
+        tag: { th: "แนว 5: กรดเจือจางมาก (≤ 10⁻⁶ M)", en: "Type 5: Very Dilute Acid Trap" },
+        q: { th: "สารละลาย HCl เข้มข้น 1.0 × 10⁻⁸ M ที่ 25 °C มีค่า pH ประมาณเท่าใด", en: "What is the approximate pH of 1.0 × 10⁻⁸ M HCl at 25 °C?" },
+        opts: ["pH = 8.00", "pH = 7.00", "pH ≈ 6.98 (น้อยกว่า 7 เล็กน้อย)", "pH = 6.00"],
+        ans: 2,
+        exp: { th: "กรดเจือจางมากต้องคิด H⁺ จากน้ำ (10⁻⁷ M) ด้วย → [H⁺]รวม ≈ 1.05×10⁻⁷ → pH ≈ 6.98 (เป็นกรดอ่อนๆ ห้ามตอบ 8!)", en: "Include water's 10⁻⁷ M H⁺! Total [H⁺] ≈ 1.05×10⁻⁷ M → pH ≈ 6.98 (never 8!)." },
+      },
+      {
+        tag: { th: "แนว 6: ผสมกรดแก่ + กรดแก่", en: "Type 6: Mixing Acid + Acid" },
+        q: { th: "ผสม HCl 0.10 M 20 mL กับ H₂SO₄ 0.05 M 20 mL สารละลายผสมที่ได้มี pH เท่าใด", en: "20 mL of 0.10 M HCl is mixed with 20 mL of 0.05 M diprotic H₂SO₄. Find the pH of the resulting solution." },
+        opts: ["pH = 1.00", "pH = 1.30", "pH = 1.52", "pH = 2.00"],
+        ans: 0,
+        exp: { th: "mmol H⁺ จาก HCl = 0.10×20 = 2 · จาก H₂SO₄ (a=2!) = 2×0.05×20 = 2 → รวม = 4 mmol ใน 40 mL → [H⁺] = 4/40 = 0.10 M → pH = 1.00", en: "mmol H⁺ = (0.10×20) + (2×0.05×20) = 4 mmol in 40 mL total → [H⁺] = 0.10 M → pH = 1.00." },
+      },
+      {
+        tag: { th: "แนว 7: ผสมกรดแก่ + เบสแก่ (excess)", en: "Type 7: Mixing Acid + Base (Excess)" },
+        q: { th: "ผสม HCl 0.10 M 20 mL กับ NaOH 0.10 M 30 mL สารละลายผสมที่ได้มีค่า pH เท่าใด (log 2 = 0.30)", en: "20 mL of 0.10 M HCl is mixed with 30 mL of 0.10 M NaOH. Find the pH of the resulting solution (log 2 = 0.30)." },
+        opts: ["pH = 1.70", "pH = 7.00", "pH = 12.30", "pH = 12.70"],
+        ans: 2,
+        exp: { th: "mmol H⁺ = 2, mmol OH⁻ = 3 → เหลือ OH⁻ (excess) = 1 mmol ใน Vรวม = 50 mL → [OH⁻] = 1/50 = 2×10⁻² → pOH = 1.70 → pH = 12.30", en: "Excess OH⁻ = 3 − 2 = 1 mmol in 50 mL total → [OH⁻] = 0.02 = 2×10⁻² M → pOH = 1.70 → pH = 12.30." },
+      },
+      {
+        tag: { th: "แนว 8A: อุณหภูมิสูง (Kw ที่ 60 °C)", en: "Type 8A: Temperature & Kw (60 °C)" },
+        q: { th: "ที่อุณหภูมิ 60 °C ค่า Kw = 1.0 × 10⁻¹³ น้ำบริสุทธิ์มี pH และสมบัติเป็นอย่างไร", en: "At 60 °C (endothermic), Kw = 1.0 × 10⁻¹³. What are the pH and nature of pure water?" },
+        opts: ["pH = 6.5 (เป็นกรด)", "pH = 6.5 (เป็นกลาง)", "pH = 7.0 (เป็นกลาง)", "pH = 7.5 (เป็นเบส)"],
+        ans: 1,
+        exp: { th: "[H₃O⁺] = [OH⁻] = √(10⁻¹³) = 10⁻⁶·⁵ → pH = 6.5 แต่ [H₃O⁺] = [OH⁻] เท่ากันจึงเป็นกลางเสมอ!", en: "[H₃O⁺] = [OH⁻] = 10⁻⁶·⁵ → pH = 6.5, and pure water is always neutral!" },
+      },
+      {
+        tag: { th: "แนว 8B: บัฟเฟอร์ (Henderson–Hasselbalch)", en: "Type 8B: Buffer Solution" },
+        q: { th: "ข้อใดผสมกันแล้วได้ 'สารละลายบัฟเฟอร์' (Buffer solution)", en: "Which mixture forms a buffer solution?" },
+        opts: ["HCl 10 mL + NaOH 10 mL (0.1 M)", "CH₃COOH 20 mL + NaOH 10 mL (0.1 M)", "CH₃COOH 10 mL + NaOH 20 mL (0.1 M)", "NaCl + H₂O"],
+        ans: 1,
+        exp: { th: "CH₃COOH (2 mmol) + NaOH (1 mmol) → เหลือกรดอ่อน 1 mmol + เกิดเกลือ CH₃COONa 1 mmol → เป็นบัฟเฟอร์ (pH = pKa)!", en: "Excess weak acid (CH₃COOH) + strong base (NaOH) yields weak acid + conjugate salt = buffer solution!" },
+      },
+      {
+        tag: { th: "แนว 9A: อินดิเคเตอร์หลายตัว (สีกลาง)", en: "Type 9A: Multi-Indicator (Transition)" },
+        q: { th: "สารละลาย X: หยดเมทิลออเรนจ์ (3.1–4.4 แดง→เหลือง) ได้เหลือง, เมทิลเรด (4.4–6.2 แดง→เหลือง) ได้ส้ม ช่วง pH ของ X คือ", en: "Solution X turns Methyl Orange (3.1–4.4 R→Y) yellow and Methyl Red (4.4–6.2 R→Y) orange. Find the pH range." },
+        opts: ["pH < 3.1", "3.1 < pH < 4.4", "4.4 ≤ pH ≤ 6.2", "pH > 6.2"],
+        ans: 2,
+        exp: { th: "MO สีเหลือง (ฝั่งขวา ≥ 4.4) ∩ MR สีส้ม (ช่วงเปลี่ยนสี 4.4–6.2) → คำตอบคือ 4.4 ≤ pH ≤ 6.2", en: "MO yellow (≥ 4.4) ∩ MR orange (4.4–6.2) = 4.4 ≤ pH ≤ 6.2." },
+      },
+      {
+        tag: { th: "แนว 9B: อินดิเคเตอร์หลายตัว (ตัด 3 ตัว)", en: "Type 9B: Multi-Indicator (3 Indicators)" },
+        q: { th: "สาร Y: เมทิลเรด (4.4–6.2 แดง→เหลือง) ได้เหลือง, บรอมไทมอลบลู (6.0–7.6 เหลือง→น้ำเงิน) ได้น้ำเงิน, ฟีนอล์ฟทาลีน (8.3–10.0 ไม่มีสี→ชมพู) ได้ไม่มีสี ช่วง pH คือ", en: "Solution Y turns MR (4.4–6.2 R→Y) yellow, BTB (6.0–7.6 Y→B) blue, and PP (8.3–10.0 colorless→pink) colorless. Find pH." },
+        opts: ["6.0 ≤ pH ≤ 7.6", "7.6 ≤ pH ≤ 8.3", "8.3 ≤ pH ≤ 10.0", "4.4 ≤ pH ≤ 6.2"],
+        ans: 1,
+        exp: { th: "MR เหลือง (≥ 6.2) ∩ BTB น้ำเงิน (ฝั่งขวา ≥ 7.6) ∩ PP ไม่มีสี (ฝั่งซ้าย ≤ 8.3) → อินเตอร์เซกชันคือ 7.6 ≤ pH ≤ 8.3!", en: "MR yellow (≥ 6.2) ∩ BTB blue (≥ 7.6) ∩ PP colorless (≤ 8.3) → 7.6 ≤ pH ≤ 8.3!" },
+      },
+      {
+        tag: { th: "แนว 10: มวล (กรัม) → โมลาร์ → pH", en: "Type 10: Mass (g) → Molarity → pH" },
+        q: { th: "ละลาย NaOH (MW = 40) จำนวน 4.0 g ในน้ำจนมีปริมาตรสุดท้าย 500 mL สารละลายมี pH เท่าใด (log 2 = 0.30)", en: "4.0 g of NaOH (MW = 40) is dissolved in water to a final volume of 500 mL. Find the pH (log 2 = 0.30)." },
+        opts: ["pH = 0.70", "pH = 1.30", "pH = 12.70", "pH = 13.30"],
+        ans: 3,
+        exp: { th: "mol = 4.0/40 = 0.10 mol → [OH⁻] = 0.10 / 0.50 L = 0.20 M = 2×10⁻¹ → pOH = 1 − 0.30 = 0.70 → pH = 14 − 0.70 = 13.30", en: "mol = 4.0/40 = 0.10 mol → [OH⁻] = 0.10/0.50 = 0.20 = 2×10⁻¹ M → pOH = 0.70 → pH = 13.30." },
+      },
+      {
+        tag: { th: "แนว 11: เบสอ่อน (Kb → pOH → pH)", en: "Type 11: Weak Base (Kb → pH)" },
+        q: { th: "สารละลายเบสอ่อน NH₃ เข้มข้น 0.10 M (Kb = 1.0 × 10⁻⁵) ที่ 25 °C มีค่า pH เท่าใด", en: "What is the pH of a 0.10 M weak base NH₃ solution (Kb = 1.0 × 10⁻⁵) at 25 °C?" },
+        opts: ["pH = 3.0", "pH = 9.0", "pH = 11.0", "pH = 13.0"],
+        ans: 2,
+        exp: { th: "[OH⁻] = √(Kb·C) = √(10⁻⁵ × 0.1) = 10⁻³ M → pOH = 3 → pH = 14 − 3 = 11.0", en: "[OH⁻] = √(Kb·C) = √(10⁻⁵ × 0.1) = 10⁻³ M → pOH = 3 → pH = 11.0." },
+      },
+      {
+        tag: { th: "แนว 5B: เบสเจือจางมาก (10⁻⁸ M NaOH)", en: "Type 5B: Very Dilute Base Trap" },
+        q: { th: "สารละลาย NaOH เข้มข้น 1.0 × 10⁻⁸ M ที่ 25 °C มีค่า pH ประมาณเท่าใด", en: "What is the approximate pH of 1.0 × 10⁻⁸ M NaOH at 25 °C?" },
+        opts: ["pH = 6.00", "pH = 7.00", "pH ≈ 7.02 (มากกว่า 7 เล็กน้อย)", "pH = 8.00"],
+        ans: 2,
+        exp: { th: "เบสเจือจางมากต้องรวม OH⁻ จากน้ำ (10⁻⁷ M) ด้วย → [OH⁻]รวม ≈ 1.05×10⁻⁷ → pOH ≈ 6.98 → pH ≈ 7.02 (เป็นเบสอ่อนๆ ห้ามตอบ 6!)", en: "Include water's 10⁻⁷ M OH⁻ → pOH ≈ 6.98 → pH ≈ 7.02 (slightly basic, never 6!)." },
+      },
+      {
+        tag: { th: "แนว 7B: ไทเทรตจุดสมดุล (aC₁V₁ = bC₂V₂)", en: "Type 7B: Titration Equivalence" },
+        q: { th: "ใช้ NaOH 0.20 M ปริมาตร 25 mL ไทเทรตสะเทินกับกรดไดโปรติก H₂SO₄ 25 mL พอดี กรด H₂SO₄ เข้มข้นกี่ M", en: "25 mL of 0.20 M NaOH completely neutralized 25 mL of diprotic H₂SO₄. Find the molarity of H₂SO₄." },
+        opts: ["0.05 M", "0.10 M", "0.20 M", "0.40 M"],
+        ans: 1,
+        exp: { th: "aC₁V₁ = bC₂V₂ → 2 × C₁ × 25 = 1 × 0.20 × 25 → C₁ = 0.10 M (อย่าลืม a = 2 สำหรับ H₂SO₄!)", en: "Use aC₁V₁ = bC₂V₂ with a = 2 for diprotic H₂SO₄ → 2(C₁)(25) = 1(0.20)(25) → C₁ = 0.10 M." },
+      },
+    ];
+
+    // ==================== PRE-EXAM VOCAB DECK & ANIMATED 11-TYPE pH WALKTHROUGH ====================
+    const VOCAB_DECK = [
+      {
+        cat: { th: "1. ประเภทสาร & ความแรง (Acids, Bases & Strength)", en: "1. Acids, Bases & Strength" },
+        items: [
+          { en: "strong acid / strong base", type: "term", th: "กรดแก่ / เบสแก่", rule: "แตกตัว 100% ไม่ต้องใช้ Ka/Kb เช่น HCl, HNO₃, NaOH, Ba(OH)₂" },
+          { en: "weak acid / weak base", type: "term", th: "กรดอ่อน / เบสอ่อน", rule: "แตกตัวบางส่วน → ต้องใช้สูตร [H₃O⁺] = √(Ka·C) หรือ [OH⁻] = √(Kb·C)" },
+          { en: "diprotic / triprotic", type: "clue", th: "กรดที่ให้ 2 H⁺ / 3 H⁺", rule: "เช่น H₂SO₄ (a = 2), Ba(OH)₂ (b = 2) → อย่าลืมคูณ 2!" },
+          { en: "percent ionization", type: "term", th: "ร้อยละการแตกตัว (%α)", rule: "([H₃O⁺] / C) × 100% (เจือจางด้วยน้ำแล้วยิ่งสูงขึ้น)" },
+          { en: "conjugate acid-base pair", type: "term", th: "คู่กรด–เบสคอนจูเกต", rule: "สูตรต่างกันแค่ H⁺ 1 ตัวเท่านั้น (กรดแก่→เบสอ่อน)" },
+        ]
+      },
+      {
+        cat: { th: "2. ความเข้มข้น & ปริมาตร (Concentration & Volume)", en: "2. Concentration & Volume" },
+        items: [
+          { en: "molarity (M) / concentration", type: "term", th: "ความเข้มข้นโมลาร์ (mol/L)", rule: "ค่า C ในสูตร C₁V₁ = C₂V₂ หรือ [H₃O⁺]" },
+          { en: "initial / original", type: "clue", th: "เริ่มต้น (C₁, V₁)", rule: "ค่าก่อนเติมน้ำหรือก่อนผสม" },
+          { en: "final volume / total volume", type: "trap", th: "ปริมาตรสุดท้าย / ปริมาตรรวม (V₂)", rule: "ใช้เป็นตัวหารในขั้นตอนสุดท้ายเสมอ!" },
+          { en: "resulting solution", type: "clue", th: "สารละลายผสม/ที่ได้สุดท้าย", rule: "ต้องรวมปริมาตร (V₁ + V₂) ก่อนหา [H⁺] หรือ [OH⁻]" },
+          { en: "aqueous solution", type: "term", th: "สารละลายที่มีน้ำเป็นตัวทำละลาย", rule: "ถ้าโจทย์ไม่บอกอุณหภูมิ ให้ถือว่าอยู่ที่ 25 °C (Kw = 10⁻¹⁴)" },
+        ]
+      },
+      {
+        cat: { th: "3. กับดักผสมน้ำ & ผสมกรด-เบส (Dilution & Mixing Traps)", en: "3. Dilution & Mixing Traps" },
+        items: [
+          { en: "diluted to [V₂]", type: "trap", th: "เจือจางจนมีปริมาตรสุดท้ายเป็น V₂", rule: "⚠️ ใช้เลขนั้นเป็น V₂ เลย ห้ามเอาไปบวกเพิ่ม!" },
+          { en: "added to [V₁]", type: "trap", th: "เติมน้ำ/สารลงไปเพิ่มอีก...", rule: "⚠️ ต้องจับบวก: V₂ = V₁ + Vน้ำที่เติม!" },
+          { en: "10 times / 100 times", type: "clue", th: "เจือจาง 10 เท่า / 100 เท่า", rule: "กรดแก่: pH เพิ่ม +1 / +2 · เบสแก่: pH ลด −1 / −2" },
+          { en: "excess / remaining", type: "trap", th: "ส่วนที่เหลือ / มากเกินพอ", rule: "⚠️ หา mmol ที่เหลือ (|mol H⁺ − mol OH⁻|) แล้วหาร Vรวม" },
+          { en: "neutralized / equivalence point", type: "clue", th: "สะเทินพอดี / จุดสมดุล", rule: "ใช้สูตร aC₁V₁ = bC₂V₂ (โมล H⁺ = โมล OH⁻)" },
+        ]
+      },
+      {
+        cat: { th: "4. อุณหภูมิ น้ำ เกลือ & บัฟเฟอร์ (Temp, Salt & Buffer)", en: "4. Temp, Salt & Buffer" },
+        items: [
+          { en: "at 60 °C (endothermic)", type: "trap", th: "ที่อุณหภูมิสูง (ดูดความร้อน)", rule: "⚠️ Kw เพิ่ม → pH น้ำ < 7 แต่ยังเป็นกลาง (pH + pOH ≠ 14)" },
+          { en: "pure water / neutral", type: "clue", th: "น้ำบริสุทธิ์ / เป็นกลาง", rule: "[H₃O⁺] = [OH⁻] เสมอทุกอุณหภูมิ" },
+          { en: "hydrolysis", type: "term", th: "ปฏิกิริยาไฮโดรไลซิสของเกลือ", rule: "ฝ่ายอ่อนกำหนด pH (เกลือกรด pH<7, เกลือเบส pH>7)" },
+          { en: "buffer solution", type: "term", th: "สารละลายบัฟเฟอร์", rule: "กรดอ่อน+เกลือ หรือ เบสอ่อน+เกลือ → pH = pKa + log([เกลือ]/[กรด])" },
+        ]
+      },
+      {
+        cat: { th: "5. อินดิเคเตอร์ (Indicators)", en: "5. Multi-Indicators" },
+        items: [
+          { en: "transition range", type: "term", th: "ช่วงเปลี่ยนสี (ต่ำ–สูง)", rule: "ฝั่งซ้าย (≤ต่ำ) = สีกรด · ฝั่งขวา (≥สูง) = สีเบส" },
+          { en: "turns yellow / blue / red", type: "clue", th: "เปลี่ยนเป็นสี...", rule: "เทียบกับช่วง pH แล้วเขียนเป็นอสมการ (เช่น pH ≥ 4.4)" },
+          { en: "colorless / pale pink", type: "clue", th: "ไม่มีสี / ชมพูอ่อน", rule: "พบบ่อยในฟีนอล์ฟทาลีน (8.3–10.0): ไม่มีสี ≤ 8.3" },
+        ]
+      },
+    ];
+
+    const WALKTHROUGHS = [
+      {
+        id: 1,
+        badge: { th: "แนว 1 · พื้นฐาน + ไดโปรติก", en: "Type 1 · Strong Base (2 OH⁻)" },
+        title: { th: "หาค่า pH ของกรดแก่/เบสแก่ (ระวังแตกตัว 2 เท่า!)", en: "Find pH of Strong Acid/Base (Diprotic Trap)" },
+        enTokens: [
+          { txt: "Calculate the ", type: "plain" },
+          { txt: "pH", type: "term", th: "หาค่า pH (ไม่ใช่ pOH!)" },
+          { txt: " of a ", type: "plain" },
+          { txt: "2.5 × 10⁻³ M", type: "clue", th: "ความเข้มข้น C = 2.5 × 10⁻³ M" },
+          { txt: " ", type: "plain" },
+          { txt: "Ba(OH)₂", type: "trap", th: "⚠️ เบสแก่ให้ 2 OH⁻ (ต้องคูณ 2!)" },
+          { txt: " ", type: "plain" },
+          { txt: "strong base", type: "term", th: "เบสแก่ แตกตัว 100%" },
+          { txt: " solution ", type: "plain" },
+          { txt: "at 25 °C", type: "clue", th: "ที่ 25 °C ใช้ pH + pOH = 14" },
+          { txt: " (log 5 = 0.70).", type: "plain" },
+        ],
+        thText: "จงคำนวณค่า pH ของสารละลายเบสแก่ Ba(OH)₂ เข้มข้น 2.5 × 10⁻³ M ที่อุณหภูมิ 25 °C (log 5 = 0.70)",
+        extracts: [
+          { k: "Ba(OH)₂ (strong base)", v: "แตกตัว 100% และให้ OH⁻ จำนวน 2 ตัว (b = 2)" },
+          { k: "[OH⁻]", v: "2 × (2.5 × 10⁻³) = 5.0 × 10⁻³ M" },
+          { k: "at 25 °C", v: "pH + pOH = 14" },
+        ],
+        formulaSteps: [
+          "1) pOH = −log[OH⁻] = −log(5 × 10⁻³)",
+          "2) ดึงเลขชี้กำลัง: pOH = 3 − log 5 = 3 − 0.70 = 2.30",
+          "3) แปลงเป็น pH: pH = 14 − pOH = 14 − 2.30 = 11.70",
+        ],
+        answer: "pH = 11.70",
+        trapWarn: "จุดหลอกยอดฮิต: ลืมคูณ 2 จาก Ba(OH)₂ หรือตอบ 2.30 (ซึ่งเป็นค่า pOH ไม่ใช่ pH!)",
+      },
+      {
+        id: 2,
+        badge: { th: "แนว 2 · แปลง pH ย้อนกลับ", en: "Type 2 · Reverse pH → [H₃O⁺]" },
+        title: { th: "รู้ค่า pH ทศนิยม แล้วหาความเข้มข้น [H₃O⁺] ย้อนกลับ", en: "Reverse Calculation: Given pH → Find [H₃O⁺]" },
+        enTokens: [
+          { txt: "An ", type: "plain" },
+          { txt: "aqueous solution", type: "term", th: "สารละลายในน้ำ" },
+          { txt: " has a ", type: "plain" },
+          { txt: "pH = 3.52", type: "clue", th: "ค่า pH = 3.52 → มองเป็น (4 − 0.48)" },
+          { txt: " ", type: "plain" },
+          { txt: "at 25 °C", type: "clue", th: "25 °C" },
+          { txt: ". What is its ", type: "plain" },
+          { txt: "[H₃O⁺]", type: "term", th: "ถามหาความเข้มข้นไฮโดรเนียมไอออน" },
+          { txt: " (log 3 = 0.48)?", type: "plain" },
+        ],
+        thText: "สารละลายในน้ำมีค่า pH = 3.52 ที่ 25 °C จงหาความเข้มข้น [H₃O⁺] (log 3 = 0.48)",
+        extracts: [
+          { k: "pH = 3.52", v: "ปัดเลขหน้าขึ้น 1 ขั้นเป็น 4 → 3.52 = 4 − 0.48" },
+          { k: "0.48", v: "โจทย์ให้ log 3 = 0.48 → แทนกลับเป็น log 3" },
+        ],
+        formulaSteps: [
+          "1) pH = 3.52 = 4 − 0.48 = 4 − log 3",
+          "2) เทียบสูตร pH = y − log x → ได้ y = 4, x = 3",
+          "3) [H₃O⁺] = x × 10⁻ʸ = 3.0 × 10⁻⁴ M",
+        ],
+        answer: "[H₃O⁺] = 3.0 × 10⁻⁴ M",
+        trapWarn: "อย่าเผลอเขียนเป็น 3.0 × 10⁻³ M! เลขชี้กำลังต้องเป็นจำนวนเต็มที่มากกว่า 3.52 อยู่ 1 ขั้น (คือ 4)",
+      },
+      {
+        id: 3,
+        badge: { th: "แนว 3 · กรดอ่อน (Ka & %แตกตัว)", en: "Type 3 · Weak Acid (Ka)" },
+        title: { th: "คำนวณ pH กรดอ่อน/เบสอ่อน จากค่า Ka และร้อยละการแตกตัว", en: "Weak Acid pH from Ka & Percent Ionization" },
+        enTokens: [
+          { txt: "Find the ", type: "plain" },
+          { txt: "pH", type: "term", th: "หาค่า pH" },
+          { txt: " and ", type: "plain" },
+          { txt: "percent ionization", type: "term", th: "ร้อยละการแตกตัว = ([H⁺]/C)×100" },
+          { txt: " of ", type: "plain" },
+          { txt: "0.10 M", type: "clue", th: "ความเข้มข้นเริ่มต้น C = 0.10 M" },
+          { txt: " ", type: "plain" },
+          { txt: "weak acid", type: "trap", th: "⚠️ กรดอ่อน แตกตัวไม่หมด! ห้ามใช้ [H⁺]=C" },
+          { txt: " HA (", type: "plain" },
+          { txt: "Ka = 1.0 × 10⁻⁵", type: "clue", th: "ค่าคงที่กรด Ka = 10⁻⁵" },
+          { txt: ").", type: "plain" },
+        ],
+        thText: "จงหาค่า pH และร้อยละการแตกตัวของกรดอ่อน HA เข้มข้น 0.10 M (Ka = 1.0 × 10⁻⁵)",
+        extracts: [
+          { k: "weak acid (C = 0.10)", v: "เช็ค C/Ka = 0.1/10⁻⁵ = 10⁴ ≥ 100 → ใช้สูตรลัด √(Ka·C) ได้" },
+          { k: "Ka = 1.0 × 10⁻⁵", v: "แทนค่าลงใน √(Ka·C)" },
+        ],
+        formulaSteps: [
+          "1) [H₃O⁺] = √(Ka · C) = √(10⁻⁵ × 10⁻¹) = √(10⁻⁶) = 1.0 × 10⁻³ M",
+          "2) pH = −log(1.0 × 10⁻³) = 3.00",
+          "3) % แตกตัว = ([H₃O⁺] / C) × 100 = (10⁻³ / 0.10) × 100 = 1.0%",
+        ],
+        answer: "pH = 3.00 , แตกตัว 1.0%",
+        trapWarn: "เห็นคำว่า weak acid หรือมี Ka/Kb ปุ๊บ ห้ามเอา C ไป -log ทันที ต้องถอดรูท √(Ka·C) ก่อนเสมอ!",
+      },
+      {
+        id: 4,
+        badge: { th: "แนว 4 · ผสมน้ำ (added to vs diluted to)", en: "Type 4 · Water Dilution Trap" },
+        title: { th: "เจือจางด้วยน้ำ (กับดัก added to vs diluted to)", en: "Water Dilution: 'added to' vs 'diluted to'" },
+        enTokens: [
+          { txt: "10 mL of 0.10 M HCl", type: "clue", th: "V₁ = 10 mL, C₁ = 0.10 M" },
+          { txt: " has 90 mL of water ", type: "plain" },
+          { txt: "added to", type: "trap", th: "⚠️ เติมเพิ่ม! ต้องจับบวก V₂ = 10 + 90 = 100 mL" },
+          { txt: " it. Find the pH of the ", type: "plain" },
+          { txt: "resulting solution", type: "clue", th: "สารละลายสุดท้ายหลังผสม" },
+          { txt: ".", type: "plain" },
+        ],
+        thText: "มี HCl เข้มข้น 0.10 M ปริมาตร 10 mL เติมน้ำลงไปเพิ่มอีก 90 mL สารละลายที่ได้มี pH เท่าใด",
+        extracts: [
+          { k: "C₁ = 0.10 M, V₁ = 10 mL", v: "กรดเริ่มต้น" },
+          { k: "90 mL added to 10 mL", v: "⚠️ V₂ = 10 + 90 = 100 mL (เจือจาง 10 เท่า)" },
+          { k: "เปรียบเทียบถ้าใช้ diluted to", v: "ถ้าโจทย์เขียน 'diluted to 90 mL' → V₂ = 90 mL เลย!" },
+        ],
+        formulaSteps: [
+          "1) C₁V₁ = C₂V₂  →  (0.10)(10) = C₂(100)",
+          "2) C₂ = 1.0 / 100 = 0.01 M = 1.0 × 10⁻² M",
+          "3) pH = −log(10⁻²) = 2.00 (หรือจำลัด: เจือจาง 10 เท่า → pH เพิ่ม +1)",
+        ],
+        answer: "pH = 2.00",
+        trapWarn: "อ่านคำเชื่อมให้ขาด! added to = จับบวก (V₁+Vเติม) แต่ diluted to = ปริมาตรสุดท้ายเลย (V₂)",
+      },
+      {
+        id: 5,
+        badge: { th: "แนว 5 · กรดเจือจางมาก ≤ 10⁻⁶ M", en: "Type 5 · Very Dilute Acid (10⁻⁸ M)" },
+        title: { th: "กับดักปราบเซียน: กรด/เบสเจือจางมากๆ (10⁻⁸ M)", en: "Ultra-Dilute Strong Acid Trap (10⁻⁸ M HCl)" },
+        enTokens: [
+          { txt: "What is the approximate ", type: "plain" },
+          { txt: "pH", type: "term", th: "ค่า pH" },
+          { txt: " of ", type: "plain" },
+          { txt: "1.0 × 10⁻⁸ M", type: "trap", th: "⚠️ เข้มข้น ≤ 10⁻⁶ M! ห้ามตอบ pH = 8 เด็ดขาด!" },
+          { txt: " ", type: "plain" },
+          { txt: "HCl", type: "term", th: "กรดแก่ (ไม่มีทางเป็นเบสได้)" },
+          { txt: " ", type: "plain" },
+          { txt: "at 25 °C", type: "clue", th: "น้ำมี H⁺ อยู่แล้ว 10⁻⁷ M" },
+          { txt: "?", type: "plain" },
+        ],
+        thText: "สารละลายกรด HCl เข้มข้น 1.0 × 10⁻⁸ M ที่ 25 °C มีค่า pH ประมาณเท่าใด",
+        extracts: [
+          { k: "HCl = 1.0 × 10⁻⁸ M", v: "กรดเจือจางมากจนน้อยกว่า H⁺ ของน้ำบริสุทธิ์ (10⁻⁷ M)" },
+          { k: "H⁺ จากน้ำบริสุทธิ์", v: "ต้องนำ [H⁺] ของน้ำ (~10⁻⁷ M) มารวมด้วย!" },
+        ],
+        formulaSteps: [
+          "1) [H⁺]รวม ≈ [H⁺]กรด + [H⁺]น้ำ ≈ 0.1×10⁻⁷ + 1.0×10⁻⁷ ≈ 1.05 × 10⁻⁷ M",
+          "2) pH = −log(1.05 × 10⁻⁷) ≈ 6.98 (คำนวณละเอียดจากสมดุลน้ำได้ 6.98)",
+          "3) สรุป: กรดอ่อนๆ ยังไง pH ก็ต้อง < 7 เสมอ!",
+        ],
+        answer: "pH ≈ 6.98 (น้อยกว่า 7 เล็กน้อย)",
+        trapWarn: "ใครตอบ pH = 8 โดนหลอกเต็มๆ! กรดละลายน้ำไม่มีทางทำให้ pH > 7 ได้",
+      },
+      {
+        id: 6,
+        badge: { th: "แนว 6 · ผสมกรดแก่ + กรดแก่", en: "Type 6 · Mixing Acid + Acid" },
+        title: { th: "ผสมกรดแก่ 2 ชนิดเข้าด้วยกัน (รวมโมลหาร Vรวม)", en: "Mixing Two Strong Acids (Total H⁺ / Total V)" },
+        enTokens: [
+          { txt: "20 mL of 0.10 M HCl", type: "clue", th: "กรด 1: mmol H⁺ = 0.10 × 20 = 2" },
+          { txt: " is ", type: "plain" },
+          { txt: "mixed with", type: "clue", th: "นำมาผสมกัน → รวมโมล + รวมปริมาตร" },
+          { txt: " 20 mL of 0.05 M ", type: "plain" },
+          { txt: "diprotic", type: "trap", th: "⚠️ ไดโปรติก! ให้ 2 H⁺ (a = 2)" },
+          { txt: " H₂SO₄. Find pH of the ", type: "plain" },
+          { txt: "resulting solution", type: "clue", th: "หาร Vรวม = 20 + 20 = 40 mL" },
+          { txt: ".", type: "plain" },
+        ],
+        thText: "ผสม HCl 0.10 M 20 mL กับกรดไดโปรติก H₂SO₄ 0.05 M 20 mL สารละลายผสมที่ได้มี pH เท่าใด",
+        extracts: [
+          { k: "mmol H⁺ (HCl)", v: "1 × 0.10 × 20 = 2.0 mmol" },
+          { k: "mmol H⁺ (H₂SO₄)", v: "2 × 0.05 × 20 = 2.0 mmol (a = 2)" },
+          { k: "Vรวม (Total Volume)", v: "20 + 20 = 40 mL" },
+        ],
+        formulaSteps: [
+          "1) [H⁺]ผสม = (a₁C₁V₁ + a₂C₂V₂) / (V₁ + V₂)",
+          "2) [H⁺]ผสม = (2.0 + 2.0) / 40 = 4.0 / 40 = 0.10 M = 10⁻¹ M",
+          "3) pH = −log(10⁻¹) = 1.00",
+        ],
+        answer: "pH = 1.00",
+        trapWarn: "ห้ามเอา pH มาบวกหรือเฉลี่ยกันตรงๆ เด็ดขาด! ต้องแปลงเป็น mmol ก่อนแล้วหาร Vรวม",
+      },
+      {
+        id: 7,
+        badge: { th: "แนว 7 · ผสมกรดแก่ + เบสแก่ (Excess)", en: "Type 7 · Acid + Base (Excess)" },
+        title: { th: "ผสมกรดแก่กับเบสแก่ แล้วหาตัวเหลือ (Excess)", en: "Mixing Strong Acid + Strong Base (Find Excess)" },
+        enTokens: [
+          { txt: "20 mL of 0.10 M HCl", type: "clue", th: "mmol H⁺ = 0.10 × 20 = 2 mmol" },
+          { txt: " is ", type: "plain" },
+          { txt: "mixed with", type: "clue", th: "ผสมกับเบส → เกิดสะเทิน หักลบกัน" },
+          { txt: " 30 mL of 0.10 M NaOH. Find the pH of the ", type: "plain" },
+          { txt: "resulting solution", type: "trap", th: "⚠️ หาตัวที่เหลือ (excess) แล้วหาร Vรวม = 50 mL!" },
+          { txt: " (log 2 = 0.30).", type: "plain" },
+        ],
+        thText: "ผสม HCl 0.10 M 20 mL กับ NaOH 0.10 M 30 mL สารละลายผสมที่ได้มีค่า pH เท่าใด (log 2 = 0.30)",
+        extracts: [
+          { k: "mmol H⁺", v: "0.10 × 20 = 2 mmol" },
+          { k: "mmol OH⁻", v: "0.10 × 30 = 3 mmol (มากกว่า → เหลือเบส!)" },
+          { k: "excess OH⁻", v: "3 − 2 = 1 mmol ใน Vรวม = 20 + 30 = 50 mL" },
+        ],
+        formulaSteps: [
+          "1) [OH⁻]เหลือ = 1 mmol / 50 mL = 0.02 M = 2 × 10⁻² M",
+          "2) pOH = 2 − log 2 = 2 − 0.30 = 1.70",
+          "3) pH = 14 − pOH = 14 − 1.70 = 12.30",
+        ],
+        answer: "pH = 12.30",
+        trapWarn: "ถ้าเหลือ OH⁻ ตัวเลขที่หารได้คือ [OH⁻] → หาได้ pOH ก่อน! อย่าลืมเอา 14 มาลบเพื่อให้เป็น pH",
+      },
+      {
+        id: 8,
+        badge: { th: "แนว 8 · อุณหภูมิ 60°C & บัฟเฟอร์", en: "Type 8 · Temp (60°C) & Buffer" },
+        title: { th: "น้ำที่อุณหภูมิสูง (Kw เปลี่ยน) & สารละลายบัฟเฟอร์", en: "Water at 60 °C (Kw) & Buffer Calculation" },
+        enTokens: [
+          { txt: "A ", type: "plain" },
+          { txt: "buffer solution", type: "term", th: "บัฟเฟอร์ = กรดอ่อน + เกลือของกรดอ่อน" },
+          { txt: " contains 0.10 M CH₃COOH (pKa = 4.74) and 0.30 M CH₃COONa. Also, ", type: "plain" },
+          { txt: "at 60 °C", type: "trap", th: "⚠️ ที่ 60 °C: pH+pOH ≠ 14 แต่น้ำบริสุทธิ์ยังเป็นกลาง!" },
+          { txt: " (", type: "plain" },
+          { txt: "endothermic", type: "term", th: "ดูดความร้อน → Kw เพิ่มเมื่อ T เพิ่ม" },
+          { txt: "), ", type: "plain" },
+          { txt: "pure water", type: "clue", th: "[H⁺] = [OH⁻] เสมอ" },
+          { txt: " has Kw = 10⁻¹³.", type: "plain" },
+        ],
+        thText: "สารละลายบัฟเฟอร์มี CH₃COOH 0.10 M (pKa = 4.74) และ CH₃COONa 0.30 M มี pH เท่าใด (log 3 = 0.48) และที่ 60 °C (Kw = 10⁻¹³) น้ำบริสุทธิ์มี pH เท่าใด",
+        extracts: [
+          { k: "Buffer (กรดอ่อน + เกลือ)", v: "[กรด] = 0.10 M, [เกลือ] = 0.30 M, pKa = 4.74" },
+          { k: "Pure water at 60 °C", v: "Kw = 10⁻¹³ → [H⁺] = [OH⁻] = √10⁻¹³ = 10⁻⁶·⁵" },
+        ],
+        formulaSteps: [
+          "1) บัฟเฟอร์: pH = pKa + log([เกลือ]/[กรด]) = 4.74 + log(0.30/0.10)",
+          "2) pH = 4.74 + log 3 = 4.74 + 0.48 = 5.22",
+          "3) น้ำที่ 60 °C: pH = 6.50 และยังเป็นกลาง (Neutral) เพราะ [H⁺] = [OH⁻]",
+        ],
+        answer: "บัฟเฟอร์ pH = 5.22 | น้ำที่ 60°C pH = 6.50 (กลาง)",
+        trapWarn: "โจทย์ชอบหลอกว่าน้ำที่ 60 °C มี pH = 6.5 จึงเป็นกรด — ผิด! น้ำบริสุทธิ์เป็นกลางเสมอ!",
+      },
+      {
+        id: 9,
+        badge: { th: "แนว 9 · อินดิเคเตอร์หลายตัว", en: "Type 9 · Multi-Indicator Intersection" },
+        title: { th: "หาช่วง pH จากอินดิเคเตอร์หลายตัวพร้อมกัน (ตัดช่วงสี)", en: "Find pH Interval Using Multiple Indicators" },
+        enTokens: [
+          { txt: "Solution Y ", type: "plain" },
+          { txt: "turns", type: "clue", th: "เปลี่ยนเป็นสี..." },
+          { txt: " Methyl Red (4.4–6.2 R→Y) ", type: "plain" },
+          { txt: "yellow", type: "clue", th: "ฝั่งขวา (≥ 6.2)" },
+          { txt: ", Bromothymol Blue (6.0–7.6 Y→B) ", type: "plain" },
+          { txt: "blue", type: "clue", th: "ฝั่งขวา (≥ 7.6)" },
+          { txt: ", and Phenolphthalein (8.3–10.0 colorless→pink) ", type: "plain" },
+          { txt: "colorless", type: "trap", th: "⚠️ ฝั่งซ้าย (≤ 8.3)" },
+          { txt: ".", type: "plain" },
+        ],
+        thText: "สารละลาย Y หยดเมทิลเรด (4.4–6.2 แดง→เหลือง) ได้สีเหลือง, บรอมไทมอลบลู (6.0–7.6 เหลือง→น้ำเงิน) ได้สีน้ำเงิน และฟีนอล์ฟทาลีน (8.3–10.0 ไม่มีสี→ชมพู) ได้ไม่มีสี ช่วง pH คือเท่าใด",
+        extracts: [
+          { k: "MR (4.4–6.2 แดง→เหลือง) ได้เหลือง", v: "สีขวา → pH ≥ 6.2" },
+          { k: "BTB (6.0–7.6 เหลือง→น้ำเงิน) ได้น้ำเงิน", v: "สีขวา → pH ≥ 7.6" },
+          { k: "PP (8.3–10.0 ไม่มีสี→ชมพู) ได้ไม่มีสี", v: "สีซ้าย → pH ≤ 8.3" },
+        ],
+        formulaSteps: [
+          "1) แปลงทุกตัวเป็นอสมการ: (pH ≥ 6.2) ∩ (pH ≥ 7.6) ∩ (pH ≤ 8.3)",
+          "2) เอาขอบล่างที่มากที่สุด: max(6.2, 7.6) = 7.6",
+          "3) จับคู่กับขอบบน: 7.6 ≤ pH ≤ 8.3",
+        ],
+        answer: "7.6 ≤ pH ≤ 8.3",
+        trapWarn: "ดูลำดับช่วงสีให้ดี! ตัวเลขซ้าย = สีซ้าย (กรด) · ตัวเลขขวา = สีขวา (เบส) · ถ้าได้สีผสม = อยู่ระหว่างสองเลขนั้น",
+      },
+      {
+        id: 10,
+        badge: { th: "แนว 10 · มวล (กรัม) → pH", en: "Type 10 · Mass (g) → Molarity → pH" },
+        title: { th: "โจทย์ให้มวลเป็นกรัม (g) → แปลงเป็นโมลาร์แล้วหา pH", en: "Given Mass (g) & Volume → Find Molarity & pH" },
+        enTokens: [
+          { txt: "4.0 g of ", type: "clue", th: "มวล m = 4.0 g → หา mol = m / MW" },
+          { txt: "NaOH", type: "term", th: "เบสแก่ (แตกตัว 100%, b = 1)" },
+          { txt: " (MW = 40) is dissolved in water ", type: "plain" },
+          { txt: "to a final volume of", type: "trap", th: "⚠️ ปริมาตรสุดท้าย V = 500 mL = 0.50 L" },
+          { txt: " 500 mL. Find the pH (log 2 = 0.30).", type: "plain" },
+        ],
+        thText: "ละลาย NaOH (MW = 40) จำนวน 4.0 g ในน้ำจนได้สารละลายปริมาตรสุดท้าย 500 mL สารละลายมี pH เท่าใด (log 2 = 0.30)",
+        extracts: [
+          { k: "mol = g / MW", v: "4.0 / 40 = 0.10 mol" },
+          { k: "Molarity (C = mol / L)", v: "500 mL = 0.50 L → [OH⁻] = 0.10 / 0.50 = 0.20 M" },
+          { k: "0.20 M", v: "เขียนเป็น 2 × 10⁻¹ M เพื่อถอด log ง่าย" },
+        ],
+        formulaSteps: [
+          "1) [OH⁻] = 0.20 M = 2 × 10⁻¹ M",
+          "2) pOH = 1 − log 2 = 1 − 0.30 = 0.70",
+          "3) pH = 14 − pOH = 14 − 0.70 = 13.30",
+        ],
+        answer: "pH = 13.30",
+        trapWarn: "อย่าลืมเปลี่ยน mL เป็นลิตร (÷ 1,000) ก่อนหารเพื่อหาความเข้มข้นโมลาร์ (M)!",
+      },
+      {
+        id: 11,
+        badge: { th: "แนว 11 · เบสอ่อน (Kb → pH)", en: "Type 11 · Weak Base (Kb → pH)" },
+        title: { th: "คำนวณ pH ของเบสอ่อน (NH₃) จากค่า Kb", en: "Weak Base pH from Kb (NH₃)" },
+        enTokens: [
+          { txt: "Calculate the ", type: "plain" },
+          { txt: "pH", type: "term", th: "⚠️ ถาม pH! แต่เบสอ่อนหาได้ [OH⁻] → pOH ก่อน" },
+          { txt: " of a ", type: "plain" },
+          { txt: "0.10 M", type: "clue", th: "C = 0.10 M" },
+          { txt: " ", type: "plain" },
+          { txt: "weak base", type: "trap", th: "⚠️ เบสอ่อน! ใช้ [OH⁻] = √(Kb·C)" },
+          { txt: " NH₃ solution (", type: "plain" },
+          { txt: "Kb = 1.0 × 10⁻⁵", type: "clue", th: "ค่าคงที่เบส Kb" },
+          { txt: ") at 25 °C.", type: "plain" },
+        ],
+        thText: "จงคำนวณค่า pH ของสารละลายเบสอ่อน NH₃ เข้มข้น 0.10 M (Kb = 1.0 × 10⁻⁵) ที่ 25 °C",
+        extracts: [
+          { k: "weak base NH₃", v: "ใช้สูตรเบสอ่อน [OH⁻] = √(Kb·C)" },
+          { k: "Kb = 10⁻⁵, C = 0.10", v: "Kb·C = 10⁻⁵ × 10⁻¹ = 10⁻⁶" },
+        ],
+        formulaSteps: [
+          "1) [OH⁻] = √(10⁻⁶) = 1.0 × 10⁻³ M",
+          "2) pOH = −log(1.0 × 10⁻³) = 3.00",
+          "3) pH = 14 − pOH = 14 − 3.00 = 11.00",
+        ],
+        answer: "pH = 11.00",
+        trapWarn: "กับดักยอดฮิต: ได้เลข 3 แล้วรีบกา pH = 3 ทันที — ผิด! 3 คือค่า pOH เบสต้องมี pH > 7!",
+      },
+    ];
+
+    const BOSS_QUESTIONS = [
+      // Wave 1: Theories, Strong/Weak, Kw
+      { wave: 1, q: { th: "ตามทฤษฎีเบรินสเตด–ลาวรี กรดคือสารที่ทำหน้าที่ใด", en: "According to Brønsted–Lowry theory, an acid is a:" }, choices: [{ th: "ให้คู่อิเล็กตรอน", en: "electron-pair donor" }, { th: "ให้โปรตอน (H⁺)", en: "proton donor" }, { th: "รับโปรตอน (H⁺)", en: "proton acceptor" }, { th: "แตกตัวให้ OH⁻ ในน้ำ", en: "species producing OH⁻" }], ans: 1, hint: { th: "กรด = ผู้ให้โปรตอน (H⁺)", en: "Acid = proton donor" } },
+      { wave: 1, q: { th: "ข้อใดเป็นคู่กรด–เบสคอนจูเกตกัน", en: "Which is a conjugate acid-base pair?" }, choices: ["H₂SO₄ / SO₄²⁻", "H₂CO₃ / HCO₃⁻", "H₃O⁺ / OH⁻", "NH₄⁺ / NH₂⁻"], ans: 1, hint: { th: "ต้องต่างกันแค่ H⁺ 1 ตัวเท่านั้น", en: "Formulas must differ by exactly 1 H⁺" } },
+      { wave: 1, q: { th: "สารใดต่อไปนี้เป็นกรดแก่ทั้งหมด", en: "Which set contains ONLY strong acids?" }, choices: ["HF, HCl, HBr", "HCl, HNO₃, HClO₄", "CH₃COOH, H₂CO₃, HCN", "HF, HNO₂, H₂S"], ans: 1, hint: { th: "HF เป็นกรดอ่อน!", en: "Trap: HF is a weak acid!" } },
+      { wave: 1, q: { th: "สารใดต่อไปนี้เป็นสารแอมโฟเทริก (Amphoteric)", en: "Which species is amphoteric?" }, choices: ["Cl⁻", "NH₄⁺", "HSO₄⁻", "CO₃²⁻"], ans: 2, hint: { th: "ให้ H⁺ เป็น SO₄²⁻ และรับ H⁺ เป็น H₂SO₄ ได้", en: "Can both donate and accept H⁺" } },
+      { wave: 1, q: { th: "ที่อุณหภูมิ 60 °C ค่า Kw = 1.0 × 10⁻¹³ น้ำบริสุทธิ์จะมีสมบัติเป็นอย่างไร", en: "At 60 °C (endothermic), Kw = 1.0 × 10⁻¹³. Pure water is:" }, choices: [{ th: "pH = 6.5 และเป็นกรด", en: "pH = 6.5 and acidic" }, { th: "pH = 6.5 และเป็นกลาง", en: "pH = 6.5 and neutral" }, { th: "pH = 7.0 และเป็นกลาง", en: "pH = 7.0 and neutral" }, { th: "pH = 7.5 และเป็นเบส", en: "pH = 7.5 and basic" }], ans: 1, hint: { th: "น้ำบริสุทธิ์มี [H₃O⁺] = [OH⁻] เสมอ จึงเป็นกลางเสมอ", en: "Pure water always has [H₃O⁺] = [OH⁻], so it is neutral" } },
+      { wave: 1, q: { th: "ตามทฤษฎีลิวอิส BF₃ ในปฏิกิริยา BF₃ + NH₃ → F₃BNH₃ เป็นอะไร", en: "In BF₃ + NH₃ → F₃BNH₃, BF₃ acts as a Lewis:" }, choices: [{ th: "กรด (รับคู่อิเล็กตรอน)", en: "acid (electron-pair acceptor)" }, { th: "เบส (ให้คู่อิเล็กตรอน)", en: "base (electron-pair donor)" }, { th: "เกลือ", en: "salt" }, { th: "แอมโฟเทริก", en: "amphoteric" }], ans: 0, hint: { th: "B รับคู่อิเล็กตรอนจาก N", en: "Boron accepts the electron pair" } },
+      // Wave 2: All pH Calculations + Multi-Indicator
+      { wave: 2, q: { th: "สารละลาย Ba(OH)₂ เข้มข้น 2.5 × 10⁻³ M มีค่า pH เท่าใดที่ 25 °C (log 5 = 0.70)", en: "Find the pH of 2.5 × 10⁻³ M Ba(OH)₂ at 25 °C (log 5 = 0.70)." }, choices: ["2.30", "2.60", "11.40", "11.70"], ans: 3, hint: { th: "Ba(OH)₂ แตกตัวให้ 2 OH⁻ → [OH⁻] = 5×10⁻³ → pOH = 2.30 → pH = 11.70", en: "Ba(OH)₂ gives 2 OH⁻! [OH⁻] = 5×10⁻³" } },
+      { wave: 2, q: { th: "มี HCl pH = 2 ปริมาตร 10 mL เติมน้ำจนมีปริมาตรสุดท้ายเป็น 1,000 mL จะได้ pH เท่าใด", en: "10 mL of HCl (pH = 2) is diluted to a final volume of 1,000 mL. Find the new pH." }, choices: ["3.0", "4.0", "5.0", "1.0"], ans: 1, hint: { th: "ปริมาตรเพิ่ม 100 เท่า (10²) → pH เพิ่ม +2 หน่วย", en: "Diluted 100 times (10²) → pH rises by 2" } },
+      { wave: 2, q: { th: "ผสม HCl 0.20 M 25 mL กับ NaOH 0.10 M 25 mL สารละลายผสมมี pH เท่าใด (log 5 = 0.70)", en: "25 mL of 0.20 M HCl is mixed with 25 mL of 0.10 M NaOH. Find the pH of the resulting solution (log 5 = 0.70)." }, choices: ["1.00", "1.30", "1.70", "7.00"], ans: 1, hint: { th: "เหลือ H⁺ = 5 − 2.5 = 2.5 mmol ใน 50 mL → [H⁺] = 0.05 = 5×10⁻² → pH = 2 − 0.70 = 1.30", en: "Excess H⁺ = 2.5 mmol / 50 mL = 5×10⁻² M" } },
+      { wave: 2, q: { th: "หยดอินดิเคเตอร์ในสารละลาย A: MO (3.1–4.4 แดง→เหลือง) ได้เหลือง, MR (4.4–6.2 แดง→เหลือง) ได้เหลือง, BTB (6.0–7.6 เหลือง→น้ำเงิน) ได้เขียว ช่วง pH ของ A คือ", en: "Solution A turns MO (3.1–4.4 R→Y) yellow, MR (4.4–6.2 R→Y) yellow, and BTB (6.0–7.6 Y→B) green. Find pH of A." }, choices: ["4.4 ≤ pH ≤ 6.0", "6.0 ≤ pH ≤ 6.2", "6.2 ≤ pH ≤ 7.6", "pH ≥ 7.6"], ans: 2, hint: { th: "MR เหลือง (≥ 6.2) ∩ BTB เขียว (6.0–7.6) = 6.2–7.6", en: "MR yellow (≥ 6.2) ∩ BTB green (6.0–7.6) = 6.2–7.6" } },
+      { wave: 2, q: { th: "สารละลายใดมีสมบัติเป็นกรดเมื่อละลายน้ำ (Hydrolysis)", en: "Which salt produces an acidic solution via hydrolysis?" }, choices: ["NaCl", "CH₃COONa", "NH₄NO₃", "K₂CO₃"], ans: 2, hint: { th: "กรดแก่ (HNO₃) + เบสอ่อน (NH₃) = เกลือกรด", en: "Strong acid + weak base = acidic salt" } },
+      { wave: 2, q: { th: "สารละลายที่มี pH = 4.52 มี [H₃O⁺] เท่าใด (log 3 = 0.48)", en: "A solution has pH = 4.52. What is [H₃O⁺]? (log 3 = 0.48)" }, choices: ["3.0 × 10⁻⁴ M", "3.0 × 10⁻⁵ M", "4.5 × 10⁻⁵ M", "5.2 × 10⁻⁴ M"], ans: 1, hint: { th: "4.52 = 5 − 0.48 = 5 − log 3 → 3.0 × 10⁻⁵ M", en: "4.52 = 5 − 0.48 = 5 − log 3" } },
+      // Wave 3: Weak Acid/Base, Titration, Buffer
+      { wave: 3, q: { th: "กรดอ่อน HA 0.10 M แตกตัวได้ 1.0% ค่า Ka และ pH ของกรดนี้เป็นเท่าใด", en: "A 0.10 M weak acid HA has 1.0% percent ionization. Find its Ka and pH." }, choices: ["Ka = 10⁻⁵, pH = 3", "Ka = 10⁻³, pH = 3", "Ka = 10⁻⁵, pH = 2", "Ka = 10⁻⁴, pH = 2"], ans: 0, hint: { th: "[H⁺] = 1% × 0.1 = 10⁻³ M (pH=3), Ka = [H⁺]²/C = 10⁻⁶/0.1 = 10⁻⁵", en: "[H⁺] = 0.01 × 0.1 = 10⁻³ M → pH = 3, Ka = (10⁻³)²/0.1" } },
+      { wave: 3, q: { th: "ใช้ NaOH 0.20 M 25 mL ไทเทรตสะเทินกับกรดไดโปรติก H₂SO₄ 25 mL พอดี ความเข้มข้น H₂SO₄ คือ", en: "25 mL of 0.20 M NaOH neutralized 25 mL of diprotic H₂SO₄ at equivalence point. Find [H₂SO₄]." }, choices: ["0.05 M", "0.10 M", "0.20 M", "0.40 M"], ans: 1, hint: { th: "2 × C₁ × 25 = 1 × 0.20 × 25 → C₁ = 0.10 M", en: "Use aC₁V₁ = bC₂V₂ with a = 2 for diprotic acid" } },
+      { wave: 3, q: { th: "การไทเทรตกรดอ่อน CH₃COOH ด้วยเบสแก่ NaOH จุดสมดุลเป็นอย่างไร และใช้อินดิเคเตอร์ใด", en: "Titrating weak acid CH₃COOH with strong base NaOH has an equivalence point that is:" }, choices: [{ th: "pH = 7, ใช้โบรโมไทมอลบลู", en: "pH = 7, use BTB" }, { th: "pH > 7, ใช้ฟีนอล์ฟทาลีน", en: "pH > 7, use Phenolphthalein" }, { th: "pH < 7, ใช้เมทิลออเรนจ์", en: "pH < 7, use Methyl Orange" }, { th: "pH > 7, ใช้เมทิลเรด", en: "pH > 7, use Methyl Red" }], ans: 1, hint: { th: "เกลือ CH₃COONa เป็นเบส (pH > 7)", en: "Salt CH₃COONa is basic → use Phenolphthalein" } },
+      { wave: 3, q: { th: "บัฟเฟอร์มี CH₃COOH 0.10 M และ CH₃COONa 0.30 M (pKa = 4.74, log 3 = 0.48) มี pH เท่าใด", en: "A buffer solution contains 0.10 M CH₃COOH and 0.30 M CH₃COONa (pKa = 4.74, log 3 = 0.48). Find pH." }, choices: ["4.26", "4.74", "5.22", "5.74"], ans: 2, hint: { th: "pH = 4.74 + log(0.30/0.10) = 4.74 + 0.48 = 5.22", en: "pH = pKa + log([Salt]/[Acid]) = 4.74 + log 3" } },
+      { wave: 3, q: { th: "เมื่อเจือจางกรดอ่อน 0.10 M ด้วยน้ำ 100 เท่า ข้อใดถูกต้อง", en: "When 0.10 M weak acid is diluted 100 times with water, which is true?" }, choices: [{ th: "%แตกตัวเพิ่ม, pH เพิ่ม", en: "percent ionization increases, pH increases" }, { th: "%แตกตัวลด, pH เพิ่ม", en: "percent ionization decreases, pH increases" }, { th: "%แตกตัวเพิ่ม, pH ลด", en: "percent ionization increases, pH decreases" }, { th: "คงที่ทั้งคู่", en: "both stay constant" }], ans: 0, hint: { th: "เจือจางทำให้แตกตัวได้ % สูงขึ้น แต่ความเข้มข้น H⁺ ลดลง pH จึงสูงขึ้น", en: "Dilution increases % ionization, while [H⁺] drops so pH increases" } },
+    ];
+
+    // ==================== HELPERS ====================
+    function addXP(amt) {
+      state.xp += amt;
+      saveProgress();
+      updateHUD();
+      showToast(`+${amt} XP!`);
+    }
+    function showToast(msg) {
+      const box = document.getElementById("toast-box");
+      document.getElementById("toast-msg").textContent = msg;
+      box.classList.remove("hidden");
+      clearTimeout(window._toastT);
+      window._toastT = setTimeout(() => box.classList.add("hidden"), 2000);
+    }
+    function updateHUD() {
+      const lv = Math.floor(state.xp / 100) + 1;
+      const pct = state.xp % 100;
+      document.getElementById("xp-level").textContent = `LV.${lv}`;
+      document.getElementById("xp-bar").style.width = `${Math.max(8, pct)}%`;
+      document.getElementById("xp-text").textContent = `${state.xp} XP`;
+      document.getElementById("lang-label").textContent = state.lang.toUpperCase();
+      const kwBtn = document.getElementById("btn-kw-toggle");
+      if (state.lang === "en") {
+        kwBtn.classList.remove("hidden");
+        document.getElementById("kw-label").textContent = state.kwHighlight ? "KW: ON" : "KW: OFF";
+      } else {
+        kwBtn.classList.add("hidden");
+      }
+      document.querySelectorAll(".step-btn").forEach((btn) => {
+        const z = btn.dataset.zone;
+        const active = state.zone === z;
+        const done = state.progress[z];
+        btn.style.background = active ? "#22d3ee" : done ? "#14532d" : "rgba(255,255,255,0.06)";
+        btn.style.color = active ? "#0a0a18" : done ? "#a3e635" : "rgba(255,255,255,0.55)";
+      });
+      const labels = {
+        nav_learn: state.lang === "th" ? "บทเรียน + แล็บ" : "Lessons & Labs",
+        nav_vocab: state.lang === "th" ? "ศัพท์ & โจทย์ pH" : "Vocab & pH Steps",
+        nav_check: state.lang === "th" ? "ฝึกโจทย์" : "Practice",
+        nav_play: state.lang === "th" ? "มาริโอ" : "Mario Game",
+        nav_boss: state.lang === "th" ? "บอส Wave" : "Wave Boss",
+      };
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        if (labels[el.dataset.i18n]) el.textContent = labels[el.dataset.i18n];
+      });
+    }
+
+    let marioRaf = 0;
+    function stopMario() { if (marioRaf) { cancelAnimationFrame(marioRaf); marioRaf = 0; } }
+    function setZone(z) { stopMario(); state.zone = z; updateHUD(); render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+
+    // ==================== RENDER ROUTER ====================
+    function render() {
+      const root = document.getElementById("app-root");
+      if (state.zone === "home") renderHome(root);
+      else if (state.zone === "learn") renderLearn(root);
+      else if (state.zone === "vocab") renderVocabZone(root);
+      else if (state.zone === "check") renderCheck(root);
+      else if (state.zone === "play") renderMario(root);
+      else if (state.zone === "boss") renderBoss(root);
+    }
+
+    function renderHome(root) {
+      const doneCount = ["learn", "check", "play", "boss"].filter((k) => state.progress[k]).length;
+      root.innerHTML = `
+        <div class="card relative overflow-hidden p-6 sm:p-8 pop-in">
+          <div class="mb-3 flex flex-wrap items-center gap-2">
+            <span class="rounded-full border-2 border-[#0a0a18] bg-[#f472b6] px-2.5 py-1 font-px text-[7px] text-[#0a0a18]">IPST M.5 FULL</span>
+            <span class="rounded-full border-2 border-[#0a0a18] bg-[#22d3ee] px-2.5 py-1 font-px text-[7px] text-[#0a0a18]">ALL pH CASES</span>
+            <span class="rounded-full border-2 border-[#0a0a18] bg-[#fbbf24] px-2.5 py-1 font-px text-[7px] text-[#0a0a18]">EN EXAM DECODER</span>
+          </div>
+          <h1 class="font-px text-xl sm:text-3xl leading-relaxed text-white">
+            <span class="text-[#f472b6]">ACID–BASE</span> <span class="text-[#22d3ee]">MASTERY</span>
+          </h1>
+          <p class="mt-2 font-tech text-sm sm:text-base text-white/80">
+            ${t(
+              "เจาะลึกเคมีกรด–เบส สสวท. ครบทุกหัวข้อ เน้นการคำนวณ pH ทุกรูปแบบ (ปกติ, ผสมน้ำ, ผสมกรด-เบส, เกลือ, บัฟเฟอร์) + แล็บอินดิเคเตอร์หลายตัว + ตัวถอดรหัสข้อสอบภาษาอังกฤษ!",
+              "Complete IPST Acid-Base Chemistry: all pH calculation cases (dilution, mixing, weak acids, buffers), multi-indicator interval finder, and EN Exam Keyword Decoder!"
+            )}
+          </p>
+
+          <div class="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <div class="card-soft p-3 text-center">
+              <div class="text-2xl">📚</div>
+              <div class="mt-1 font-tech text-xs text-white/60">${state.lang === "th" ? "7 บทครบ สสวท." : "7 IPST Topics"}</div>
+              <div class="font-px text-[9px] text-[#fbbf24] mt-1">100% SYLLABUS</div>
+            </div>
+            <div class="card-soft p-3 text-center">
+              <div class="text-2xl">🧪</div>
+              <div class="mt-1 font-tech text-xs text-white/60">${state.lang === "th" ? "แล็บ pH & ผสมน้ำ" : "pH & Mixing Lab"}</div>
+              <div class="font-px text-[9px] text-[#22d3ee] mt-1">INTERACTIVE</div>
+            </div>
+            <div class="card-soft p-3 text-center">
+              <div class="text-2xl">🎨</div>
+              <div class="mt-1 font-tech text-xs text-white/60">${state.lang === "th" ? "แล็บอินดิเคเตอร์" : "Multi-Indicator"}</div>
+              <div class="font-px text-[9px] text-[#f472b6] mt-1">INTERSECTION</div>
+            </div>
+            <div class="card-soft p-3 text-center">
+              <div class="text-2xl">🔍</div>
+              <div class="mt-1 font-tech text-xs text-white/60">${state.lang === "th" ? "ถอดรหัสข้อสอบ EN" : "EN Exam Decoder"}</div>
+              <div class="font-px text-[9px] text-[#a3e635] mt-1">${doneCount}/4 DONE</div>
+            </div>
+          </div>
+
+          <div class="mt-5">
+            <button onclick="window._go('vocab')" class="btn-arcade w-full p-4 justify-start text-left" style="--c:#a78bfa">
+              <span class="text-2xl">🔤</span>
+              <div class="flex-1">
+                <div class="font-px text-[9px]">${state.lang === "th" ? "โหมดติวสอบ EN · สอนคำศัพท์ + แอนิเมชันจับคีย์เวิร์ดทำโจทย์ pH ครบ 11 แนว!" : "EN EXAM PREP · VOCAB DECK + 11-TYPE ANIMATED pH WALKTHROUGH"}</div>
+                <div class="font-tech text-xs opacity-85 mt-1">${state.lang === "th" ? "ปูศัพท์สำคัญก่อนสอบ + คลิกทีละขั้นดูว่าไฮไลท์คำไหน แทนสูตรอะไร เทียบ TH ↔ EN ทุกแนว!" : "Master exam vocab + click step-by-step keyword highlights → formula substitution across all 11 pH & indicator types!"}</div>
+              </div>
+              <span class="font-px text-[9px] shrink-0">OPEN ▶</span>
+            </button>
+          </div>
+          <div class="mt-3 grid gap-3 sm:grid-cols-2">
+            <button onclick="window._go('learn')" class="btn-arcade p-4 justify-start text-left" style="--c:#fbbf24">
+              <span class="text-2xl">📚</span>
+              <div>
+                <div class="font-px text-[9px]">STEP 1 · ${state.lang === "th" ? "บทเรียน + แล็บ + ถอดรหัส EN" : "LESSONS + LABS + DECODER"}</div>
+                <div class="font-tech text-xs opacity-85 mt-1">${state.lang === "th" ? "7 หัวข้อ สสวท., แอนิเมชัน pH, แล็บผสมน้ำ, อินดิเคเตอร์" : "7 IPST topics, pH animations, mixing lab & EN decoder"}</div>
+              </div>
+            </button>
+            <button onclick="window._go('check')" class="btn-arcade p-4 justify-start text-left" style="--c:#22d3ee">
+              <span class="text-2xl">🧩</span>
+              <div>
+                <div class="font-px text-[9px]">STEP 2 · ${state.lang === "th" ? "ฝึกโจทย์แนวข้อสอบ" : "EXAM DRILL PUZZLES"}</div>
+                <div class="font-tech text-xs opacity-85 mt-1">${state.lang === "th" ? "ผสมน้ำ, ผสมกรด-เบส, กรดเจือจาง 10⁻⁸, อินดิเคเตอร์" : "Dilution, mixing, 10⁻⁸ M trap, multi-indicator"}</div>
+              </div>
+            </button>
+            <button onclick="window._go('play')" class="btn-arcade p-4 justify-start text-left" style="--c:#a3e635">
+              <span class="text-2xl">🍄</span>
+              <div>
+                <div class="font-px text-[9px]">STEP 3 · ${state.lang === "th" ? "มาริโอตะลุยกรด–เบส" : "SUPER MARIO LAB"}</div>
+                <div class="font-tech text-xs opacity-85 mt-1">${state.lang === "th" ? "เก็บเหรียญ H⁺/OH⁻ โหม่งบล็อก ? เอาไอเทมสู้บอส" : "Smooth physics, H⁺/OH⁻ coins & bonus item blocks"}</div>
+              </div>
+            </button>
+            <button onclick="window._go('boss')" class="btn-arcade p-4 justify-start text-left" style="--c:#f472b6">
+              <span class="text-2xl">⚔️</span>
+              <div>
+                <div class="font-px text-[9px]">STEP 4 · ${state.lang === "th" ? "บอส ACID HYDRA (3 WAVE)" : "ACID HYDRA (3 WAVES)"}</div>
+                <div class="font-tech text-xs opacity-85 mt-1">${state.lang === "th" ? "ข้อสอบ 17 ข้อครบทุกแนว (สถิติ: " + state.progress.bestScore + ")" : "17 exam questions across 3 waves (Best: " + state.progress.bestScore + ")"}</div>
+              </div>
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== LEARN SECTION (5 TABS) ====================
+    function renderLearn(root) {
+      const tabs = [
+        { k: "lessons", c: "#fbbf24", th: "📖 สรุป สสวท. (7 บท)", en: "📖 IPST Lessons (7)" },
+        { k: "anim_ph", c: "#22d3ee", th: "🎬 ที่มา pH & pOH", en: "🎬 pH Exponent Anim" },
+        { k: "ph_mix", c: "#a3e635", th: "🧪 แล็บผสมน้ำ & กรด-เบส", en: "🧪 Dilution & Mixing Lab" },
+        { k: "anim_ind", c: "#f472b6", th: "🎨 แล็บอินดิเคเตอร์หลายตัว", en: "🎨 Multi-Indicator Lab" },
+        { k: "en_decoder", c: "#a78bfa", th: "🔍 ถอดรหัสข้อสอบ EN", en: "🔍 EN Exam Decoder" },
+      ];
+      root.innerHTML = `
+        <div class="mb-4 flex flex-wrap gap-2">
+          ${tabs.map((tb) => `
+            <button class="ltab btn-arcade px-3 py-2 font-tech text-xs sm:text-sm" data-k="${tb.k}" style="--c:${state.learnTab === tb.k ? tb.c : "#334155"}; color:${state.learnTab === tb.k ? "#0a0a18" : "#fff"}">
+              ${tb[state.lang]}
+            </button>
+          `).join("")}
+        </div>
+        <div id="learn-body"></div>
+      `;
+      document.querySelectorAll(".ltab").forEach((b) => {
+        b.onclick = () => { sfx.click(); state.learnTab = b.dataset.k; renderLearn(root); };
+      });
+      const body = document.getElementById("learn-body");
+      if (state.learnTab === "lessons") renderLessonCards(body);
+      else if (state.learnTab === "anim_ph") renderPhAnimation(body);
+      else if (state.learnTab === "ph_mix") renderPhMixLab(body);
+      else if (state.learnTab === "anim_ind") renderIndicatorAnimation(body);
+      else renderEnDecoder(body);
+    }
+
+    function renderLessonCards(container) {
+      const L = LESSONS[state.lessonIdx];
+      const bullets = state.lang === "th" ? L.body.th : L.body.en.map(highlightEN);
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+            <span class="font-px text-[8px] text-[#fbbf24]">TOPIC ${state.lessonIdx + 1} / ${LESSONS.length}</span>
+            <div class="flex flex-wrap gap-1.5">
+              ${LESSONS.map((_, idx) => `<button onclick="window._setLesson(${idx})" class="h-3 w-7 rounded-full border border-black cursor-pointer ${idx === state.lessonIdx ? "bg-[#fbbf24]" : "bg-white/20"}"></button>`).join("")}
+            </div>
+          </div>
+          <h2 class="font-tech text-lg sm:text-xl font-bold text-[#22d3ee]">${state.lang === "th" ? L.title.th : highlightEN(L.title.en)}</h2>
+          <ul class="mt-4 space-y-2.5 text-sm sm:text-base leading-relaxed text-white/90">
+            ${bullets.map((b) => `<li class="card-soft p-3.5">${b}</li>`).join("")}
+          </ul>
+          <div class="mt-4 rounded-xl border-2 border-[#22d3ee]/40 bg-[#0b132b] p-3 font-mono text-xs sm:text-sm text-[#a3e635]">
+            ⚡ ${L.formula}
+          </div>
+          <div class="mt-3 rounded-xl border-2 border-[#fbbf24]/40 bg-[#fbbf24]/10 p-3 text-xs sm:text-sm text-[#fde68a]">
+            💡 ${t(L.tip.th, L.tip.en)}
+          </div>
+          <div class="mt-5 flex items-center justify-between">
+            <button id="prev-l" class="btn-ghost px-4 py-2 text-sm" ${state.lessonIdx === 0 ? "disabled" : ""}>← ${state.lang === "th" ? "ก่อนหน้า" : "Prev"}</button>
+            <button id="next-l" class="btn-arcade px-5 py-2 text-sm" style="--c:#a3e635">
+              ${state.lessonIdx === LESSONS.length - 1 ? (state.lang === "th" ? "ไปแล็บ pH →" : "Go to pH Lab →") : (state.lang === "th" ? "ถัดไป →" : "Next →")}
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById("prev-l").onclick = () => { if (state.lessonIdx > 0) { sfx.click(); state.lessonIdx--; renderLessonCards(container); } };
+      document.getElementById("next-l").onclick = () => {
+        sfx.click();
+        if (state.lessonIdx < LESSONS.length - 1) { state.lessonIdx++; renderLessonCards(container); }
+        else { state.progress.learn = true; addXP(35); state.learnTab = "anim_ph"; renderLearn(document.getElementById("app-root")); }
+      };
+    }
+
+    // ==================== TAB 2: pH EXPONENT ANIMATION ====================
+    function renderPhAnimation(container) {
+      const { coeff, exp, mode } = state.phAnim;
+      const logC = Math.log10(coeff);
+      const pMain = +(exp - logC).toFixed(2);
+      const pOther = +(14 - pMain).toFixed(2);
+      const pH = mode === "acid" ? pMain : pOther;
+      const pOH = mode === "acid" ? pOther : pMain;
+      const concMain = `${coeff} × 10⁻${exp}`;
+      const hConc = mode === "acid" ? concMain : `${(Math.pow(10, 1 - (pH % 1 || 0))).toFixed(1).replace(".0", "")} × 10⁻${Math.ceil(pH)}`;
+      const ohConc = mode === "base" ? concMain : `${(Math.pow(10, 1 - (pOH % 1 || 0))).toFixed(1).replace(".0", "")} × 10⁻${Math.ceil(pOH)}`;
+      const statusTxt = pH < 6.95 ? (state.lang === "th" ? "กรด (Acidic)" : "Acidic") : pH > 7.05 ? (state.lang === "th" ? "เบส (Basic)" : "Basic") : (state.lang === "th" ? "กลาง (Neutral)" : "Neutral");
+      const statusCol = pH < 6.95 ? "#f472b6" : pH > 7.05 ? "#38bdf8" : "#a3e635";
+
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <h2 class="font-tech text-lg sm:text-xl font-bold text-[#22d3ee]">
+              🎬 ${state.lang === "th" ? "ที่มาของค่า pH จากเลขชี้กำลัง & การแปลง pH ↔ pOH" : "Origin of pH from Exponents & pH ↔ pOH"}
+            </h2>
+            <div class="flex gap-1.5">
+              <button id="mode-acid" class="btn-arcade px-3 py-1 text-xs" style="--c:${mode === "acid" ? "#f472b6" : "#475569"}; color:${mode === "acid" ? "#0a0a18" : "#fff"}">[H₃O⁺] → pH</button>
+              <button id="mode-base" class="btn-arcade px-3 py-1 text-xs" style="--c:${mode === "base" ? "#38bdf8" : "#475569"}; color:${mode === "base" ? "#0a0a18" : "#fff"}">[OH⁻] → pOH → pH</button>
+            </div>
+          </div>
+
+          <div class="mb-4 flex flex-wrap items-center gap-2 text-xs">
+            <span class="text-white/60">${state.lang === "th" ? "ตัวอย่างยอดฮิต:" : "Presets:"}</span>
+            <button class="preset-ph btn-ghost px-2.5 py-1" data-c="1" data-e="3" data-m="acid">1 × 10⁻³ (H⁺)</button>
+            <button class="preset-ph btn-ghost px-2.5 py-1" data-c="5" data-e="3" data-m="acid">5 × 10⁻³ (H⁺)</button>
+            <button class="preset-ph btn-ghost px-2.5 py-1" data-c="2" data-e="5" data-m="acid">2 × 10⁻⁵ (H⁺)</button>
+            <button class="preset-ph btn-ghost px-2.5 py-1" data-c="4" data-e="4" data-m="base">4 × 10⁻⁴ (OH⁻)</button>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-2 mb-5">
+            <div class="card-soft p-3">
+              <div class="flex justify-between text-xs font-bold mb-1">
+                <span>${state.lang === "th" ? "เลขหน้า (x):" : "Coefficient (x):"}</span>
+                <span class="text-[#fbbf24]">x = ${coeff} (log ${coeff} = ${logC.toFixed(2)})</span>
+              </div>
+              <input id="sl-coeff" type="range" min="1" max="9" step="1" value="${coeff}" class="w-full accent-[#fbbf24]" />
+            </div>
+            <div class="card-soft p-3">
+              <div class="flex justify-between text-xs font-bold mb-1">
+                <span>${state.lang === "th" ? "เลขชี้กำลังติดลบ (−y):" : "Negative Exponent (−y):"}</span>
+                <span class="text-[#22d3ee]">10⁻${exp} (y = ${exp})</span>
+              </div>
+              <input id="sl-exp" type="range" min="1" max="13" step="1" value="${exp}" class="w-full accent-[#22d3ee]" />
+            </div>
+          </div>
+
+          <div class="rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4 sm:p-5">
+            <div class="text-center font-tech text-xs text-white/60 mb-3">
+              ${state.lang === "th" ? "✨ ดึงเลขชี้กำลัง (−y) ลงมาเป็นค่าบวก แล้วลบด้วย log(x) ✨" : "✨ Drop exponent (−y) as positive, then subtract log(x) ✨"}
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-3 text-center">
+              <div class="rounded-xl border-2 border-white/20 bg-white/5 px-4 py-3">
+                <div class="text-[11px] text-white/60">${mode === "acid" ? "[H₃O⁺]" : "[OH⁻]"}</div>
+                <div class="font-mono text-lg sm:text-2xl font-bold mt-1">
+                  <span class="text-[#fbbf24]">${coeff}</span> × 10<sup class="text-[#22d3ee]">−${exp}</sup> M
+                </div>
+              </div>
+              <div class="font-px text-sm text-[#a3e635] animate-pulse">━━▶</div>
+              <div class="rounded-xl border-2 border-[#22d3ee] bg-[#22d3ee]/10 px-4 py-3">
+                <div class="text-[11px] text-[#22d3ee]">${mode === "acid" ? "pH = −log[H₃O⁺]" : "pOH = −log[OH⁻]"}</div>
+                <div class="font-mono text-base sm:text-xl font-bold mt-1">
+                  <span class="text-[#22d3ee]">${exp}</span> − log(<span class="text-[#fbbf24]">${coeff}</span>)
+                </div>
+                <div class="font-mono text-xs text-white/70 mt-0.5">= ${exp} − ${logC.toFixed(2)} = <b class="text-white text-base">${pMain.toFixed(2)}</b></div>
+              </div>
+              <div class="font-px text-sm text-[#f472b6] animate-pulse">━━▶</div>
+              <div class="rounded-xl border-2 border-[#f472b6] bg-[#f472b6]/10 px-4 py-3">
+                <div class="text-[11px] text-[#f472b6]">pH + pOH = 14</div>
+                <div class="font-mono text-sm sm:text-base font-bold mt-1">${mode === "acid" ? `pOH = 14 − ${pMain.toFixed(2)}` : `pH = 14 − ${pMain.toFixed(2)}`}</div>
+                <div class="font-mono text-base font-bold text-white mt-0.5">= ${pOther.toFixed(2)}</div>
+              </div>
+            </div>
+
+            <div class="mt-6">
+              <div class="flex justify-between text-[11px] font-bold mb-1">
+                <span class="text-[#f472b6]">0 (${state.lang === "th" ? "กรดจัด" : "Strong Acid"})</span>
+                <span style="color:${statusCol}" class="font-px text-[9px]">pH = ${pH.toFixed(2)} (${statusTxt})</span>
+                <span class="text-[#38bdf8]">14 (${state.lang === "th" ? "เบสจัด" : "Strong Base"})</span>
+              </div>
+              <div class="relative h-5 rounded-full border-2 border-[#0a0a18]" style="background: linear-gradient(90deg, #ef4444, #f97316, #facc15, #a3e635 50%, #22d3ee, #3b82f6, #8b5cf6);">
+                <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-5 h-7 rounded-md bg-white border-2 border-[#0a0a18] shadow-lg transition-all duration-300" style="left:${Math.min(100, Math.max(0, (pH / 14) * 100))}%"></div>
+              </div>
+            </div>
+
+            <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs">
+              <div class="card-soft p-2.5"><div class="text-white/50">[H₃O⁺]</div><div class="font-mono font-bold text-[#f472b6] mt-1">${mode === "acid" ? concMain : hConc} M</div></div>
+              <div class="card-soft p-2.5"><div class="text-white/50">pH</div><div class="font-mono font-bold text-[#fbbf24] mt-1">${pH.toFixed(2)}</div></div>
+              <div class="card-soft p-2.5"><div class="text-white/50">pOH</div><div class="font-mono font-bold text-[#22d3ee] mt-1">${pOH.toFixed(2)}</div></div>
+              <div class="card-soft p-2.5"><div class="text-white/50">[OH⁻]</div><div class="font-mono font-bold text-[#a3e635] mt-1">${mode === "base" ? concMain : ohConc} M</div></div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("mode-acid").onclick = () => { sfx.click(); state.phAnim.mode = "acid"; renderPhAnimation(container); };
+      document.getElementById("mode-base").onclick = () => { sfx.click(); state.phAnim.mode = "base"; renderPhAnimation(container); };
+      document.getElementById("sl-coeff").oninput = (e) => { state.phAnim.coeff = Number(e.target.value); renderPhAnimation(container); };
+      document.getElementById("sl-exp").oninput = (e) => { state.phAnim.exp = Number(e.target.value); renderPhAnimation(container); };
+      document.querySelectorAll(".preset-ph").forEach((b) => {
+        b.onclick = () => { sfx.click(); state.phAnim.coeff = Number(b.dataset.c); state.phAnim.exp = Number(b.dataset.e); state.phAnim.mode = b.dataset.m; renderPhAnimation(container); };
+      });
+    }
+
+    // ==================== TAB 3: pH DILUTION & MIXING LAB ====================
+    function renderPhMixLab(container) {
+      const m = state.phMix;
+      let resultHTML = "";
+      if (m.tab === "dilute") {
+        const v2 = m.v1 + m.vWater;
+        const c2 = (m.c1 * m.v1) / v2;
+        // Include water autoionization [H+][OH-] = 1e-14 so very dilute acid never exceeds pH 7!
+        let hFinal = 1e-7;
+        if (m.diluteType === "acid") {
+          hFinal = (c2 + Math.sqrt(c2 * c2 + 4e-14)) / 2;
+        } else {
+          const ohFinal = (c2 + Math.sqrt(c2 * c2 + 4e-14)) / 2;
+          hFinal = 1e-14 / ohFinal;
+        }
+        const phBefore = m.diluteType === "acid" ? -Math.log10((m.c1 + Math.sqrt(m.c1*m.c1 + 4e-14))/2) : 14 + Math.log10((m.c1 + Math.sqrt(m.c1*m.c1 + 4e-14))/2);
+        const phAfter = -Math.log10(hFinal);
+
+        resultHTML = `
+          <div class="grid gap-3 sm:grid-cols-3 mb-4">
+            <div class="card-soft p-3">
+              <label class="text-xs font-bold block mb-1">${state.lang === "th" ? "ชนิดสารละลายเริ่มต้น:" : "Initial Solution:"}</label>
+              <select id="dl-type" class="w-full rounded-lg bg-[#07061a] border border-white/25 p-2 text-xs">
+                <option value="acid" ${m.diluteType === "acid" ? "selected" : ""}>${state.lang === "th" ? "กรดแก่ (HCl)" : "Strong Acid (HCl)"}</option>
+                <option value="base" ${m.diluteType === "base" ? "selected" : ""}>${state.lang === "th" ? "เบสแก่ (NaOH)" : "Strong Base (NaOH)"}</option>
+              </select>
+            </div>
+            <div class="card-soft p-3">
+              <label class="text-xs font-bold block mb-1">${state.lang === "th" ? "ความเข้มข้นเริ่มต้น C₁ (M):" : "Initial Conc C₁ (M):"}</label>
+              <select id="dl-c1" class="w-full rounded-lg bg-[#07061a] border border-white/25 p-2 text-xs">
+                ${[0.1, 0.01, 0.001, 1e-5, 1e-7].map((v) => `<option value="${v}" ${m.c1 === v ? "selected" : ""}>${v} M</option>`).join("")}
+              </select>
+            </div>
+            <div class="card-soft p-3">
+              <label class="text-xs font-bold block mb-1">${state.lang === "th" ? `เติมน้ำเพิ่ม (Vน้ำ = ${m.vWater} mL, V₁ = ${m.v1} mL):` : `Water added (${m.vWater} mL to ${m.v1} mL):`}</label>
+              <input id="dl-vw" type="range" min="0" max="990" step="10" value="${m.vWater}" class="w-full accent-[#a3e635]" />
+            </div>
+          </div>
+
+          <div class="rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4 text-sm space-y-2">
+            <div class="font-tech text-xs text-[#a3e635] font-bold">📐 ${state.lang === "th" ? "วิธีคิดทีละขั้น (สูตร C₁V₁ = C₂V₂):" : "Step-by-Step Solution (C₁V₁ = C₂V₂):"}</div>
+            <div>1) ${state.lang === "th" ? "ปริมาตรรวมหลังเติมน้ำ:" : "Total final volume:"} <b>V₂ = V₁ + Vน้ำ = ${m.v1} + ${m.vWater} = ${v2} mL</b></div>
+            <div>2) ${state.lang === "th" ? "ความเข้มข้นใหม่:" : "New concentration:"} <b>C₂ = (${m.c1} × ${m.v1}) / ${v2} = ${c2.toExponential(2)} M</b></div>
+            <div>3) ${state.lang === "th" ? "ผลลัพธ์ pH:" : "Resulting pH:"} <span class="text-[#fbbf24] font-bold">pH ก่อนเติม = ${phBefore.toFixed(2)}</span> → <span class="text-[#22d3ee] font-bold text-base">pH หลังเติม = ${phAfter.toFixed(2)}</span></div>
+            ${c2 <= 1e-6 ? `<div class="rounded-lg bg-[#fb7185]/15 border border-[#fb7185]/40 p-2 text-xs text-[#fecdd3]">⚠️ <b>${state.lang === "th" ? "จุดหลอกข้อสอบ!" : "Exam Trap!"}</b> ${state.lang === "th" ? "ความเข้มข้น ≤ 10⁻⁶ M ต้องรวม H⁺/OH⁻ จากน้ำ (10⁻⁷ M) ด้วย pH จึงไม่มีวันข้ามฝั่ง 7!" : "At ≤ 10⁻⁶ M, water's 10⁻⁷ M ions prevent pH from crossing 7!"}</div>` : ""}
+          </div>
+        `;
+      } else {
+        // MIX ACID + BASE
+        const aFactor = m.mTypeA === "H2SO4" ? 2 : 1;
+        const bFactor = m.mTypeB === "Ba(OH)2" ? 2 : 1;
+        const mmolH = +(aFactor * m.mCa * m.mVa).toFixed(3);
+        const mmolOH = +(bFactor * m.mCb * m.mVb).toFixed(3);
+        const vTot = m.mVa + m.mVb;
+        const diff = Math.abs(mmolH - mmolOH);
+        let phMix = 7.0;
+        let who = "neutral";
+        if (diff > 1e-6) {
+          const cRem = diff / vTot;
+          if (mmolH > mmolOH) { who = "acid"; phMix = -Math.log10((cRem + Math.sqrt(cRem*cRem + 4e-14))/2); }
+          else { who = "base"; phMix = 14 + Math.log10((cRem + Math.sqrt(cRem*cRem + 4e-14))/2); }
+        }
+        resultHTML = `
+          <div class="grid gap-3 sm:grid-cols-2 mb-4">
+            <div class="card-soft p-3 space-y-2">
+              <div class="font-bold text-xs text-[#f472b6]">🧪 ${state.lang === "th" ? "สารละลายกรด (Acid)" : "Acid Solution"}</div>
+              <select id="mx-ta" class="w-full rounded-lg bg-[#07061a] border border-white/25 p-1.5 text-xs">
+                <option value="HCl" ${m.mTypeA === "HCl" ? "selected" : ""}>HCl (a = 1)</option>
+                <option value="H2SO4" ${m.mTypeA === "H2SO4" ? "selected" : ""}>H₂SO₄ (a = 2)</option>
+              </select>
+              <div class="flex justify-between text-xs"><span>C₁ = ${m.mCa} M</span><span>V₁ = ${m.mVa} mL</span></div>
+              <input id="mx-va" type="range" min="10" max="100" step="5" value="${m.mVa}" class="w-full accent-[#f472b6]" />
+            </div>
+            <div class="card-soft p-3 space-y-2">
+              <div class="font-bold text-xs text-[#38bdf8]">🧪 ${state.lang === "th" ? "สารละลายเบส (Base)" : "Base Solution"}</div>
+              <select id="mx-tb" class="w-full rounded-lg bg-[#07061a] border border-white/25 p-1.5 text-xs">
+                <option value="NaOH" ${m.mTypeB === "NaOH" ? "selected" : ""}>NaOH (b = 1)</option>
+                <option value="Ba(OH)2" ${m.mTypeB === "Ba(OH)2" ? "selected" : ""}>Ba(OH)₂ (b = 2)</option>
+              </select>
+              <div class="flex justify-between text-xs"><span>C₂ = ${m.mCb} M</span><span>V₂ = ${m.mVb} mL</span></div>
+              <input id="mx-vb" type="range" min="10" max="100" step="5" value="${m.mVb}" class="w-full accent-[#38bdf8]" />
+            </div>
+          </div>
+
+          <div class="rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4 text-sm space-y-2">
+            <div class="font-tech text-xs text-[#a3e635] font-bold">📐 ${state.lang === "th" ? "วิธีคิดผสมกรด–เบส (หาตัวเหลือ Excess):" : "Step-by-Step Mixing (Excess Ion):"}</div>
+            <div>1) mmol H⁺ = ${aFactor} × ${m.mCa} × ${m.mVa} = <b class="text-[#f472b6]">${mmolH} mmol</b> · mmol OH⁻ = ${bFactor} × ${m.mCb} × ${m.mVb} = <b class="text-[#38bdf8]">${mmolOH} mmol</b></div>
+            <div>2) ${who === "neutral" ? (state.lang === "th" ? "สะเทินพอดี! (mmol H⁺ = mmol OH⁻)" : "Exactly neutralized!") : (state.lang === "th" ? `เหลือ ${who === "acid" ? "H⁺" : "OH⁻"} = ${diff.toFixed(2)} mmol ในปริมาตรรวม ${vTot} mL` : `Excess ${who === "acid" ? "H⁺" : "OH⁻"} = ${diff.toFixed(2)} mmol in ${vTot} mL total`)}</div>
+            ${who !== "neutral" ? `<div>3) [${who === "acid" ? "H₃O⁺" : "OH⁻"}] = ${diff.toFixed(2)} / ${vTot} = <b>${(diff / vTot).toExponential(2)} M</b></div>` : ""}
+            <div class="pt-1 text-base font-bold text-[#fbbf24]">⇒ pH ${state.lang === "th" ? "ของสารละลายผสม" : "of resulting solution"} = ${phMix.toFixed(2)}</div>
+          </div>
+        `;
+      }
+
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <h2 class="font-tech text-lg sm:text-xl font-bold text-[#a3e635]">
+              🧪 ${state.lang === "th" ? "แล็บคำนวณ pH: ผสมน้ำ (เจือจาง) & ผสมกรด–เบส" : "pH Calculation Lab: Dilution & Acid–Base Mixing"}
+            </h2>
+            <div class="flex gap-1.5">
+              <button id="pm-dil" class="btn-arcade px-3 py-1 text-xs" style="--c:${m.tab === "dilute" ? "#a3e635" : "#475569"}; color:${m.tab === "dilute" ? "#0a0a18" : "#fff"}">${state.lang === "th" ? "💧 เติมน้ำเจือจาง" : "💧 Dilution"}</button>
+              <button id="pm-mix" class="btn-arcade px-3 py-1 text-xs" style="--c:${m.tab === "mix" ? "#a3e635" : "#475569"}; color:${m.tab === "mix" ? "#0a0a18" : "#fff"}">${state.lang === "th" ? "⚗️ ผสมกรด+เบส" : "⚗️ Mix Acid+Base"}</button>
+            </div>
+          </div>
+          ${resultHTML}
+        </div>
+      `;
+
+      document.getElementById("pm-dil").onclick = () => { sfx.click(); m.tab = "dilute"; renderPhMixLab(container); };
+      document.getElementById("pm-mix").onclick = () => { sfx.click(); m.tab = "mix"; renderPhMixLab(container); };
+      if (m.tab === "dilute") {
+        document.getElementById("dl-type").onchange = (e) => { m.diluteType = e.target.value; renderPhMixLab(container); };
+        document.getElementById("dl-c1").onchange = (e) => { m.c1 = Number(e.target.value); renderPhMixLab(container); };
+        document.getElementById("dl-vw").oninput = (e) => { m.vWater = Number(e.target.value); renderPhMixLab(container); };
+      } else {
+        document.getElementById("mx-ta").onchange = (e) => { m.mTypeA = e.target.value; renderPhMixLab(container); };
+        document.getElementById("mx-tb").onchange = (e) => { m.mTypeB = e.target.value; renderPhMixLab(container); };
+        document.getElementById("mx-va").oninput = (e) => { m.mVa = Number(e.target.value); renderPhMixLab(container); };
+        document.getElementById("mx-vb").oninput = (e) => { m.mVb = Number(e.target.value); renderPhMixLab(container); };
+      }
+    }
+
+    // ==================== TAB 4: MULTI-INDICATOR INTERSECTION LAB ====================
+    function renderIndicatorAnimation(container) {
+      const ind = INDICATORS[state.indAnim.selected];
+      const ph = state.indAnim.ph;
+      const side = ph < ind.low ? "left" : ph > ind.high ? "right" : "mid";
+      const curColor = side === "left" ? ind.cLow : side === "right" ? ind.cHigh : ind.cMid;
+      const curColorName = side === "left" ? ind.lName[state.lang] : side === "right" ? ind.hName[state.lang] : ind.mName[state.lang];
+
+      // Compute Intersection Interval across checked indicators!
+      let minPh = 0.0, maxPh = 14.0;
+      const indRows = Object.entries(INDICATORS).map(([k, item]) => {
+        const s = ph < item.low ? "left" : ph > item.high ? "right" : "mid";
+        const col = s === "left" ? item.cLow : s === "right" ? item.cHigh : item.cMid;
+        const cname = s === "left" ? item.lName[state.lang] : s === "right" ? item.hName[state.lang] : item.mName[state.lang];
+        let lo = 0, hi = 14, cond = "";
+        if (s === "left") { hi = item.low; cond = `pH ≤ ${item.low}`; }
+        else if (s === "right") { lo = item.high; cond = `pH ≥ ${item.high}`; }
+        else { lo = item.low; hi = item.high; cond = `${item.low} ≤ pH ≤ ${item.high}`; }
+        if (state.indAnim.checkedInds.includes(k)) {
+          minPh = Math.max(minPh, lo);
+          maxPh = Math.min(maxPh, hi);
+        }
+        return { key: k, item, s, col, cname, lo, hi, cond };
+      });
+
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <h2 class="font-tech text-lg sm:text-xl font-bold text-[#f472b6] mb-3">
+            🎨 ${state.lang === "th" ? "แล็บอินดิเคเตอร์หลายชนิด: วิธีอ่านฝั่งซ้าย–ขวา & หาช่วงตัดกัน (Intersection)" : "Multi-Indicator Lab: Left/Right Reading & Interval Intersection"}
+          </h2>
+
+          <div class="flex flex-wrap gap-1.5 mb-4">
+            ${Object.entries(INDICATORS).map(([k, item]) => `
+              <button class="ind-pick btn-arcade px-2.5 py-1.5 text-xs" data-k="${k}" style="--c:${state.indAnim.selected === k ? "#f472b6" : "#334155"}; color:${state.indAnim.selected === k ? "#0a0a18" : "#fff"}">
+                ${item.name[state.lang]} (${item.low}–${item.high})
+              </button>
+            `).join("")}
+          </div>
+
+          <div class="card-soft p-3.5 mb-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
+              <span class="font-tech text-sm font-bold">${state.lang === "th" ? "เลื่อนค่า pH ของสารละลายตัวอย่าง:" : "Adjust Unknown Solution pH:"}</span>
+              <span class="font-px text-xs text-[#fbbf24]">pH = ${ph.toFixed(1)}</span>
+            </div>
+            <input id="sl-ind-ph" type="range" min="0" max="14" step="0.1" value="${ph}" class="w-full accent-[#f472b6]" />
+            <div class="mt-2 flex flex-wrap gap-2 text-xs">
+              <button class="ind-jump btn-ghost px-2.5 py-1" data-ph="${Math.max(0, ind.low - 1.2).toFixed(1)}">⬅️ ${state.lang === "th" ? "ฝั่งซ้าย (< " + ind.low + ")" : "Left (< " + ind.low + ")"}</button>
+              <button class="ind-jump btn-ghost px-2.5 py-1" data-ph="${((ind.low + ind.high) / 2).toFixed(1)}">🎯 ${state.lang === "th" ? "ตรงกลางช่วงเปลี่ยนสี" : "Transition"}</button>
+              <button class="ind-jump btn-ghost px-2.5 py-1" data-ph="${Math.min(14, ind.high + 1.2).toFixed(1)}">➡️ ${state.lang === "th" ? "ฝั่งขวา (> " + ind.high + ")" : "Right (> " + ind.high + ")"}</button>
+            </div>
+          </div>
+
+          <!-- SINGLE INDICATOR LEFT / MID / RIGHT -->
+          <div class="rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4 mb-4">
+            <div class="grid gap-4 sm:grid-cols-[1fr_auto] items-center">
+              <div>
+                <div class="relative h-10 rounded-xl border-2 border-[#0a0a18] overflow-hidden flex">
+                  <div style="width:${(ind.low / 14) * 100}%; background:${ind.cLow}" class="flex items-center justify-center text-[10px] font-bold text-black/80 px-1 truncate">${ind.lName[state.lang]}</div>
+                  <div style="width:${((ind.high - ind.low) / 14) * 100}%; background:linear-gradient(90deg, ${ind.cLow}, ${ind.cMid}, ${ind.cHigh})" class="flex items-center justify-center text-[10px] font-bold text-black/80 px-1 border-x-2 border-black/40">${ind.low}–${ind.high}</div>
+                  <div style="width:${((14 - ind.high) / 14) * 100}%; background:${ind.cHigh}" class="flex items-center justify-center text-[10px] font-bold text-black/80 px-1 truncate">${ind.hName[state.lang]}</div>
+                </div>
+                <div class="relative h-6 mt-1">
+                  <div class="absolute -translate-x-1/2 flex flex-col items-center" style="left:${(ph / 14) * 100}%">
+                    <span class="text-xs leading-none">▲</span>
+                    <span class="font-px text-[8px] text-[#fbbf24]">${ph.toFixed(1)}</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3 rounded-xl border-2 border-white/15 bg-white/5 px-4 py-2.5">
+                <div class="w-10 h-10 rounded-full border-2 border-white/60 shrink-0" style="background:${curColor}"></div>
+                <div class="text-xs">
+                  <div class="font-bold text-white">${curColorName}</div>
+                  <div class="text-white/60">${side === "left" ? "pH < " + ind.low : side === "right" ? "pH > " + ind.high : ind.low + "–" + ind.high}</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- MULTI-INDICATOR INTERSECTION FINDER -->
+          <div class="rounded-2xl border-2 border-[#22d3ee]/40 bg-[#0b132b] p-4">
+            <div class="font-tech text-sm font-bold text-[#22d3ee] mb-2">
+              🔍 ${state.lang === "th" ? "วิธีหาช่วง pH จากอินดิเคเตอร์หลายตัว (ติ๊กเลือกตัวที่ต้องการเทียบ):" : "Multi-Indicator Range Finder (Select indicators to intersect):"}
+            </div>
+            <div class="space-y-2 mb-4">
+              ${indRows.map((r) => {
+                const checked = state.indAnim.checkedInds.includes(r.key);
+                return `
+                  <label class="flex flex-wrap items-center justify-between gap-2 card-soft p-2.5 text-xs cursor-pointer">
+                    <div class="flex items-center gap-2">
+                      <input type="checkbox" class="ind-chk accent-[#22d3ee]" data-k="${r.key}" ${checked ? "checked" : ""} />
+                      <span class="w-4 h-4 rounded-full border border-white/60 shrink-0" style="background:${r.col}"></span>
+                      <span class="font-bold">${r.item.name[state.lang]}</span>
+                      <span class="text-white/60">→ ${r.cname}</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                      <div class="hidden sm:block relative w-36 h-2.5 rounded-full bg-white/10 overflow-hidden">
+                        <div class="absolute top-0 bottom-0 bg-[#22d3ee]" style="left:${(r.lo / 14) * 100}%; width:${((r.hi - r.lo) / 14) * 100}%"></div>
+                      </div>
+                      <span class="font-mono font-bold text-[#a3e635]">${r.cond}</span>
+                    </div>
+                  </label>
+                `;
+              }).join("")}
+            </div>
+            <div class="rounded-xl border-2 border-[#a3e635] bg-[#a3e635]/10 p-3 text-center">
+              <div class="text-xs text-white/70">${state.lang === "th" ? "ช่วง pH ที่ซ้อนทับกัน (Intersection) ของตัวที่เลือก:" : "Intersected pH Range:"}</div>
+              <div class="font-px text-sm sm:text-base text-[#a3e635] mt-1">
+                ${minPh <= maxPh ? `${minPh.toFixed(1)} ≤ pH ≤ ${maxPh.toFixed(1)}` : "No Overlap"}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      document.querySelectorAll(".ind-pick").forEach((b) => { b.onclick = () => { sfx.click(); state.indAnim.selected = b.dataset.k; renderIndicatorAnimation(container); }; });
+      document.getElementById("sl-ind-ph").oninput = (e) => { state.indAnim.ph = Number(e.target.value); renderIndicatorAnimation(container); };
+      document.querySelectorAll(".ind-jump").forEach((b) => { b.onclick = () => { sfx.click(); state.indAnim.ph = Number(b.dataset.ph); renderIndicatorAnimation(container); }; });
+      document.querySelectorAll(".ind-chk").forEach((chk) => {
+        chk.onchange = () => {
+          const k = chk.dataset.k;
+          if (chk.checked && !state.indAnim.checkedInds.includes(k)) state.indAnim.checkedInds.push(k);
+          else if (!chk.checked) state.indAnim.checkedInds = state.indAnim.checkedInds.filter((x) => x !== k);
+          renderIndicatorAnimation(container);
+        };
+      });
+    }
+
+    // ==================== TAB 5: ENGLISH EXAM DECODER ====================
+    function renderEnDecoder(container) {
+      const terms = KEYWORDS.filter((k) => k.type === "term");
+      const traps = KEYWORDS.filter((k) => k.type === "trap");
+      const clues = KEYWORDS.filter((k) => k.type === "clue");
+
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in space-y-5">
+          <div>
+            <h2 class="font-tech text-lg sm:text-xl font-bold text-[#a78bfa]">
+              🔍 ${state.lang === "th" ? "คู่มือถอดรหัสข้อสอบเคมีภาษาอังกฤษ (อ่านไม่เก่งก็ทำข้อสอบ pH ได้!)" : "English Chemistry Exam Decoder (Keyword & Trap Guide)"}
+            </h2>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">
+              ${state.lang === "th" ? "เวลาเปิดโหมดภาษาอังกฤษ (🌐 EN) ระบบจะไฮไลท์ 3 สีนี้ให้อัตโนมัติทั้งในบทเรียนและข้อสอบ เอาเมาส์ชี้หรือแตะเพื่อดูคำแปลทันที!" : "In EN mode, these 3 color-coded highlights appear automatically across all lessons and exams. Hover or tap any highlighted phrase!"}
+            </p>
+          </div>
+
+          <div class="rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4 space-y-2 text-xs sm:text-sm">
+            <div class="font-bold text-[#fbbf24]">⚡ ${state.lang === "th" ? "สูตรสแกนโจทย์ภาษาอังกฤษ 3 ขั้น (ไม่ต้องแปลทั้งประโยค):" : "3-Step English Problem Scanner:"}</div>
+            <div>1. <span class="kw-base kw-trap">คำสีแดง (TRAP)</span> = ดูว่าโจทย์สั่งทำอะไรและระวังจุดหลอก เช่น <b>added to</b> (จับบวก) vs <b>diluted to</b> (ใช้เลย), <b>excess</b> (หาตัวเหลือ), <b>NOT / except</b> (ข้อผิด)</div>
+            <div>2. <span class="kw-base kw-clue">คำสีฟ้า (CLUE)</span> = ตัวชี้สูตร เช่น <b>neutralized</b> (aC₁V₁=bC₂V₂), <b>resulting solution</b> (หาร Vรวม), <b>diprotic</b> (คูณ 2)</div>
+            <div>3. <span class="kw-base kw-term">คำสีเหลือง (TERM)</span> = ศัพท์เคมีหลัก เช่น <b>conjugate base</b>, <b>amphoteric</b>, <b>equivalence point</b>, <b>hydrolysis</b></div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="card-soft p-3.5">
+              <div class="font-bold text-sm text-[#fb7185] mb-2">⚠️ ${state.lang === "th" ? "คำหลอก & คำสั่งที่ต้องระวัง (Red)" : "Exam Traps & Action Words"}</div>
+              <div class="space-y-1.5 text-xs">
+                ${traps.map((k) => `<div class="border-b border-white/10 pb-1"><b class="text-[#fecdd3]">${k.en}</b> → <span class="text-[#fbbf24]">${k.th}</span><div class="text-white/65">${k.hint}</div></div>`).join("")}
+              </div>
+            </div>
+            <div class="card-soft p-3.5">
+              <div class="font-bold text-sm text-[#22d3ee] mb-2">🧮 ${state.lang === "th" ? "คำชี้สูตรคำนวณ (Cyan)" : "Calculation Clues"}</div>
+              <div class="space-y-1.5 text-xs mb-4">
+                ${clues.map((k) => `<div class="border-b border-white/10 pb-1"><b class="text-[#a5f3fc]">${k.en}</b> → <span class="text-[#fbbf24]">${k.th}</span><div class="text-white/65">${k.hint}</div></div>`).join("")}
+              </div>
+              <div class="font-bold text-sm text-[#fbbf24] mb-2">📖 ${state.lang === "th" ? "ศัพท์เคมีกรด–เบส (Yellow)" : "Core Acid-Base Terms"}</div>
+              <div class="space-y-1.5 text-xs max-h-56 overflow-y-auto pr-1">
+                ${terms.map((k) => `<div class="border-b border-white/10 pb-1"><b class="text-[#fde68a]">${k.en}</b> → ${k.th} <span class="text-white/55">(${k.hint})</span></div>`).join("")}
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // ==================== NEW ZONE: VOCAB & ANIMATED 11-TYPE pH WALKTHROUGH ====================
+    let walkAutoTimer = null;
+    function stopWalkAuto() { if (walkAutoTimer) { clearInterval(walkAutoTimer); walkAutoTimer = null; } }
+
+    function renderVocabZone(root) {
+      const sub = state.vocabSubTab;
+      root.innerHTML = `
+        <div class="mb-4 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex flex-wrap gap-2">
+            <button id="vsub-walk" class="btn-arcade px-3.5 py-2 font-tech text-xs sm:text-sm" style="--c:${sub === "walkthrough" ? "#22d3ee" : "#334155"}; color:${sub === "walkthrough" ? "#0a0a18" : "#fff"}">
+              🎬 ${state.lang === "th" ? "แอนิเมชันทำโจทย์ pH ครบ 11 แนว" : "11-Type pH Animated Walkthrough"}
+            </button>
+            <button id="vsub-vocab" class="btn-arcade px-3.5 py-2 font-tech text-xs sm:text-sm" style="--c:${sub === "vocab" ? "#fbbf24" : "#334155"}; color:${sub === "vocab" ? "#0a0a18" : "#fff"}">
+              📚 ${state.lang === "th" ? "คลังคำศัพท์ก่อนทำโจทย์ (TH ↔ EN)" : "Pre-Exam Vocab Deck"}
+            </button>
+          </div>
+          <button onclick="window._go('check')" class="btn-ghost px-3 py-1.5 font-tech text-xs text-[#a3e635] border-[#a3e635]/40">
+            🧩 ${state.lang === "th" ? "ไปลุยฝึกโจทย์ 16 ข้อ →" : "Go to 16 Exam Drills →"}
+          </button>
+        </div>
+        <div id="vocab-zone-body"></div>
+      `;
+      document.getElementById("vsub-walk").onclick = () => { sfx.click(); stopWalkAuto(); state.vocabSubTab = "walkthrough"; renderVocabZone(root); };
+      document.getElementById("vsub-vocab").onclick = () => { sfx.click(); stopWalkAuto(); state.vocabSubTab = "vocab"; renderVocabZone(root); };
+      const body = document.getElementById("vocab-zone-body");
+      if (sub === "vocab") renderVocabDeck(body);
+      else renderWalkthrough(body);
+    }
+
+    function renderVocabDeck(container) {
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in space-y-4">
+          <div>
+            <h2 class="font-tech text-lg sm:text-xl font-bold text-[#fbbf24]">
+              📚 ${state.lang === "th" ? "คลังคำศัพท์ภาษาอังกฤษสำหรับสอบ pH & อินดิเคเตอร์ (จำคำสำคัญ = ทำข้อสอบได้!)" : "Essential English Vocabulary for pH & Indicator Exams"}
+            </h2>
+            <p class="text-xs sm:text-sm text-white/75 mt-1">
+              ${state.lang === "th" ? "แบ่งสีตามหน้าที่: 🟨 ศัพท์เคมี | 🟥 คำหลอกที่ต้องระวัง | 🟦 คำชี้สูตรคำนวณ — อ่านจบแล้วกดไปดูแอนิเมชันจับคีย์เวิร์ดได้เลย!" : "Color-coded by exam role: Yellow = Chem Term | Red = Exam Trap | Cyan = Formula Clue."}
+            </p>
+          </div>
+          <div class="space-y-4">
+            ${VOCAB_DECK.map((grp) => `
+              <div class="card-soft p-3.5">
+                <div class="font-bold text-sm text-[#22d3ee] mb-2.5">${grp.cat[state.lang]}</div>
+                <div class="grid gap-2.5 sm:grid-cols-2">
+                  ${grp.items.map((it) => {
+                    const cls = it.type === "trap" ? "kw-trap" : it.type === "clue" ? "kw-clue" : "kw-term";
+                    return `
+                      <div class="rounded-xl border border-white/15 bg-[#07061a] p-3 text-xs">
+                        <div class="flex flex-wrap items-center justify-between gap-1 mb-1">
+                          <span class="kw-base ${cls} text-sm">${it.en}</span>
+                          <span class="font-bold text-[#fbbf24]">${it.th}</span>
+                        </div>
+                        <div class="text-white/80 mt-1">👉 ${it.rule}</div>
+                      </div>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+            `).join("")}
+          </div>
+          <div class="flex justify-end">
+            <button id="go-walk-btn" class="btn-arcade px-5 py-2.5 text-sm" style="--c:#22d3ee">
+              🎬 ${state.lang === "th" ? "พร้อมแล้ว! ไปดูแอนิเมชันทำโจทย์ 11 แนว →" : "Start 11-Type Animated Walkthrough →"}
+            </button>
+          </div>
+        </div>
+      `;
+      document.getElementById("go-walk-btn").onclick = () => {
+        sfx.click(); state.vocabSubTab = "walkthrough"; renderVocabZone(document.getElementById("app-root"));
+      };
+    }
+
+    function renderWalkthrough(container) {
+      const w = WALKTHROUGHS[state.walkIdx];
+      const st = state.walkStep;
+      const renderedEN = w.enTokens.map((tok) => {
+        if (tok.type === "plain") return tok.txt;
+        const cls = tok.type === "trap" ? "kw-trap" : tok.type === "clue" ? "kw-clue" : "kw-term";
+        const pulse = st >= 1 ? "kw-pulse" : "";
+        return `<span class="kw-base ${cls} ${pulse}" tabindex="0">${tok.txt}<span class="kw-tip"><b class="text-[#fbbf24]">${tok.th}</b></span></span>`;
+      }).join("");
+      const kws = w.enTokens.filter((tok) => tok.type !== "plain");
+
+      container.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="rounded-full border border-[#22d3ee]/40 bg-[#22d3ee]/10 px-2.5 py-0.5 font-px text-[8px] text-[#22d3ee]">${w.badge[state.lang]}</span>
+              <h2 class="font-tech text-lg sm:text-xl font-bold text-white mt-1.5">${w.title[state.lang]}</h2>
+            </div>
+            <button id="wk-toggle-th" class="btn-ghost px-3 py-1.5 text-xs font-bold border-[#fbbf24]/50 text-[#fde68a]">
+              🔄 ${state.walkShowTH ? (state.lang === "th" ? "ซ่อนคำแปลเทียบ TH" : "Hide TH Compare") : (state.lang === "th" ? "แสดงคำแปลเทียบ TH" : "Show TH Compare")}
+            </button>
+          </div>
+
+          <!-- 11-TYPE SELECTOR -->
+          <div class="flex flex-wrap gap-1.5">
+            ${WALKTHROUGHS.map((item, idx) => `
+              <button class="wk-pick btn-arcade px-2.5 py-1.5 text-xs" data-i="${idx}" style="--c:${idx === state.walkIdx ? "#fbbf24" : "#1e293b"}; color:${idx === state.walkIdx ? "#0a0a18" : "#cbd5e1"}">
+                ${idx + 1}. ${item.badge[state.lang].split("·")[0].trim()}
+              </button>
+            `).join("")}
+          </div>
+
+          <!-- PROBLEM BOX (EN + TH COMPARISON) -->
+          <div class="grid gap-3 ${state.walkShowTH ? "sm:grid-cols-2" : ""}">
+            <div class="rounded-2xl border-2 border-[#22d3ee]/40 bg-[#07061a] p-4">
+              <div class="font-px text-[8px] text-[#22d3ee] mb-2">🇬🇧 ENGLISH EXAM PROMPT (HOVER/TAP HIGHLIGHTS)</div>
+              <div class="font-tech text-sm sm:text-base leading-relaxed text-white">${renderedEN}</div>
+            </div>
+            ${state.walkShowTH ? `
+              <div class="rounded-2xl border-2 border-[#fbbf24]/40 bg-[#07061a] p-4">
+                <div class="font-px text-[8px] text-[#fbbf24] mb-2">🇹🇭 เทียบโจทย์ภาษาไทย</div>
+                <div class="font-tech text-sm sm:text-base leading-relaxed text-white/90">${w.thText}</div>
+              </div>
+            ` : ""}
+          </div>
+
+          <!-- STEP CONTROLS -->
+          <div class="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/15 bg-white/5 p-3">
+            <div class="flex flex-wrap gap-1.5">
+              ${[
+                { n: 1, lbl: state.lang === "th" ? "1. ไฮไลท์คีย์เวิร์ด" : "1. Keywords" },
+                { n: 2, lbl: state.lang === "th" ? "2. ดึงตัวแปร" : "2. Variables" },
+                { n: 3, lbl: state.lang === "th" ? "3. แทนค่าสูตร" : "3. Formula" },
+                { n: 4, lbl: state.lang === "th" ? "4. คำตอบ & จุดหลอก" : "4. Answer" },
+              ].map((s) => `
+                <button class="wk-step-btn btn-arcade px-2.5 py-1.5 text-xs" data-s="${s.n}" style="--c:${st === s.n ? "#a3e635" : st > s.n ? "#22d3ee" : "#334155"}; color:${st >= s.n ? "#0a0a18" : "#cbd5e1"}">
+                  ${s.lbl}
+                </button>
+              `).join("")}
+            </div>
+            <div class="flex gap-2">
+              <button id="wk-auto" class="btn-ghost px-3 py-1.5 text-xs font-bold text-[#fbbf24] border-[#fbbf24]/50">
+                ${walkAutoTimer ? "⏸ หยุด" : "🎬 เล่นทีละขั้น"}
+              </button>
+              <button id="wk-next-step" class="btn-arcade px-3.5 py-1.5 text-xs" style="--c:#f472b6">
+                ${st < 4 ? (state.lang === "th" ? "ขั้นถัดไป ▶" : "Next Step ▶") : (state.walkIdx < WALKTHROUGHS.length - 1 ? (state.lang === "th" ? "แนวถัดไป →" : "Next Type →") : (state.lang === "th" ? "ทวนซ้ำ ↺" : "Restart ↺"))}
+              </button>
+            </div>
+          </div>
+
+          <!-- ANIMATED REVEAL PANELS -->
+          <div class="space-y-3">
+            <div class="card-soft p-3.5 pop-in">
+              <div class="font-bold text-xs text-[#fbbf24] mb-2">🔍 ${state.lang === "th" ? "ขั้นที่ 1: จับคีย์เวิร์ดสำคัญจากโจทย์" : "Step 1: Key Phrases Decoded"}</div>
+              <div class="flex flex-wrap gap-2">
+                ${kws.map((tok) => {
+                  const cls = tok.type === "trap" ? "kw-trap" : tok.type === "clue" ? "kw-clue" : "kw-term";
+                  return `<div class="rounded-lg border border-white/15 bg-[#07061a] px-2.5 py-1.5 text-xs"><span class="kw-base ${cls}">${tok.txt}</span> <span class="text-white/85">→ ${tok.th}</span></div>`;
+                }).join("")}
+              </div>
+            </div>
+
+            ${st >= 2 ? `
+              <div class="card-soft p-3.5 pop-in border-[#22d3ee]/40">
+                <div class="font-bold text-xs text-[#22d3ee] mb-2">📥 ${state.lang === "th" ? "ขั้นที่ 2: แปลงเป็นข้อมูลและตัวแปร" : "Step 2: Extracted Variables"}</div>
+                <div class="grid gap-2 sm:grid-cols-3">
+                  ${w.extracts.map((ex) => `
+                    <div class="rounded-lg bg-[#07061a] border border-white/15 p-2.5 text-xs">
+                      <div class="font-mono font-bold text-[#fbbf24]">${ex.k}</div>
+                      <div class="text-white/85 mt-0.5">${ex.v}</div>
+                    </div>
+                  `).join("")}
+                </div>
+              </div>
+            ` : ""}
+
+            ${st >= 3 ? `
+              <div class="rounded-xl border-2 border-[#a3e635]/40 bg-[#0b132b] p-3.5 pop-in">
+                <div class="font-bold text-xs text-[#a3e635] mb-2">🧮 ${state.lang === "th" ? "ขั้นที่ 3: แทนค่าลงสูตรคำนวณ" : "Step 3: Formula Substitution"}</div>
+                <div class="space-y-1 font-mono text-xs sm:text-sm text-[#e2e8f0]">
+                  ${w.formulaSteps.map((line) => `<div>${line}</div>`).join("")}
+                </div>
+              </div>
+            ` : ""}
+
+            ${st >= 4 ? `
+              <div class="rounded-xl border-2 border-[#f472b6] bg-[#f472b6]/10 p-3.5 pop-in">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="font-px text-xs sm:text-sm text-[#a3e635]">✅ ${w.answer}</div>
+                  <span class="text-xs text-[#fde68a] font-bold">⚠️ ${w.trapWarn}</span>
+                </div>
+              </div>
+            ` : ""}
+          </div>
+        </div>
+      `;
+
+      document.getElementById("wk-toggle-th").onclick = () => { sfx.click(); state.walkShowTH = !state.walkShowTH; renderWalkthrough(container); };
+      document.querySelectorAll(".wk-pick").forEach((b) => {
+        b.onclick = () => { sfx.click(); stopWalkAuto(); state.walkIdx = Number(b.dataset.i); state.walkStep = 1; renderWalkthrough(container); };
+      });
+      document.querySelectorAll(".wk-step-btn").forEach((b) => {
+        b.onclick = () => { sfx.click(); stopWalkAuto(); state.walkStep = Number(b.dataset.s); renderWalkthrough(container); };
+      });
+      document.getElementById("wk-next-step").onclick = () => {
+        sfx.click(); stopWalkAuto();
+        if (state.walkStep < 4) state.walkStep++;
+        else if (state.walkIdx < WALKTHROUGHS.length - 1) { state.walkIdx++; state.walkStep = 1; }
+        else { state.walkIdx = 0; state.walkStep = 1; }
+        renderWalkthrough(container);
+      };
+      document.getElementById("wk-auto").onclick = () => {
+        sfx.click();
+        if (walkAutoTimer) { stopWalkAuto(); renderWalkthrough(container); return; }
+        state.walkStep = 1; renderWalkthrough(container);
+        walkAutoTimer = setInterval(() => {
+          if (state.zone !== "vocab" || state.vocabSubTab !== "walkthrough") { stopWalkAuto(); return; }
+          if (state.walkStep < 4) { state.walkStep++; renderWalkthrough(container); }
+          else { stopWalkAuto(); addXP(10); renderWalkthrough(container); }
+        }, 1400);
+      };
+    }
+
+    // ==================== ZONE 2: PRACTICE PUZZLES ====================
+    let pIdx = 0, pPicked = null, pScore = 0, pDone = false;
+    function renderCheck(root) {
+      if (pDone) {
+        const pct = Math.round((pScore / PUZZLES.length) * 100);
+        root.innerHTML = `
+          <div class="card p-6 sm:p-8 text-center pop-in space-y-4">
+            <div class="text-5xl">${pct >= 80 ? "🏆" : pct >= 50 ? "🌟" : "📚"}</div>
+            <h2 class="font-px text-lg sm:text-xl text-[#a3e635]">${state.lang === "th" ? "สรุปผลฝึกโจทย์ pH ครบทุกแนว!" : "EXAM DRILL COMPLETE!"}</h2>
+            <div class="font-px text-2xl text-[#fbbf24]">${pScore} / ${PUZZLES.length} (${pct}%)</div>
+            <p class="font-tech text-sm text-white/80">
+              ${pct >= 80 ? (state.lang === "th" ? "ยอดเยี่ยมมาก! พร้อมลงสนามสอบ pH ภาษาอังกฤษแล้ว!" : "Awesome! You are ready for the English pH exam!") : (state.lang === "th" ? "ลองทบทวนแนวที่ยังไม่แม่นในหน้า '🔤 ศัพท์ & โจทย์ pH' แล้วทำซ้ำอีกครั้งนะ!" : "Review any tricky types in 'Vocab & pH Steps' and try again!")}
+            </p>
+            <div class="flex flex-wrap justify-center gap-3 pt-2">
+              <button id="puz-retry" class="btn-ghost px-5 py-2.5 text-sm">↺ ${state.lang === "th" ? "ทำใหม่อีกครั้ง" : "Retry Drills"}</button>
+              <button id="puz-to-vocab" class="btn-arcade px-5 py-2.5 text-sm" style="--c:#a78bfa">🔤 ${state.lang === "th" ? "ทบทวนแอนิเมชัน 11 แนว" : "Review 11 Types"}</button>
+              <button id="puz-to-mario" class="btn-arcade px-5 py-2.5 text-sm" style="--c:#a3e635">🍄 ${state.lang === "th" ? "ไปเล่นมาริโอ!" : "Play Mario!"}</button>
+            </div>
+          </div>
+        `;
+        document.getElementById("puz-retry").onclick = () => { sfx.click(); pIdx = 0; pPicked = null; pScore = 0; pDone = false; renderCheck(root); };
+        document.getElementById("puz-to-vocab").onclick = () => { sfx.click(); pIdx = 0; pPicked = null; pScore = 0; pDone = false; setZone("vocab"); };
+        document.getElementById("puz-to-mario").onclick = () => { sfx.click(); pIdx = 0; pPicked = null; pScore = 0; pDone = false; setZone("play"); };
+        return;
+      }
+      const p = PUZZLES[pIdx];
+      root.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <span class="font-px text-[9px] text-[#22d3ee]">🧩 EXAM DRILL ${pIdx + 1} / ${PUZZLES.length}</span>
+              <span class="rounded-full border border-[#fbbf24]/40 bg-[#fbbf24]/10 px-2 py-0.5 text-[11px] font-bold text-[#fde68a]">${p.tag ? p.tag[state.lang] : ""}</span>
+            </div>
+            <button id="puz-compare-btn" class="btn-ghost px-2.5 py-1 text-xs font-bold border-[#22d3ee]/40 text-[#a5f3fc]">
+              🌐 ${state.puzShowCompare ? (state.lang === "th" ? "ซ่อนเทียบ EN" : "Hide TH") : (state.lang === "th" ? "เทียบโจทย์ EN" : "Compare TH")}
+            </button>
+          </div>
+          <h3 class="font-tech text-base sm:text-lg font-bold text-white mb-3">${t(p.q.th, p.q.en)}</h3>
+          ${state.puzShowCompare ? `
+            <div class="mb-4 rounded-xl border border-[#fbbf24]/40 bg-[#07061a] p-3 text-xs sm:text-sm text-[#fde68a]">
+              <b>${state.lang === "th" ? "🇬🇧 เทียบภาษาอังกฤษ:" : "🇹🇭 เทียบภาษาไทย:"}</b> ${state.lang === "th" ? p.q.en : p.q.th}
+            </div>
+          ` : ""}
+          <div class="grid gap-2.5 sm:grid-cols-2">
+            ${p.opts.map((opt, idx) => {
+              let cls = "btn-ghost p-3.5 text-left text-sm font-semibold";
+              if (pPicked !== null) {
+                if (idx === p.ans) cls = "btn-arcade p-3.5 text-left text-sm";
+                else if (idx === pPicked) cls = "btn-ghost p-3.5 text-left text-sm border-[#ef4444] bg-[#ef4444]/20";
+              }
+              return `<button class="puz-opt ${cls}" data-i="${idx}" ${idx === p.ans && pPicked !== null ? 'style="--c:#a3e635"' : ""}>${String.fromCharCode(65 + idx)}. ${state.lang === "th" ? opt : highlightEN(opt)}</button>`;
+            }).join("")}
+          </div>
+          ${pPicked !== null ? `
+            <div class="mt-4 rounded-xl border-2 ${pPicked === p.ans ? "border-[#a3e635] bg-[#a3e635]/10" : "border-[#f472b6] bg-[#f472b6]/10"} p-3.5 text-sm">
+              <b>${pPicked === p.ans ? (state.lang === "th" ? "✅ ถูกต้อง!" : "✅ Correct!") : (state.lang === "th" ? "❌ ยังไม่ถูก!" : "❌ Not quite!")}</b>
+              <p class="mt-1 text-white/85">${t(p.exp.th, p.exp.en)}</p>
+            </div>
+            <div class="mt-4 flex justify-end">
+              <button id="puz-next" class="btn-arcade px-5 py-2.5 text-sm" style="--c:#22d3ee">
+                ${pIdx < PUZZLES.length - 1 ? (state.lang === "th" ? "ข้อถัดไป →" : "Next Drill →") : (state.lang === "th" ? "ไปเล่นมาริโอ! 🍄" : "Play Mario! 🍄")}
+              </button>
+            </div>
+          ` : ""}
+        </div>
+      `;
+      document.getElementById("puz-compare-btn").onclick = () => { sfx.click(); state.puzShowCompare = !state.puzShowCompare; renderCheck(root); };
+      document.querySelectorAll(".puz-opt").forEach((b) => {
+        b.onclick = () => {
+          if (pPicked !== null) return;
+          pPicked = Number(b.dataset.i);
+          if (pPicked === p.ans) { pScore++; sfx.correct(); addXP(20); } else sfx.wrong();
+          renderCheck(root);
+        };
+      });
+      const nxt = document.getElementById("puz-next");
+      if (nxt) nxt.onclick = () => {
+        sfx.click(); pPicked = null;
+        if (pIdx < PUZZLES.length - 1) { pIdx++; renderCheck(root); }
+        else { pDone = true; state.progress.check = true; saveProgress(); renderCheck(root); }
+      };
+    }
+
+    // ==================== ZONE 3: UPGRADED MARIO MINI-GAME ====================
+    function renderMario(root) {
+      root.innerHTML = `
+        <div class="card p-4 sm:p-5 pop-in">
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="font-px text-[10px] sm:text-xs text-[#a3e635]">🍄 SUPER ACID–BASE MARIO</h2>
+              <p class="font-tech text-xs text-white/65 mt-0.5">
+                ${state.lang === "th" ? "ลูกศร / WASD / Spacebar หรือปุ่มสัมผัสด้านล่าง · โหม่งบล็อก ? เพื่อตอบคำถามรับไอเทม!" : "Arrow keys / WASD / Space or touch buttons · Hit ? blocks to earn Boss items!"}
+              </p>
+            </div>
+            <div class="flex gap-2 font-px text-[9px]">
+              <span class="rounded-lg bg-black/40 px-2.5 py-1.5 text-[#f472b6]">❤️ <span id="m-hp">3</span></span>
+              <span class="rounded-lg bg-black/40 px-2.5 py-1.5 text-[#fbbf24]">🪙 <span id="m-coins">0</span></span>
+            </div>
+          </div>
+
+          <div class="relative overflow-hidden rounded-2xl border-[3px] border-[#0a0a18] bg-[#1e1b4b]">
+            <canvas id="mario-cv" class="block w-full h-auto" width="900" height="400"></canvas>
+            <div id="mario-q-overlay" class="absolute inset-0 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm">
+              <div class="card w-full max-w-md p-4 pop-in">
+                <div class="font-px text-[8px] text-[#fbbf24] mb-2">❓ BONUS ITEM BLOCK</div>
+                <div id="mq-text" class="font-tech text-sm font-bold text-white mb-3"></div>
+                <div id="mq-choices" class="grid gap-2"></div>
+              </div>
+            </div>
+            <div id="mario-end-overlay" class="absolute inset-0 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-sm text-center">
+              <div class="card max-w-sm p-5 pop-in">
+                <div id="me-title" class="font-px text-sm text-[#a3e635] mb-2"></div>
+                <p id="me-desc" class="font-tech text-sm text-white/80 mb-4"></p>
+                <div class="flex justify-center gap-2">
+                  <button id="me-retry" class="btn-ghost px-4 py-2 text-xs">${state.lang === "th" ? "เล่นอีกครั้ง" : "Replay"}</button>
+                  <button id="me-boss" class="btn-arcade px-4 py-2 text-xs" style="--c:#f472b6">${state.lang === "th" ? "ไปสู้บอส! ⚔️" : "Fight Boss! ⚔️"}</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-3 flex items-center justify-between gap-2 select-none">
+            <div class="flex gap-2">
+              <button id="mc-left" class="btn-arcade px-5 py-3 text-base" style="--c:#38bdf8">◀</button>
+              <button id="mc-right" class="btn-arcade px-5 py-3 text-base" style="--c:#38bdf8">▶</button>
+            </div>
+            <button id="mc-jump" class="btn-arcade px-7 py-3 font-px text-[10px]" style="--c:#a3e635">JUMP ▲</button>
+          </div>
+        </div>
+      `;
+
+      const cv = document.getElementById("mario-cv");
+      const ctx = cv.getContext("2d");
+      const W = 900, H = 400, GROUND = 336, WORLD_W = 2800;
+
+      const keys = { left: false, right: false, jump: false };
+      const bindTouch = (id, k) => {
+        const el = document.getElementById(id);
+        const on = (e) => { e.preventDefault(); keys[k] = true; };
+        const off = (e) => { e.preventDefault(); keys[k] = false; };
+        el.addEventListener("pointerdown", on); el.addEventListener("pointerup", off);
+        el.addEventListener("pointerleave", off); el.addEventListener("pointercancel", off);
+      };
+      bindTouch("mc-left", "left"); bindTouch("mc-right", "right"); bindTouch("mc-jump", "jump");
+
+      const onKey = (down) => (e) => {
+        if (["ArrowLeft", "a", "A"].includes(e.key)) keys.left = down;
+        if (["ArrowRight", "d", "D"].includes(e.key)) keys.right = down;
+        if (["ArrowUp", "w", "W", " "].includes(e.key)) { keys.jump = down; if (e.key === " " || e.key === "ArrowUp") e.preventDefault(); }
+      };
+      const kd = onKey(true), ku = onKey(false);
+      window.addEventListener("keydown", kd); window.addEventListener("keyup", ku);
+
+      const platforms = [
+        { x: 0, y: GROUND, w: 680, h: 70, kind: "ground" },
+        { x: 770, y: GROUND, w: 640, h: 70, kind: "ground" },
+        { x: 1510, y: GROUND, w: 580, h: 70, kind: "ground" },
+        { x: 2180, y: GROUND, w: 650, h: 70, kind: "ground" },
+        { x: 340, y: 240, w: 120, h: 22, kind: "brick" },
+        { x: 640, y: 255, w: 140, h: 22, kind: "brick" },
+        { x: 1020, y: 220, w: 130, h: 22, kind: "brick" },
+        { x: 1410, y: 245, w: 130, h: 22, kind: "brick" },
+        { x: 1800, y: 215, w: 150, h: 22, kind: "brick" },
+        { x: 2300, y: 235, w: 130, h: 22, kind: "brick" },
+        { x: 520, y: GROUND - 54, w: 48, h: 54, kind: "pipe" },
+        { x: 1220, y: GROUND - 68, w: 48, h: 68, kind: "pipe" },
+        { x: 1960, y: GROUND - 54, w: 48, h: 54, kind: "pipe" },
+      ];
+      const qBlocks = [
+        { x: 380, y: 155, w: 38, h: 38, used: false, bounce: 0 },
+        { x: 1065, y: 135, w: 38, h: 38, used: false, bounce: 0 },
+        { x: 1855, y: 130, w: 38, h: 38, used: false, bounce: 0 },
+      ];
+      const coins = [
+        { x: 220, y: 295, label: "H⁺", taken: false }, { x: 365, y: 205, label: "pH", taken: false },
+        { x: 420, y: 205, label: "OH⁻", taken: false }, { x: 690, y: 220, label: "H⁺", taken: false },
+        { x: 910, y: 295, label: "Ka", taken: false }, { x: 1060, y: 185, label: "pOH", taken: false },
+        { x: 1455, y: 210, label: "H⁺", taken: false }, { x: 1680, y: 295, label: "Kb", taken: false },
+        { x: 1840, y: 180, label: "Kw", taken: false }, { x: 2345, y: 200, label: "pH", taken: false },
+      ];
+      const enemies = [
+        { x: 860, y: GROUND - 32, w: 32, h: 32, minX: 790, maxX: 1180, vx: 1.5, dead: false },
+        { x: 1620, y: GROUND - 32, w: 32, h: 32, minX: 1530, maxX: 1920, vx: -1.7, dead: false },
+        { x: 2320, y: GROUND - 32, w: 32, h: 32, minX: 2210, maxX: 2560, vx: 1.8, dead: false },
+      ];
+      const particles = [];
+      const mario = { x: 60, y: GROUND - 42, w: 30, h: 42, vx: 0, vy: 0, face: 1, onGround: false, coyote: 0, jumpBuf: 0, hp: 3, coins: 0, invuln: 0, walkPhase: 0 };
+      let camX = 0, paused = false, ended = false, tick = 0, qCursor = 0;
+
+      function spawnBurst(x, y, col, n = 10) {
+        for (let i = 0; i < n; i++) particles.push({ x, y, vx: (Math.random() - 0.5) * 6, vy: -Math.random() * 5 - 1, life: 28, col });
+      }
+      function triggerQuestion() {
+        paused = true;
+        const q = BOSS_QUESTIONS[qCursor % BOSS_QUESTIONS.length]; qCursor++;
+        const ov = document.getElementById("mario-q-overlay");
+        document.getElementById("mq-text").innerHTML = t(q.q.th, q.q.en);
+        document.getElementById("mq-choices").innerHTML = q.choices.map((c, idx) => {
+          const txt = typeof c === "string" ? c : t(c.th, c.en);
+          return `<button class="mq-btn btn-ghost p-2.5 text-left text-xs font-semibold" data-i="${idx}">${String.fromCharCode(65 + idx)}. ${txt}</button>`;
+        }).join("");
+        ov.classList.remove("hidden"); ov.classList.add("flex");
+        document.querySelectorAll(".mq-btn").forEach((b) => {
+          b.onclick = () => {
+            if (Number(b.dataset.i) === q.ans) {
+              sfx.correct(); mario.coins += 3; state.inv.hp++; state.inv.fifty++; addXP(25);
+              showToast(state.lang === "th" ? "🎁 ได้รับ +1 Potion & +1 50:50!" : "🎁 Got +1 Potion & +1 50:50!");
+            } else { sfx.wrong(); }
+            document.getElementById("m-coins").textContent = mario.coins;
+            ov.classList.add("hidden"); ov.classList.remove("flex"); paused = false;
+          };
+        });
+      }
+      function finishGame(win) {
+        ended = true; paused = true;
+        const ov = document.getElementById("mario-end-overlay");
+        document.getElementById("me-title").textContent = win ? (state.lang === "th" ? "🏁 ผ่านด่านมาริโอสำเร็จ!" : "🏁 STAGE CLEAR!") : (state.lang === "th" ? "💥 ตกหลุมกรด!" : "💥 GAME OVER!");
+        document.getElementById("me-desc").textContent = win ? (state.lang === "th" ? `เก็บเหรียญได้ ${mario.coins} เหรียญ พร้อมไอเทมสู้บอส!` : `Collected ${mario.coins} coins & Boss items!`) : (state.lang === "th" ? "ลองใหม่ หรือไปสู้บอสได้เลย" : "Try again or fight the Boss!");
+        if (win) { sfx.win(); state.progress.play = true; addXP(40 + mario.coins * 3); }
+        ov.classList.remove("hidden"); ov.classList.add("flex");
+        document.getElementById("me-retry").onclick = () => { sfx.click(); renderMario(root); };
+        document.getElementById("me-boss").onclick = () => { sfx.click(); setZone("boss"); };
+      }
+
+      let lastTime = performance.now();
+      function loop(now) {
+        if (state.zone !== "play") { window.removeEventListener("keydown", kd); window.removeEventListener("keyup", ku); return; }
+        const dt = Math.min(2.0, (now - lastTime) / 16.667);
+        lastTime = now;
+        if (!paused && !ended) {
+          tick++;
+          const accel = mario.onGround ? 0.65 : 0.42;
+          if (keys.left) { mario.vx -= accel * dt; mario.face = -1; }
+          if (keys.right) { mario.vx += accel * dt; mario.face = 1; }
+          if (!keys.left && !keys.right) mario.vx *= Math.pow(mario.onGround ? 0.80 : 0.93, dt);
+          mario.vx = Math.max(-5.4, Math.min(5.4, mario.vx));
+          if (Math.abs(mario.vx) < 0.08) mario.vx = 0;
+
+          if (keys.jump) mario.jumpBuf = 8; else mario.jumpBuf = Math.max(0, mario.jumpBuf - dt);
+          if (mario.onGround) mario.coyote = 7; else mario.coyote = Math.max(0, mario.coyote - dt);
+          if (mario.jumpBuf > 0 && mario.coyote > 0) {
+            mario.vy = -12.6; mario.onGround = false; mario.coyote = 0; mario.jumpBuf = 0; sfx.jump();
+            spawnBurst(mario.x + mario.w / 2, mario.y + mario.h, "#ffffff88", 6);
+          }
+          if (!keys.jump && mario.vy < -4.5) mario.vy *= Math.pow(0.82, dt);
+          mario.vy = Math.min(14, mario.vy + 0.58 * dt);
+
+          mario.x = Math.max(0, Math.min(WORLD_W - mario.w, mario.x + mario.vx * dt));
+          const allSolids = [...platforms, ...qBlocks];
+          for (const s of allSolids) {
+            if (mario.x < s.x + s.w && mario.x + mario.w > s.x && mario.y < s.y + s.h && mario.y + mario.h > s.y) {
+              if (mario.vx > 0) mario.x = s.x - mario.w; else if (mario.vx < 0) mario.x = s.x + s.w;
+              mario.vx = 0;
+            }
+          }
+          mario.y += mario.vy * dt; mario.onGround = false;
+          for (const s of allSolids) {
+            if (mario.x < s.x + s.w && mario.x + mario.w > s.x && mario.y < s.y + s.h && mario.y + mario.h > s.y) {
+              if (mario.vy > 0) { mario.y = s.y - mario.h; mario.vy = 0; mario.onGround = true; }
+              else if (mario.vy < 0) {
+                mario.y = s.y + s.h; mario.vy = 0;
+                if (qBlocks.includes(s) && !s.used) { s.used = true; s.bounce = 8; triggerQuestion(); }
+              }
+            }
+          }
+          if (mario.onGround && Math.abs(mario.vx) > 0.4) mario.walkPhase += Math.abs(mario.vx) * 0.08 * dt;
+          if (mario.invuln > 0) mario.invuln -= dt;
+
+          if (mario.y > H + 40) {
+            mario.hp--; document.getElementById("m-hp").textContent = mario.hp; sfx.wrong();
+            if (mario.hp <= 0) finishGame(false);
+            else { mario.x = Math.max(40, camX + 60); mario.y = 120; mario.vy = 0; mario.invuln = 60; }
+          }
+          for (const c of coins) {
+            if (!c.taken && Math.hypot(mario.x + mario.w / 2 - c.x, mario.y + mario.h / 2 - c.y) < 26) {
+              c.taken = true; mario.coins++; document.getElementById("m-coins").textContent = mario.coins;
+              sfx.coin(); spawnBurst(c.x, c.y, "#fbbf24", 8);
+            }
+          }
+          for (const e of enemies) {
+            if (e.dead) continue;
+            e.x += e.vx * dt; if (e.x < e.minX || e.x > e.maxX) e.vx *= -1;
+            if (mario.x < e.x + e.w && mario.x + mario.w > e.x && mario.y < e.y + e.h && mario.y + mario.h > e.y) {
+              if (mario.vy > 1 && mario.y + mario.h - mario.vy * dt <= e.y + 14) {
+                e.dead = true; mario.vy = -9.5; sfx.stomp(); spawnBurst(e.x + 16, e.y + 16, "#f472b6", 12);
+              } else if (mario.invuln <= 0) {
+                mario.hp--; mario.invuln = 65; mario.vy = -7; document.getElementById("m-hp").textContent = mario.hp;
+                sfx.wrong(); if (mario.hp <= 0) finishGame(false);
+              }
+            }
+          }
+          if (mario.x > WORLD_W - 110) finishGame(true);
+          camX += (Math.max(0, Math.min(WORLD_W - W, mario.x - W * 0.36 + mario.face * 45)) - camX) * 0.12 * dt;
+          for (const qb of qBlocks) if (qb.bounce > 0) qb.bounce = Math.max(0, qb.bounce - 0.8 * dt);
+          for (let i = particles.length - 1; i >= 0; i--) {
+            const p = particles[i]; p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 0.25 * dt; p.life -= dt;
+            if (p.life <= 0) particles.splice(i, 1);
+          }
+        }
+
+        const sky = ctx.createLinearGradient(0, 0, 0, H); sky.addColorStop(0, "#1e1b4b"); sky.addColorStop(1, "#0f172a");
+        ctx.fillStyle = sky; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "rgba(255,255,255,0.08)";
+        for (let i = 0; i < 6; i++) {
+          const cx = ((i * 280 - camX * 0.25) % (W + 200)) - 60;
+          ctx.beginPath(); ctx.arc(cx, 75 + (i % 2) * 30, 26, 0, Math.PI * 2); ctx.arc(cx + 24, 70 + (i % 2) * 30, 32, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.save(); ctx.translate(-camX, 0);
+        ctx.fillStyle = "#ec4899"; ctx.fillRect(0, GROUND + 36, WORLD_W, 40);
+        for (const s of platforms) {
+          if (s.kind === "ground") { ctx.fillStyle = "#78350f"; ctx.fillRect(s.x, s.y, s.w, s.h); ctx.fillStyle = "#22c55e"; ctx.fillRect(s.x, s.y, s.w, 12); }
+          else if (s.kind === "brick") { ctx.fillStyle = "#b45309"; ctx.fillRect(s.x, s.y, s.w, s.h); ctx.strokeStyle = "#0a0a18"; ctx.lineWidth = 2; ctx.strokeRect(s.x, s.y, s.w, s.h); }
+          else if (s.kind === "pipe") { ctx.fillStyle = "#16a34a"; ctx.fillRect(s.x + 4, s.y + 14, s.w - 8, s.h - 14); ctx.fillStyle = "#22c55e"; ctx.fillRect(s.x, s.y, s.w, 16); ctx.strokeStyle = "#0a0a18"; ctx.lineWidth = 2.5; ctx.strokeRect(s.x, s.y, s.w, 16); ctx.strokeRect(s.x + 4, s.y + 16, s.w - 8, s.h - 16); }
+        }
+        for (const qb of qBlocks) {
+          const by = qb.y - qb.bounce;
+          ctx.fillStyle = qb.used ? "#64748b" : "#fbbf24"; ctx.fillRect(qb.x, by, qb.w, qb.h);
+          ctx.strokeStyle = "#0a0a18"; ctx.lineWidth = 3; ctx.strokeRect(qb.x, by, qb.w, qb.h);
+          ctx.fillStyle = "#0a0a18"; ctx.font = "bold 20px 'Press Start 2P', monospace"; ctx.textAlign = "center";
+          ctx.fillText(qb.used ? "✓" : "?", qb.x + qb.w / 2, by + 27);
+        }
+        for (const c of coins) {
+          if (c.taken) continue;
+          const cy = c.y + Math.sin(tick * 0.1 + c.x) * 4;
+          ctx.fillStyle = "#fbbf24"; ctx.beginPath(); ctx.arc(c.x, cy, 13, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = "#0a0a18"; ctx.lineWidth = 2.5; ctx.stroke();
+          ctx.fillStyle = "#0a0a18"; ctx.font = "bold 9px sans-serif"; ctx.textAlign = "center"; ctx.fillText(c.label, c.x, cy + 3);
+        }
+        for (const e of enemies) {
+          if (e.dead) continue;
+          ctx.fillStyle = "#a855f7"; ctx.beginPath(); ctx.roundRect(e.x, e.y, e.w, e.h, 10); ctx.fill();
+          ctx.strokeStyle = "#0a0a18"; ctx.lineWidth = 2.5; ctx.stroke();
+          ctx.fillStyle = "#fff"; ctx.fillRect(e.x + 6, e.y + 9, 6, 7); ctx.fillRect(e.x + 19, e.y + 9, 6, 7);
+          ctx.fillStyle = "#0a0a18"; ctx.fillRect(e.x + 8, e.y + 11, 3, 4); ctx.fillRect(e.x + 21, e.y + 11, 3, 4);
+        }
+        const fx = WORLD_W - 90;
+        ctx.fillStyle = "#e2e8f0"; ctx.fillRect(fx, GROUND - 150, 6, 150);
+        ctx.fillStyle = "#a3e635"; ctx.beginPath(); ctx.moveTo(fx + 6, GROUND - 148); ctx.lineTo(fx + 52, GROUND - 128); ctx.lineTo(fx + 6, GROUND - 108); ctx.fill();
+        if (!(mario.invuln > 0 && Math.floor(tick / 4) % 2 === 0)) {
+          ctx.save(); ctx.translate(mario.x + mario.w / 2, mario.y + mario.h / 2); ctx.scale(mario.face, 1);
+          const legSwing = mario.onGround ? Math.sin(mario.walkPhase) * 4 : 4;
+          ctx.fillStyle = "#78350f"; ctx.fillRect(-11 + legSwing, 13, 9, 8); ctx.fillRect(2 - legSwing, 13, 9, 8);
+          ctx.fillStyle = "#ef4444"; ctx.fillRect(-11, -2, 22, 10);
+          ctx.fillStyle = "#2563eb"; ctx.fillRect(-10, 4, 20, 11);
+          ctx.fillStyle = "#fbbf24"; ctx.fillRect(-6, 5, 3, 3); ctx.fillRect(3, 5, 3, 3);
+          ctx.fillStyle = "#fed7aa"; ctx.fillRect(-9, -15, 18, 14);
+          ctx.fillStyle = "#0a0a18"; ctx.fillRect(3, -12, 3, 4);
+          ctx.fillStyle = "#451a03"; ctx.fillRect(1, -6, 9, 3);
+          ctx.fillStyle = "#ef4444"; ctx.fillRect(-11, -21, 22, 7); ctx.fillRect(-4, -17, 17, 4);
+          ctx.fillStyle = "#fff"; ctx.fillRect(-3, -20, 6, 4);
+          ctx.restore();
+        }
+        for (const p of particles) { ctx.fillStyle = p.col; ctx.fillRect(p.x, p.y, 4, 4); }
+        ctx.restore();
+        marioRaf = requestAnimationFrame(loop);
+      }
+      marioRaf = requestAnimationFrame(loop);
+    }
+
+    // ==================== ZONE 4: WAVE BOSS FIGHT ====================
+    let bossState = { qi: 0, bossHP: 100, playerHP: 100, score: 0, picked: null, cut: [], hint: false, done: false };
+    function resetBoss() { bossState = { qi: 0, bossHP: 100, playerHP: 100, score: 0, picked: null, cut: [], hint: false, done: false }; }
+
+    function renderBoss(root) {
+      const q = BOSS_QUESTIONS[bossState.qi];
+      if (!q || bossState.done) {
+        const win = bossState.bossHP <= 0 || bossState.score >= Math.ceil(BOSS_QUESTIONS.length * 0.6);
+        if (win) { state.progress.boss = true; state.progress.bestScore = Math.max(state.progress.bestScore, bossState.score); saveProgress(); }
+        root.innerHTML = `
+          <div class="card p-6 text-center pop-in">
+            <div class="text-5xl mb-3">${win ? "🏆" : "💀"}</div>
+            <h2 class="font-px text-base sm:text-lg ${win ? "text-[#a3e635]" : "text-[#f472b6]"}">
+              ${win ? (state.lang === "th" ? "ปราบ ACID HYDRA สำเร็จ!" : "ACID HYDRA DEFEATED!") : (state.lang === "th" ? "พ่ายแพ้ต่อคลื่นกรด–เบส!" : "DEFEATED BY ACID HYDRA!")}
+            </h2>
+            <p class="mt-2 font-tech text-base text-white/80">
+              ${state.lang === "th" ? `คะแนนของคุณ: ${bossState.score} / ${BOSS_QUESTIONS.length}` : `Your Score: ${bossState.score} / ${BOSS_QUESTIONS.length}`}
+            </p>
+            <div class="mt-5 flex justify-center gap-3">
+              <button id="b-retry" class="btn-arcade px-5 py-2.5 text-sm" style="--c:#22d3ee">${state.lang === "th" ? "ท้าทายอีกครั้ง" : "Rematch"}</button>
+              <button id="b-home" class="btn-ghost px-5 py-2.5 text-sm">${state.lang === "th" ? "กลับหน้าหลัก" : "Home"}</button>
+            </div>
+          </div>
+        `;
+        document.getElementById("b-retry").onclick = () => { sfx.click(); resetBoss(); renderBoss(root); };
+        document.getElementById("b-home").onclick = () => { sfx.click(); setZone("home"); };
+        return;
+      }
+
+      const waveColor = q.wave === 1 ? "#a3e635" : q.wave === 2 ? "#22d3ee" : "#f472b6";
+      const waveLabel = q.wave === 1 ? "WAVE 1 · THEORY & Kw" : q.wave === 2 ? "WAVE 2 · pH & INDICATOR" : "WAVE 3 · A-LEVEL";
+
+      root.innerHTML = `
+        <div class="card p-5 sm:p-6 pop-in">
+          <div class="mb-4 grid gap-3 sm:grid-cols-2 items-center rounded-2xl border-2 border-[#0a0a18] bg-[#07061a] p-4">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-1"><span class="text-[#a3e635]">🧑‍🔬 YOU</span><span>${bossState.playerHP}/100 HP</span></div>
+              <div class="bar-track h-3"><div class="bar-fill bg-[#a3e635]" style="width:${bossState.playerHP}%"></div></div>
+            </div>
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold mb-1"><span class="text-[#f472b6]">🐍 ACID HYDRA</span><span>${bossState.bossHP}/100 HP</span></div>
+              <div class="bar-track h-3"><div class="bar-fill bg-[#f472b6]" style="width:${bossState.bossHP}%"></div></div>
+            </div>
+          </div>
+
+          <div class="mb-3 flex flex-wrap items-center justify-between gap-2">
+            <span class="rounded-full border-2 border-[#0a0a18] px-3 py-1 font-px text-[8px] text-[#0a0a18]" style="background:${waveColor}">
+              🌊 ${waveLabel} · Q${bossState.qi + 1}/${BOSS_QUESTIONS.length}
+            </span>
+            <div class="flex gap-1.5 text-xs">
+              <button id="use-hp" class="btn-ghost px-2.5 py-1" ${state.inv.hp <= 0 || bossState.playerHP >= 100 ? "disabled" : ""}>🧪 HP (${state.inv.hp})</button>
+              <button id="use-50" class="btn-ghost px-2.5 py-1" ${state.inv.fifty <= 0 || bossState.picked !== null || bossState.cut.length > 0 ? "disabled" : ""}>✂️ 50:50 (${state.inv.fifty})</button>
+              <button id="use-hint" class="btn-ghost px-2.5 py-1">💡 ${state.lang === "th" ? "คำใบ้" : "Hint"}</button>
+            </div>
+          </div>
+
+          <h3 class="font-tech text-base sm:text-lg font-bold text-white mb-4">${t(q.q.th, q.q.en)}</h3>
+          ${bossState.hint ? `<div class="mb-3 rounded-xl border border-[#fbbf24]/50 bg-[#fbbf24]/10 p-2.5 text-xs text-[#fde68a]">💡 ${t(q.hint.th, q.hint.en)}</div>` : ""}
+
+          <div class="grid gap-2.5 sm:grid-cols-2">
+            ${q.choices.map((c, idx) => {
+              const hidden = bossState.cut.includes(idx);
+              const txt = typeof c === "string" ? c : t(c.th, c.en);
+              let cls = "btn-ghost p-3.5 text-left text-sm font-semibold";
+              if (bossState.picked !== null) {
+                if (idx === q.ans) cls = "btn-arcade p-3.5 text-left text-sm";
+                else if (idx === bossState.picked) cls = "btn-ghost p-3.5 text-left text-sm border-[#ef4444] bg-[#ef4444]/20";
+              }
+              return `<button class="boss-opt ${cls} ${hidden ? "opacity-20 pointer-events-none" : ""}" data-i="${idx}" ${idx === q.ans && bossState.picked !== null ? 'style="--c:#a3e635"' : ""}>${String.fromCharCode(65 + idx)}. ${txt}</button>`;
+            }).join("")}
+          </div>
+
+          ${bossState.picked !== null ? `
+            <div class="mt-4 flex flex-wrap items-center justify-between gap-2">
+              <span class="font-tech text-sm font-bold ${bossState.picked === q.ans ? "text-[#a3e635]" : "text-[#f472b6]"}">
+                ${bossState.picked === q.ans ? (state.lang === "th" ? "💥 โจมตีบอสสำเร็จ!" : "💥 Direct Hit!") : (state.lang === "th" ? "🛡️ โดนบอสโจมตี! (" + q.hint.th + ")" : "🛡️ Boss Hit You! (" + q.hint.en + ")")}
+              </span>
+              <button id="boss-next" class="btn-arcade px-5 py-2 text-sm" style="--c:#22d3ee">
+                ${bossState.qi < BOSS_QUESTIONS.length - 1 && bossState.bossHP > 0 && bossState.playerHP > 0 ? (state.lang === "th" ? "ข้อถัดไป →" : "Next →") : (state.lang === "th" ? "สรุปผล →" : "Results →")}
+              </button>
+            </div>
+          ` : ""}
+        </div>
+      `;
+
+      document.getElementById("use-hp").onclick = () => {
+        if (state.inv.hp > 0 && bossState.playerHP < 100) { sfx.correct(); state.inv.hp--; bossState.playerHP = Math.min(100, bossState.playerHP + 30); renderBoss(root); }
+      };
+      document.getElementById("use-50").onclick = () => {
+        if (state.inv.fifty > 0 && bossState.picked === null) {
+          sfx.click(); state.inv.fifty--; bossState.cut = [0, 1, 2, 3].filter((i) => i !== q.ans).slice(0, 2); renderBoss(root);
+        }
+      };
+      document.getElementById("use-hint").onclick = () => { sfx.click(); bossState.hint = true; renderBoss(root); };
+      document.querySelectorAll(".boss-opt").forEach((b) => {
+        b.onclick = () => {
+          if (bossState.picked !== null) return;
+          bossState.picked = Number(b.dataset.i);
+          if (bossState.picked === q.ans) { sfx.correct(); bossState.score++; bossState.bossHP = Math.max(0, bossState.bossHP - 8); addXP(15); }
+          else { sfx.wrong(); bossState.playerHP = Math.max(0, bossState.playerHP - 15); }
+          renderBoss(root);
+        };
+      });
+      const nxt = document.getElementById("boss-next");
+      if (nxt) nxt.onclick = () => {
+        sfx.click(); bossState.picked = null; bossState.cut = []; bossState.hint = false;
+        if (bossState.bossHP <= 0 || bossState.playerHP <= 0 || bossState.qi >= BOSS_QUESTIONS.length - 1) bossState.done = true;
+        else bossState.qi++;
+        renderBoss(root);
+      };
+    }
+
+    // ==================== GLOBAL BINDINGS ====================
+    window._go = setZone;
+    window._setLesson = (idx) => { sfx.click(); state.lessonIdx = idx; renderLearn(document.getElementById("app-root")); };
+    document.getElementById("btn-home").onclick = () => { sfx.click(); setZone("home"); };
+    document.querySelectorAll(".step-btn").forEach((b) => { b.onclick = () => { sfx.click(); setZone(b.dataset.zone); }; });
+    document.getElementById("btn-lang").onclick = () => { sfx.click(); state.lang = state.lang === "th" ? "en" : "th"; updateHUD(); render(); };
+    document.getElementById("btn-kw-toggle").onclick = () => { sfx.click(); state.kwHighlight = !state.kwHighlight; updateHUD(); render(); };
+    document.getElementById("btn-mute").onclick = () => { state.muted = !state.muted; document.getElementById("btn-mute").textContent = state.muted ? "🔇" : "🔊"; };
+
+    let calcExpr = "";
+    const calcModal = document.getElementById("calc-modal");
+    const calcDisp = document.getElementById("calc-display");
+    document.getElementById("btn-calc").onclick = () => { sfx.click(); calcModal.classList.remove("hidden"); calcModal.classList.add("flex"); };
+    document.getElementById("calc-close").onclick = () => { sfx.click(); calcModal.classList.add("hidden"); calcModal.classList.remove("flex"); };
+    document.querySelectorAll(".calc-btn").forEach((b) => {
+      b.onclick = () => {
+        sfx.click(); const v = b.dataset.val;
+        if (v === "C") calcExpr = "";
+        else if (v === "DEL") calcExpr = calcExpr.slice(0, -1);
+        else if (v === "=") {
+          try {
+            const safe = calcExpr.replace(/log\(/g, "Math.log10(").replace(/pow10\(/g, "Math.pow(10,");
+            const res = Function(`"use strict"; return (${safe || 0})`)();
+            calcExpr = Number.isFinite(res) ? String(+res.toPrecision(6)) : "Error";
+          } catch (_) { calcExpr = "Error"; }
+        } else { if (calcExpr === "Error") calcExpr = ""; calcExpr += v; }
+        calcDisp.textContent = calcExpr || "0";
+      };
+    });
+
+    updateHUD();
+    render();
+  })();
+  </script>
+</body>
+</html>
